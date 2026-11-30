@@ -595,7 +595,3 @@ process.exit(1);
 }
 
 module.exports = { parseList, parseTrackRecord, parseDetail, getTables, getBlocks, clean, num, money, percent };
-
-Share
-
-
