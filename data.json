@@ -1,55 +1,68 @@
 {
-  "generatedAt": "2026-11-28T21:04:46.744Z",
+  "generatedAt": "2026-11-30T06:32:13.489Z",
   "source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
   "disclaimer": "GMP (Grey Market Premium) is an unofficial, speculative indicator from the unregulated grey market and can change daily. Nothing here is investment advice.",
   "trackRecord": null,
   "ipos": [
     {
-      "name": "Integris Medtech",
-      "segment": "mainboard",
-      "detailUrl": "https://ipowatch.in/integris-medtech-ipo-details/",
-      "slug": "integris-medtech-ipo-details",
-      "gmp": 0,
-      "gmpText": "₹0",
-      "trend": "unknown",
-      "priceBandUpper": 0,
-      "priceBandText": "₹0",
-      "estListing": null,
-      "estGainPct": null,
-      "dateText": "-",
-      "status": "Integris Medtech",
-      "lastUpdated": "26 Nov 2026",
-      "about": "Integris Medtech IPO open date is 2026, and the IPO will close on 2026. Integris Medtech IPO is a book-built issue. The company will raise around ₹[.] crores via the IPO, which comprises a fresh issue of ₹600 crores and an offer for sale of up to 1,08,37,266 equity shares with a face value of ₹1 each. Integris Medtech IPO price band is ₹[.] to ₹[.] per share. The retail quota is 10%, QIB is 75%, and HNI is 15%. Integris Medtech IPO is to list on BSE and NSE in 2026. The allotment of Integris Medtech IPO date is in 2026.",
-      "peers": [
-        {
-          "name": "Laxmi Dental Limited",
-          "pe": 53.95
-        },
-        {
-          "name": "Poly Medicure Limited",
-          "pe": 56.02
-        }
-      ],
-      "peerMedianPE": 54.98,
-      "freshCr": 600,
-      "ofsCr": 0
-    },
-    {
       "name": "Shree Siddhivinayak Greentech Industries",
-      "segment": "mainboard",
+      "segment": "sme",
       "detailUrl": "https://ipowatch.in/shree-siddhivinayak-greentech-industries-ipo-details/",
       "slug": "shree-siddhivinayak-greentech-industries-ipo-details",
       "gmp": 1,
       "gmpText": "+₹ 1",
-      "trend": "unknown",
+      "trend": "up",
       "priceBandUpper": 142,
       "priceBandText": "₹130 - ₹142",
       "estListing": null,
       "estGainPct": null,
       "dateText": "25 Nov - 27 Nov",
-      "status": "Shree Siddhivinayak Greentech Industries",
-      "lastUpdated": "28 Nov 2026",
-      "about": "Shree Siddhivinayak Greentech Industries IPO open date is November 25, 2026 and the IPO will close on November 27, 2026. Shree Siddhivinayak Greentech Industries IPO is a book-built issue. The company to raise around ₹94 crores via IPO that comprises fresh issue of ₹94 crores and offer for sale up to [.] equity shares with face value of ₹10 each. Shree Siddhivinayak Greentech Industries IPO price band is ₹130 to ₹142 per share. The retail quota is 49.47%, QIB is 1.05%, and HNI is 49.47%. Shree Siddhivinayak Greentech Industries IPO is to list on NSE on December 2, 2026. The allotment of Shree Siddhivinayak Greentech Industries IPO date is November 30, 2026.",
+      "status": "Closed",
+      "lastUpdated": "30 Nov 2026",
+      "about": "Founded in June 2022, Shree Siddhivinayak Greentech Industries is an agro-processing company that manufactures a wide range of sugarcane-based products, including jaggery powder, khandsari sugar, jaggery-based value-added food products, and sugarcane by-products. Furthermore, the firm also operates its own Cane Seed nursery, which helps it support farmers at an earlier stage of sugarcane cultivation. Its products are served to both B2B customers through jaggery powder, Khandsari sugar, and by-products, and to B2C customers through its \"Feel Guddy\" branded jaggery-based premix products, including Jaggery Tea, Jaggery Coffee, Instant Rice Kheer, Jaggery Laddoo, and Jaggery Lapsi. Furthermore, the company follows a sustainable and zero-waste manufacturing model where it uses by-products such as bagasse, molasses, press mud, and ash to generate additional revenue.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 36.9,
+          "expense": null,
+          "pat": 3.08,
+          "assets": 114.78
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 61.13,
+          "expense": null,
+          "pat": 5.5,
+          "assets": 115.22
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 78.32,
+          "expense": null,
+          "pat": 11.59,
+          "assets": 145.86
+        },
+        {
+          "period": "31 JUL 2026",
+          "revenue": 37.42,
+          "expense": null,
+          "pat": 3.45,
+          "assets": 121.8
+        }
+      ],
+      "revenueTrend": "up",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 53.24,
+        "ronw": 46.24,
+        "ebitdaMargin": 27.19,
+        "patMargin": 15.4,
+        "debtEquity": 3.59,
+        "eps": 9.46,
+        "pe": null,
+        "nav": 20.47
+      },
+      "issuePE": null,
       "peers": [
         {
           "name": "Dollex Agrotech Limited",
@@ -61,13 +74,14 @@
         }
       ],
       "peerMedianPE": 19.52,
+      "promoterPostPct": 65,
       "freshCr": 94,
       "ofsCr": 0,
       "subscription": {
-        "qib": 4,
-        "nii": 10.07,
-        "retail": 103.63,
-        "overall": 154.85
+        "qib": 4.27,
+        "nii": 1.07,
+        "retail": 2.35,
+        "overall": 1.74
       }
     },
     {
@@ -77,40 +91,127 @@
       "slug": "foodlink-fb-holdings-ipo-details",
       "gmp": 3,
       "gmpText": "+₹ 3",
-      "trend": "unknown",
+      "trend": "down",
       "priceBandUpper": 191,
       "priceBandText": "₹181 - ₹191",
       "estListing": null,
       "estGainPct": null,
       "dateText": "26 Nov - 30 Nov",
-      "status": "Foodlink F&B Holdings",
-      "lastUpdated": "28 Nov 2026",
-      "about": "Foodlink F&B Holdings IPO open date is November 26, 2026, and the IPO will close on November 30, 2026. Foodlink F&B Holdings IPO is a book-built issue. The company aims to raise around ₹360.76 crores via IPO that comprises fresh issue of ₹190 crores and an offer for sale of up to 88,35,382 equity shares with face value of ₹2 each. Foodlink F&B Holdings IPO price band is ₹181 to ₹191 per share. The retail quota is 10%, QIB is 75%, and HNI is 15%. Foodlink F&B Holdings IPO is to list on BSE and NSE on December 3, 2026. The allotment of Foodlink F&B Holdings IPO date is December 1, 2026.",
+      "status": "Open",
+      "lastUpdated": "30 Nov 2026",
+      "about": "Established in 2003, Foodlink F&B Holdings is one of the growing catering and hospitality providers across India and abroad. The company operates three different yet complementary businesses, including 1) Events Catering, 2) Casual Dining Restaurants & Cloud Kitchens, and 3) Banquets and Integrated F&B Services. So far, Foodlink F&B Holdings has operations in India and the United Arab Emirates and has handled catering events in Switzerland, Turkey, Italy, Spain, the UAE, France, Oman, Qatar, Egypt, Jordan, the Maldives, Thailand, and Nigeria. So far, Foodlink operates 30 casual Dining Restaurants and Cloud Kitchens. Furthermore, the firm has 5 centralised kitchens in India, situated in Mumbai (Maharashtra), Ahmedabad (Gujarat), Mohali (Punjab), Hyderabad (Telangana), and New Delhi.",
+      "financials": [
+        {
+          "period": "31 MAR 2022",
+          "revenue": 131.05,
+          "expense": null,
+          "pat": -22.2,
+          "assets": 203.03
+        },
+        {
+          "period": "31 MAR 2023",
+          "revenue": 275.82,
+          "expense": null,
+          "pat": 2.73,
+          "assets": 225.26
+        },
+        {
+          "period": "31 MAR 2024",
+          "revenue": 380.17,
+          "expense": null,
+          "pat": -15.35,
+          "assets": 268.13
+        },
+        {
+          "period": "31 DEC 2024",
+          "revenue": 307.91,
+          "expense": null,
+          "pat": 7.4,
+          "assets": 311.91
+        }
+      ],
+      "revenueTrend": "up",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": null,
+        "ronw": -17.88,
+        "ebitdaMargin": 8.12,
+        "patMargin": -4.04,
+        "debtEquity": null,
+        "eps": -3.1,
+        "pe": null,
+        "nav": 16.06
+      },
+      "issuePE": null,
+      "promoterPostPct": 49.51,
       "freshCr": 190,
       "ofsCr": 168.76,
       "subscription": {
-        "qib": 108.25,
-        "nii": 17.98,
-        "retail": 146.76,
-        "overall": 294.97
+        "qib": 1,
+        "nii": 1,
+        "retail": 5.04,
+        "overall": 1.73
       }
     },
     {
       "name": "Airpro Technology",
-      "segment": "mainboard",
+      "segment": "sme",
       "detailUrl": "https://ipowatch.in/airpro-technology-ipo-details/",
       "slug": "airpro-technology-ipo-details",
-      "gmp": 3,
-      "gmpText": "+₹ 3",
-      "trend": "unknown",
+      "gmp": 1,
+      "gmpText": "+₹ 1",
+      "trend": "up",
       "priceBandUpper": 99,
       "priceBandText": "₹99",
       "estListing": null,
       "estGainPct": null,
       "dateText": "27 Nov - 1 Dec",
-      "status": "Airpro Technology",
-      "lastUpdated": "28 Nov 2026",
-      "about": "Airpro Technology IPO open date is November 27, 2026 and the IPO will close on December 1, 2026. Airpro Technology IPO is a Fixed Price issue. The company to raise around ₹35.64 crores via IPO that comprises fresh issue of ₹28.91 crores and offer for sale up to 6,80,000 equity shares with face value of ₹10 each. Airpro Technology IPO price band is ₹99 per share. The retail quota is 50%, QIB is 0%, and HNI is 50%. Airpro Technology IPO is to list on NSE on December 4, 2026. The allotment of Airpro Technology IPO date is December 2, 2026.",
+      "status": "Open",
+      "lastUpdated": "30 Nov 2026",
+      "about": "Founded on February 17, 2014, Airpro Technology has designed, assembled, distributed, and serviced wired and wireless networking products and solutions. The company offers a diverse range of networking products, including wireless access points, WLAN controllers, Ethernet switches, gateways, outdoor wireless solutions, 4G/5G Customer Premises Equipment (CPE), and industrial Power over Ethernet (PoE) switches. Its products support applications across enterprise networks, campuses, industrial facilities, and locations that require wireless broadband connectivity. Along with hardware products, the company also offers various networking solutions through its software cloud-based platform, AirproCloud. The company offers a network management system and customized device software to help businesses monitor and manage their networks and internet systems.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 22.09,
+          "expense": null,
+          "pat": 1.13,
+          "assets": 19.83
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 28.18,
+          "expense": null,
+          "pat": 2.29,
+          "assets": 21.26
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 39.28,
+          "expense": null,
+          "pat": 6.08,
+          "assets": 25.15
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 19.4,
+          "expense": null,
+          "pat": 3.18,
+          "assets": 32.65
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 62.41,
+        "ronw": 47.13,
+        "ebitdaMargin": 24.06,
+        "patMargin": 15.56,
+        "debtEquity": 0.38,
+        "eps": 6.39,
+        "pe": null,
+        "nav": 13.47
+      },
+      "issuePE": null,
       "peers": [
         {
           "name": "Black Box Limited",
@@ -122,30 +223,81 @@
         }
       ],
       "peerMedianPE": 42.08,
+      "promoterPostPct": 69.81,
       "freshCr": 28.91,
       "ofsCr": 6.73,
       "subscription": {
-        "nii": 10.05,
-        "retail": 16.77,
-        "overall": 26.83
+        "nii": 0.59,
+        "retail": 0.99,
+        "overall": 0.79
       }
     },
     {
       "name": "A J Packaging",
-      "segment": "mainboard",
+      "segment": "sme",
       "detailUrl": "https://ipowatch.in/a-j-packaging-ipo-details/",
       "slug": "a-j-packaging-ipo-details",
-      "gmp": 24,
-      "gmpText": "+₹ 24",
-      "trend": "unknown",
+      "gmp": 20,
+      "gmpText": "+₹ 20",
+      "trend": "down",
       "priceBandUpper": 180,
       "priceBandText": "₹175 - ₹180",
       "estListing": null,
       "estGainPct": null,
       "dateText": "1 Dec - 3 Dec",
-      "status": "A J Packaging",
-      "lastUpdated": "28 Nov 2026",
-      "about": "A J Packaging IPO opening date is December 1, 2026, and the IPO will close on December 3, 2026. A J Packaging IPO is a book-built issue. The company aims to raise around ₹54 crores via the IPO, comprising a fresh issue of ₹49.50 crores and an offer for sale of up to 2,50,000 equity shares with a face value of ₹10 each. A J Packaging IPO price band is ₹175 to ₹180 per share. The retail quota is 35%, QIB is 50%, and HNI is 15%. A J Packaging IPO is to list on the NSE on December 8, 2026. The allotment of A J Packaging IPO date is December 4, 2026.",
+      "status": "Upcoming",
+      "lastUpdated": "30 Nov 2026",
+      "about": "Incorporated on 6 July 1995, A J Packaging is one of the leading manufacturers of metal tin cans in diverse shapes, including oval, rectangular, and round, and sizes ranging from 50 grams to 500 grams and 50 ml to 5000 ml. Its product portfolio consists of printed, lacquered, embossed, uniquely shaped, and fully customizable metal tin cans. Its products are mainly used to meet packaging requirements for storing solid, powdered, and liquid goods. A J Packaging operates a B2B model, where it sells its products to other well-established businesses such as Indus Coffee, Vayhan Coffee, Modigold and Beverages, Mrs. Bectors Food Specialities Limited, Haldirams Foods International Private Limited, R K Ganapathi Chettiar, SLN Coffee Private Limited, Marino Foods Private Limited, and Asian Paints Limited. Furthermore, its manufacturing facilities are located in Hyderabad (Telangana), Ghaziabad (Uttar Pradesh), and Khandala (Maharashtra).",
+      "financials": [
+        {
+          "period": "31 MAR 2023",
+          "revenue": 183.03,
+          "expense": null,
+          "pat": 2.38,
+          "assets": 121.82
+        },
+        {
+          "period": "31 MAR 2024",
+          "revenue": 210.4,
+          "expense": null,
+          "pat": 3.78,
+          "assets": 138.04
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 193.94,
+          "expense": null,
+          "pat": 5.12,
+          "assets": 155.03
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 223.69,
+          "expense": null,
+          "pat": 7.91,
+          "assets": 182.14
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 79.24,
+          "expense": null,
+          "pat": 3.49,
+          "assets": 175.11
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 17.79,
+        "ronw": 17.79,
+        "ebitdaMargin": 11.9,
+        "patMargin": 3.55,
+        "debtEquity": null,
+        "eps": 10.2,
+        "pe": null,
+        "nav": 57.33
+      },
+      "issuePE": null,
       "peers": [
         {
           "name": "Rajeshwari Cans Limited",
@@ -161,6 +313,7 @@
         }
       ],
       "peerMedianPE": 26.13,
+      "promoterPostPct": 0,
       "freshCr": 49.5,
       "ofsCr": 4.5
     },
@@ -169,17 +322,60 @@
       "segment": "mainboard",
       "detailUrl": "https://ipowatch.in/matangi-rubber-ipo-details/",
       "slug": "matangi-rubber-ipo-details",
-      "gmp": 30,
-      "gmpText": "+₹ 30",
-      "trend": "unknown",
+      "gmp": 28,
+      "gmpText": "+₹ 28",
+      "trend": "down",
       "priceBandUpper": 172,
       "priceBandText": "₹163 - ₹172",
       "estListing": null,
       "estGainPct": null,
       "dateText": "1 Dec - 3 Dec",
-      "status": "Matangi Rubber",
-      "lastUpdated": "28 Nov 2026",
-      "about": "Matangi Rubber IPO open date is December 1, 2026 and the IPO will close on December 3, 2026. Matangi Rubber IPO is a book-built issue. The company to raise around ₹125.16 crores via IPO that comprises fresh issue of ₹99.10 crores and offer for sale up to 15,15,150 equity shares with face value of ₹10 each. Matangi Rubber IPO price band is ₹163 to ₹172 per share. The retail quota is 35%, QIB is 50%, and HNI is 15%. Matangi Rubber IPO is to list on BSE, NSE on December 8, 2026. The allotment of Matangi Rubber IPO date is December 4, 2026.",
+      "status": "Upcoming",
+      "lastUpdated": "30 Nov 2026",
+      "about": "Founded on June 23, 2004, Matangi Rubber is one of the leading manufacturers of tyres, tyre flaps, tubes & rubber compounds. Its products are used in both 2-wheeler and 3-wheeler vehicles, while its tyre flaps and tubes are used on trucks, buses, and heavy utility vehicles. The company operates through 3 business models: Manufacturing and selling : it manufactures and sells tyre tubes under its own brand Contract manufacturing : it produces customised tyre flaps featuring clients’ logos. Job work services : it processes raw materials customers provide into tyres, tyre flaps, and tubes. Matangi Rubber also manufactures rubber compounds used in the production of other rubber products. The company operates 5 manufacturing facilities across 3 locations: 2 in Uttarakhand, 2 in Madhya Pradesh, and 1 in Tamil Nadu.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 91.26,
+          "expense": null,
+          "pat": 4.81,
+          "assets": 120.12
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 106.3,
+          "expense": null,
+          "pat": 20.03,
+          "assets": 206.11
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 132.22,
+          "expense": null,
+          "pat": 22.33,
+          "assets": 276.89
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 47.93,
+          "expense": null,
+          "pat": 6.42,
+          "assets": 289.23
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 20.98,
+        "ronw": 20.98,
+        "ebitdaMargin": 27.02,
+        "patMargin": 16.89,
+        "debtEquity": 0.85,
+        "eps": 10.36,
+        "pe": null,
+        "nav": 60.65
+      },
+      "issuePE": null,
       "peers": [
         {
           "name": "Tolins Tyre Limited",
@@ -195,6 +391,7 @@
         }
       ],
       "peerMedianPE": 20.5,
+      "promoterPostPct": 60.01,
       "freshCr": 99.1,
       "ofsCr": 26.06
     },
@@ -203,17 +400,61 @@
       "segment": "mainboard",
       "detailUrl": "https://ipowatch.in/swara-baby-products-ipo-details/",
       "slug": "swara-baby-products-ipo-details",
-      "gmp": 3,
-      "gmpText": "+₹ 3",
-      "trend": "unknown",
+      "gmp": 1,
+      "gmpText": "+₹ 1",
+      "trend": "up",
       "priceBandUpper": 111,
       "priceBandText": "₹105 - ₹111",
       "estListing": null,
       "estGainPct": null,
       "dateText": "2 Dec - 4 Dec",
-      "status": "Swara Baby Products",
-      "lastUpdated": "28 Nov 2026",
-      "about": "Swara Baby Products IPO opening date is in December 2, 2026, and the IPO will close in December 4, 2026. Swara Baby Products IPO is a book-building issue. The company will raise around ₹ 800 crores via the IPO, comprising a fresh issue of ₹500 crores and an offer for sale of up to 2,70,27,027 equity shares with a face value of ₹2 each. Swara Baby Products IPO price band is ₹105 to ₹111 per share. The retail quota is 35%, QIB is 50%, and HNI is 15%. Swara Baby Products IPO is to list on BSE and NSE in December 9, 2026. The allotment of Swara Baby Products IPO date is December 7, 2026.",
+      "status": "Upcoming",
+      "lastUpdated": "30 Nov 2026",
+      "about": "Swara Baby Products, founded in November 2016, is one of the leading manufacturers of disposable hygiene products, including baby diapers, adult products, and feminine hygiene products. Its product range includes baby tape-style diapers, baby pant-style diapers, adult tape-style diapers, adult pant-style diapers, sanitary napkins, panty liners, and related hygiene products. The firm markets its products under its own consumer brands \"Cuddles\" (baby diapers) and \"Shields\" (adult diapers) through both online and offline retail channels. Moreover, the firm also expanded its product portfolio by entering the feminine hygiene segment through the acquisition of KAEHPL. Furthermore, its manufacturing facility is strategically located and supported by strong research, quality control, and an integrated supply chain.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 766.61,
+          "expense": null,
+          "pat": 93.97,
+          "assets": 780.15
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 959.67,
+          "expense": null,
+          "pat": 80.67,
+          "assets": 1002.31
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 1212.44,
+          "expense": null,
+          "pat": 95.59,
+          "assets": 1368.2
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 334.83,
+          "expense": null,
+          "pat": 16.61,
+          "assets": 1437.15
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "down",
+      "fundamentals": {
+        "roe": null,
+        "ronw": 17.28,
+        "ebitdaMargin": 15.9,
+        "patMargin": 8.21,
+        "debtEquity": null,
+        "eps": 4.24,
+        "pe": null,
+        "nav": 22.65
+      },
+      "issuePE": null,
+      "promoterPostPct": 75.09,
       "freshCr": 500,
       "ofsCr": 303
     },
@@ -222,17 +463,67 @@
       "segment": "mainboard",
       "detailUrl": "https://ipowatch.in/monomark-engineering-ipo-details/",
       "slug": "monomark-engineering-ipo-details",
-      "gmp": 20,
-      "gmpText": "+₹ 20",
-      "trend": "unknown",
+      "gmp": 18,
+      "gmpText": "+₹ 18",
+      "trend": "down",
       "priceBandUpper": 65,
       "priceBandText": "₹60 - ₹65",
       "estListing": null,
       "estGainPct": null,
       "dateText": "2 Dec - 4 Dec",
-      "status": "Monomark Engineering",
-      "lastUpdated": "28 Nov 2026",
-      "about": "Monomark Engineering's IPO opening date is December 2, 2026, and the IPO will close on December 4, 2026. Monomark Engineering's IPO is a book-built issue. The company will raise around ₹176 crores via a fresh issue of ₹176 crores, with a face value of ₹10 each. Monomark Engineering IPO price band is ₹60 to ₹65 per share. The retail quota is 35%, QIB is 50%, and HNI is 15%. Monomark Engineering IPO is to list on BSE and NSE on December 9, 2026. The allotment of Monomark Engineering IPO date is December 7, 2026.",
+      "status": "Upcoming",
+      "lastUpdated": "30 Nov 2026",
+      "about": "Founded in 2005, Monomark Engineering is an Industrial engineering and services company that provides industrial operations and maintenance (O&M) services, metal fabrication solutions, and industrial project execution services to clients across the metals, cement, ports, and engineering/OEMs sectors. The company operates its manufacturing facility in Chittorgarh, Rajasthan, and has offices and project sites across multiple states, including Rajasthan, Maharashtra, Madhya Pradesh, Gujarat, Goa, and Dadra and Nagar Haveli and Daman and Diu. Monomark Engineering operates its business through 2 project models: EPC and FEIC. Under the EPC model, it manages the entire project lifecycle, including engineering, procurement, construction, erection, installation, and commissioning. Under the FEIC model, it works on on-site fabrication, erection, installation, and commissioning, while clients or other contractors are responsible for design and purchasing.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 392.14,
+          "expense": null,
+          "pat": 14.83,
+          "assets": 240.81
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 477.29,
+          "expense": null,
+          "pat": 18.21,
+          "assets": 293.52
+        },
+        {
+          "period": "30 SEPT 2025",
+          "revenue": 259.16,
+          "expense": null,
+          "pat": 12.36,
+          "assets": 343.46
+        },
+        {
+          "period": "06 MAR 2026",
+          "revenue": 142.82,
+          "expense": null,
+          "pat": 3.02,
+          "assets": 349.3
+        },
+        {
+          "period": "13 MAR 2026",
+          "revenue": 564.74,
+          "expense": null,
+          "pat": 25.9,
+          "assets": 342.19
+        }
+      ],
+      "revenueTrend": "up",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 27.27,
+        "ronw": 22.19,
+        "ebitdaMargin": 8.67,
+        "patMargin": 4.61,
+        "debtEquity": 0.77,
+        "eps": 3.84,
+        "pe": null,
+        "nav": 16.91
+      },
+      "issuePE": null,
       "peers": [
         {
           "name": "Thermax Limited",
@@ -252,25 +543,69 @@
         }
       ],
       "peerMedianPE": 31.52,
+      "promoterPostPct": 0,
       "freshCr": 176,
       "ofsCr": 0
     },
     {
       "name": "Vishwas Refoils & Consumer",
-      "segment": "mainboard",
+      "segment": "sme",
       "detailUrl": "https://ipowatch.in/vishwas-refoils-consumer-ipo-details/",
       "slug": "vishwas-refoils-consumer-ipo-details",
-      "gmp": 0,
-      "gmpText": "₹0",
-      "trend": "unknown",
+      "gmp": 3,
+      "gmpText": "+₹ 3",
+      "trend": "up",
       "priceBandUpper": 90,
       "priceBandText": "₹85 - ₹90",
       "estListing": null,
       "estGainPct": null,
       "dateText": "3 Dec - 7 Dec",
-      "status": "Vishwas Refoils & Consumer",
-      "lastUpdated": "28 Nov 2026",
-      "about": "Vishwas Refoils & Consumer IPO open date is December 3, 2026, and the IPO will close on December 7, 2026. Vishwas Refoils & Consumer IPO is a book-building issue. The company will raise around ₹ 25.78 crores via the IPO, which comprises a fresh issue of ₹ 25.78 crores and an offer for sale of up to [.] equity shares with a face value of ₹10 each. Vishwas Refoils & Consumer IPO price band is ₹85 to ₹90 per share. The retail quota is 35%, QIB is 50%, and HNI is 15%. Vishwas Refoils & Consumer IPO is to list on BSE on December 10, 2026. The allotment of Vishwas Refoils & Consumer IPO date is December 8, 2026.",
+      "status": "Upcoming",
+      "lastUpdated": "30 Nov 2026",
+      "about": "Founded on March 18, 2023, Vishwas Refoils & Consumer Limited is one of the leading manufacturers and processors of Indian edible oils. The company makes a wide range of edible oils, including refined palmolein, sunflower, groundnut, cottonseed, corn, castor, soybean, rice bran oils, filtered mustard oil, and mild mustard oil. The company sells its products under the brand “Vishwas”, in various packaging and price points, including pouches, bottles, jars, and tins. Furthermore, it also supplies edible oils in bulk to other food processing businesses. Its products are used by households and businesses, including bakeries, snack manufacturers, hotels, restaurants, and caterers. Moreover, the company is also involved in the trading of edible oils depending on market conditions.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 79.79,
+          "expense": null,
+          "pat": 0.73,
+          "assets": 15.02
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 237.3,
+          "expense": null,
+          "pat": 2.74,
+          "assets": 20.06
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 310.27,
+          "expense": null,
+          "pat": 5.06,
+          "assets": 28.56
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 62.06,
+          "expense": null,
+          "pat": 7.11,
+          "assets": 29.6
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 45.91,
+        "ronw": 45.91,
+        "ebitdaMargin": 2.5,
+        "patMargin": 1.63,
+        "debtEquity": 0.72,
+        "eps": 7.9,
+        "pe": null,
+        "nav": 22.53
+      },
+      "issuePE": null,
       "peers": [
         {
           "name": "M. K. Proteins Limited",
@@ -282,6 +617,7 @@
         }
       ],
       "peerMedianPE": 15.5,
+      "promoterPostPct": 59.05,
       "freshCr": 25.78,
       "ofsCr": 0
     },
@@ -290,19 +626,130 @@
       "segment": "mainboard",
       "detailUrl": "https://ipowatch.in/encube-ethicals-ipo-details/",
       "slug": "encube-ethicals-ipo-details",
-      "gmp": 0,
-      "gmpText": "₹0",
-      "trend": "unknown",
-      "priceBandUpper": 0,
-      "priceBandText": "₹0",
+      "gmp": 150,
+      "gmpText": "+₹ 150",
+      "trend": "up",
+      "priceBandUpper": 657,
+      "priceBandText": "₹625 - ₹657",
       "estListing": null,
       "estGainPct": null,
       "dateText": "3 Dec - 7 Dec",
-      "status": "Encube Ethicals",
-      "lastUpdated": "28 Nov 2026",
-      "about": "Encube Ethicals IPO opening date is December 3, 2026 (Tentative), and the IPO will close in December 7, 2026. Encube Ethicals IPO is a book-built issue. The company aims to raise around ₹3000 crores via IPO that comprises fresh issue of ₹[.] crores and an offer for sale up to [.] equity shares with a face value of ₹1 each. Encube Ethicals IPO price band is ₹[.] to ₹[.] per share. The retail quota is 35%, QIB is 50%, and HNI is 15%. Encube Ethicals IPO is to list on BSE and NSE on December 10, 2026. The allotment of Encube Ethicals IPO date is December 8, 2026.",
-      "freshCr": 0,
-      "ofsCr": 3000
+      "status": "Upcoming",
+      "lastUpdated": "30 Nov 2026",
+      "about": "Founded in September 1995, Encube Ethicals is one of the leading pharmaceutical formulation companies that manufactures both topical and transdermal dosage forms. The company serves more than 50 countries, including the United States, the UK, Europe, and India. The company operates through 3 main business divisions: Global generics: manufacturing generic medicines and supplying them to the international market. Global CDMO (Contract Development and Manufacturing Organization): manufacturing medicines for other pharmaceutical companies. Indian branded formulations: manufacturing and selling under its own brand Encube Ethicals covers the entire pharmaceutical product lifecycle from Research & Development (R&D), formulation development, manufacturing, Regulatory compliance, and commercialization. Furthermore, the company is growing rapidly in the US topical generics market and building a strong presence in the regulated international market.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 1098.2,
+          "expense": null,
+          "pat": 156.1,
+          "assets": 1871.8
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 1369,
+          "expense": null,
+          "pat": 249.6,
+          "assets": 2300.1
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 1911.8,
+          "expense": null,
+          "pat": 436.7,
+          "assets": 2792.1
+        }
+      ],
+      "revenueTrend": "up",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 25.65,
+        "ronw": 25.21,
+        "ebitdaMargin": 35.88,
+        "patMargin": 23.62,
+        "debtEquity": 0.13,
+        "eps": 14.38,
+        "pe": null,
+        "nav": 64.29
+      },
+      "issuePE": null,
+      "promoterPostPct": 0,
+      "freshCr": 2830.79,
+      "ofsCr": 2830.79
+    },
+    {
+      "name": "Integris Medtech",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/integris-medtech-ipo-details/",
+      "slug": "integris-medtech-ipo-details",
+      "gmp": 80,
+      "gmpText": "+₹ 80",
+      "trend": "up",
+      "priceBandUpper": 473,
+      "priceBandText": "₹450 - ₹473",
+      "estListing": null,
+      "estGainPct": null,
+      "dateText": "4 Dec - 8 Dec",
+      "status": "Upcoming",
+      "lastUpdated": "30 Nov 2026",
+      "about": "Founded in 2008, Integris Medtech is one of the leading global medical products and laboratory solutions providers in India. The company develops, manufactures, commercialises, and sells a diverse range of medical devices and solutions, including cardiovascular devices, clinical diagnostics, and scientific laboratory solutions. The firm operates its manufacturing facilities across India, Germany, and the Netherlands, and supplies its products to more than 65 international markets across India, Europe, and Southeast Asia. Integris Medtech has two major business segments: Cardiovascular Devices and Laboratory Solutions. Furthermore, the company supplies its products to more than 9500 labs, over 2,000 hospitals and Cath labs, and offers more than 22,000 different products. Furthermore, the firm provides its products and services to laboratories and hospitals across five countries: India, Singapore, Thailand, Malaysia, and the Philippines.",
+      "financials": [
+        {
+          "period": "31 MAR 2023",
+          "revenue": 1369.66,
+          "expense": null,
+          "pat": -40.54,
+          "assets": 2553.87
+        },
+        {
+          "period": "31 MAR 2024",
+          "revenue": 1582.26,
+          "expense": null,
+          "pat": -4.88,
+          "assets": 2989.2
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 1959.58,
+          "expense": null,
+          "pat": 70.68,
+          "assets": 3641.34
+        },
+        {
+          "period": "30 JUN 2025",
+          "revenue": 508.93,
+          "expense": null,
+          "pat": 267.57,
+          "assets": 4019.62
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 5.35,
+        "ronw": 1.84,
+        "ebitdaMargin": 16.26,
+        "patMargin": 3.72,
+        "debtEquity": null,
+        "eps": 5.82,
+        "pe": null,
+        "nav": 316.09
+      },
+      "issuePE": null,
+      "peers": [
+        {
+          "name": "Laxmi Dental Limited",
+          "pe": 53.95
+        },
+        {
+          "name": "Poly Medicure Limited",
+          "pe": 56.02
+        }
+      ],
+      "peerMedianPE": 54.98,
+      "promoterPostPct": 0,
+      "freshCr": 600,
+      "ofsCr": 512.6
     }
   ]
 }
