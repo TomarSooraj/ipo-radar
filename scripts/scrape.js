@@ -261,18 +261,28 @@ const typeText = at(idx.type);
 const segment = typeText ? (/\bsme\b|emerge/i.test(typeText) ? 'sme' : 'mainboard') : seg;
 const href = normalizeUrl(firstHref(nameRaw) || firstHref(row.join(' ')));
 const listing = at(idx.listing);
+const gmp = money(at(idx.gmp));
+const band = upperBand(at(idx.band));
+let estListing = money(listing);
+let estGainPct = percent(listing);
+// ipowatch dropped the "Est. Gain" column in the Nov 2026 rebuild — derive the
+// expected listing gain from GMP vs the upper price band so it still shows.
+if (estGainPct == null && gmp != null && band) {
+estListing = +(band + gmp).toFixed(2);
+estGainPct = +((gmp / band) * 100).toFixed(2);
+}
 ipos.push({
 name,
 segment,
 detailUrl: href,
 slug: slugFromUrl(href),
-gmp: money(at(idx.gmp)),
+gmp,
 gmpText: at(idx.gmp),
 trend: trendFrom(row[idx.trend] != null ? row[idx.trend] : ''),
-priceBandUpper: upperBand(at(idx.band)),
+priceBandUpper: band,
 priceBandText: at(idx.band),
-estListing: money(listing),
-estGainPct: percent(listing),
+estListing,
+estGainPct,
 dateText: at(idx.date),
 status,
 lastUpdated: at(idx.updated),
@@ -585,3 +595,7 @@ process.exit(1);
 }
 
 module.exports = { parseList, parseTrackRecord, parseDetail, getTables, getBlocks, clean, num, money, percent };
+
+Share
+
+
