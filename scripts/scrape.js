@@ -129,9 +129,9 @@ return m ? parseFloat(m[1]) : null;
 }
 function trendFrom(text) {
 const t = text || '';
-if (t.includes('🟢')) return 'up';
-if (t.includes('🔴')) return 'down';
-if (t.includes('🟡')) return 'flat';
+if (/🟢|▲|⬆|↑|#16a34a|#15803d|#22c55e/i.test(t)) return 'up';
+if (/🔴|▼|⬇|↓|#dc2626|#ef4444|#b91c1c/i.test(t)) return 'down';
+if (/🟡|■|→|↔|⟷/.test(t)) return 'flat';
 return 'unknown';
 }
 function normalizeUrl(href) {
@@ -206,6 +206,7 @@ else if (/trend/.test(t) && idx.trend == null) idx.trend = i;
 else if (/price band|price/.test(t) && idx.band == null) idx.band = i;
 else if (/listing|gain/.test(t) && idx.listing == null) idx.listing = i;
 else if (/date/.test(t) && idx.date == null) idx.date = i;
+else if (/type|segment|exchange/.test(t) && idx.type == null) idx.type = i;
 else if (/status/.test(t) && idx.status == null) idx.status = i;
 else if (/updated/.test(t) && idx.updated == null) idx.updated = i;
 });
@@ -241,24 +242,28 @@ const idx = buildHeaderIndex(header);
 const seg = segmentFor(table.index, gmpTableOrder);
 gmpTableOrder += 1;
 for (const row of table.rows.slice(1)) {
+const at = (i) => (i == null || row[i] == null ? '' : clean(row[i]));
 const nameRaw = idx.name != null && row[idx.name] != null ? row[idx.name] : row[0];
-// The Company cell holds the name in an <a> and the status in a <span>, e.g.
-// <a>Jio Platforms</a><br><span>Upcoming</span>.
+// Name sits inside an <a>; strip tags to get just the company name.
 const anchorMatch = String(nameRaw).match(/<a\b[^>]*>([\s\S]*?)<\/a>/i);
 const name = anchorMatch ? clean(anchorMatch[1]) : clean(nameRaw);
 if (!name || /^(ipo name|company)$/i.test(name)) continue;
-const spanMatch = String(nameRaw).match(/<span\b[^>]*>([\s\S]*?)<\/span>/i);
-let status = spanMatch ? clean(spanMatch[1]) : '';
+// Status: prefer a dedicated STATUS column; fall back to an inline keyword
+// (older layouts placed the status next to the name).
+let status = at(idx.status);
 if (!status) {
 const kw = clean(nameRaw).match(/\b(Upcoming|Open|Closed|Listing Today|Listed|Allotment)\b/i);
 status = kw ? kw[1] : '';
 }
-const at = (i) => (i == null || row[i] == null ? '' : clean(row[i]));
+// Segment: prefer the TYPE column ("Mainboard" / "NSE Emerge" / "BSE SME");
+// otherwise fall back to the nearest section heading.
+const typeText = at(idx.type);
+const segment = typeText ? (/\bsme\b|emerge/i.test(typeText) ? 'sme' : 'mainboard') : seg;
 const href = normalizeUrl(firstHref(nameRaw) || firstHref(row.join(' ')));
 const listing = at(idx.listing);
 ipos.push({
 name,
-segment: seg,
+segment,
 detailUrl: href,
 slug: slugFromUrl(href),
 gmp: money(at(idx.gmp)),
@@ -380,20 +385,50 @@ const out = {};
 
 out.about = sectionText(
 blocks,
-[/about .* ipo/i, /^about\b/i, /(company|business) (overview|profile|description|snapshot)/i, /about (the )?company/i],
+[/about (the )?company/i, /(company|business) (overview|profile|description|snapshot)/i, /about .* ipo/i, /^about\b/i],
 tokens,
 1200
 );
 
-const fin = findTable(tables, (h) => /revenue/.test(h) && /(pat|profit)/.test(h));
-if (fin) {
-const H = fin[0];
+// Financials. New layout is TRANSPOSED (metrics as rows, periods as columns);
+// the older layout had metrics as columns. Handle both.
+const finWide = findTable(tables, (h) => /revenue/.test(h) && /(pat|profit)/.test(h));
+let finT = null;
+for (const t of tables) {
+const rows = t.rows.map((r) => r.map(clean));
+const labels = rows.map((r) => (r[0] || '').toLowerCase());
+if (labels.some((l) => /profit after tax|net profit|\bpat\b/.test(l)) && labels.some((l) => /total income|revenue/.test(l))) {
+finT = rows;
+break;
+}
+}
+if (finT) {
+const header = finT[0];
+const cols = header.map((_, i) => i).filter((i) => i >= 1 && /\d/.test(header[i]));
+const rowBy = (re) => finT.slice(1).find((r) => re.test((r[0] || '').toLowerCase()));
+const rev = rowBy(/total income|revenue/);
+const pat = rowBy(/profit after tax|net profit|\bpat\b/);
+const exp = rowBy(/total expense|expense/);
+const ass = rowBy(/^assets|total assets/);
+const fins = cols.map((ci) => ({
+period: header[ci],
+revenue: rev ? num(rev[ci]) : null,
+expense: exp ? num(exp[ci]) : null,
+pat: pat ? num(pat[ci]) : null,
+assets: ass ? num(ass[ci]) : null,
+}));
+fins.reverse(); // columns run newest -> oldest; make chronological for trend/chart
+out.financials = fins;
+out.revenueTrend = trendOf(fins, 'revenue');
+out.patTrend = trendOf(fins, 'pat');
+} else if (finWide) {
+const H = finWide[0];
 const iPer = idxOf(H, /period|year|ended|fiscal|fy/);
 const iRev = idxOf(H, /revenue/);
 const iExp = idxOf(H, /expense/);
 const iPat = idxOf(H, /pat|profit/);
 const iAss = idxOf(H, /asset/);
-out.financials = fin
+out.financials = finWide
 .slice(1)
 .map((c) => ({
 period: c[iPer >= 0 ? iPer : 0],
@@ -407,7 +442,7 @@ out.revenueTrend = trendOf(out.financials, 'revenue');
 out.patTrend = trendOf(out.financials, 'pat');
 }
 
-const kpi = findTable(tables, (h, header) => /kpi/.test(header[0] || '') || (header.length === 2 && /^values?$/i.test(header[1] || '')));
+const kpi = findTable(tables, (h, header) => /\bkpi\b|valuation/.test(h) || (header.length === 2 && /^values?$/i.test(header[1] || '')));
 if (kpi) {
 const kv = {};
 kpi.forEach((r) => {
@@ -443,12 +478,12 @@ const pes = out.peers.map((p) => p.pe).sort((a, b) => a - b);
 if (pes.length) out.peerMedianPE = +(pes.length % 2 ? pes[(pes.length - 1) / 2] : (pes[pes.length / 2 - 1] + pes[pes.length / 2]) / 2).toFixed(2);
 }
 
-const hold = findTable(tables, (h) => /post ipo/.test(h) && /(promoter|particular|shares)/.test(h));
+const hold = findTable(tables, (h) => /post.?ipo/.test(h) && /(promoter|particular)/.test(h));
 if (hold) {
 const H = lc(hold[0]);
 let iPost = -1;
 H.forEach((x, i) => {
-if (/post.*%/.test(x)) iPost = i;
+if (/post/.test(x) && !/pre/.test(x)) iPost = i;
 });
 const prow = hold.find((r) => /promoter/i.test(r[0] || ''));
 if (prow && iPost >= 0) out.promoterPostPct = percent(prow[iPost]);
@@ -462,14 +497,17 @@ if (om) out.ofsCr = money(om[1]);
 
 const sub = findTable(tables, (h) => /(subscription|subscribed)/.test(h) && /(time|category|qib)/.test(h));
 if (sub) {
+const H = lc(sub[0]);
+let iSub = H.findIndex((x) => /subscription|subscribed|times|\(x\)/.test(x));
+if (iSub < 1) iSub = sub[0].length - 1; // older layout: multiple was the last column
 const s = {};
 sub.slice(1).forEach((r) => {
 const k = (r[0] || '').toLowerCase();
-const v = num(r[r.length - 1]);
+const v = num(r[iSub]);
 if (v == null) return;
-if (/qib/.test(k)) s.qib = v;
-else if (/nii|hni|non.inst/.test(k)) s.nii = v;
-else if (/retail|rii/.test(k)) s.retail = v;
+if (/qib/.test(k)) s.qib = Math.max(s.qib || 0, v);
+else if (/\bnii\b|hni|non.inst/.test(k)) s.nii = Math.max(s.nii || 0, v);
+else if (/retail|rii|individual/.test(k)) s.retail = Math.max(s.retail || 0, v);
 else if (/total|overall/.test(k)) s.overall = v;
 });
 if (Object.keys(s).length) out.subscription = s;
