@@ -1,89 +1,9 @@
 {
-  "generatedAt": "2026-12-01T03:58:10.718Z",
+  "generatedAt": "2026-12-02T11:52:29.324Z",
   "source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
   "disclaimer": "GMP (Grey Market Premium) is an unofficial, speculative indicator from the unregulated grey market and can change daily. Nothing here is investment advice.",
   "trackRecord": null,
   "ipos": [
-    {
-      "name": "Shree Siddhivinayak Greentech Industries",
-      "segment": "sme",
-      "detailUrl": "https://ipowatch.in/shree-siddhivinayak-greentech-industries-ipo-details/",
-      "slug": "shree-siddhivinayak-greentech-industries-ipo-details",
-      "gmp": 1,
-      "gmpText": "+₹ 1",
-      "trend": "up",
-      "priceBandUpper": 142,
-      "priceBandText": "₹130 - ₹142",
-      "estListing": 143,
-      "estGainPct": 0.7,
-      "dateText": "25 Nov - 27 Nov",
-      "status": "Closed",
-      "lastUpdated": "1 Dec 2026",
-      "about": "Founded in June 2022, Shree Siddhivinayak Greentech Industries is an agro-processing company that manufactures a wide range of sugarcane-based products, including jaggery powder, khandsari sugar, jaggery-based value-added food products, and sugarcane by-products. Furthermore, the firm also operates its own Cane Seed nursery, which helps it support farmers at an earlier stage of sugarcane cultivation. Its products are served to both B2B customers through jaggery powder, Khandsari sugar, and by-products, and to B2C customers through its \"Feel Guddy\" branded jaggery-based premix products, including Jaggery Tea, Jaggery Coffee, Instant Rice Kheer, Jaggery Laddoo, and Jaggery Lapsi. Furthermore, the company follows a sustainable and zero-waste manufacturing model where it uses by-products such as bagasse, molasses, press mud, and ash to generate additional revenue.",
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 36.9,
-          "expense": null,
-          "pat": 3.08,
-          "assets": 114.78
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 61.13,
-          "expense": null,
-          "pat": 5.5,
-          "assets": 115.22
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 78.32,
-          "expense": null,
-          "pat": 11.59,
-          "assets": 145.86
-        },
-        {
-          "period": "31 JUL 2026",
-          "revenue": 37.42,
-          "expense": null,
-          "pat": 3.45,
-          "assets": 121.8
-        }
-      ],
-      "revenueTrend": "up",
-      "patTrend": "up",
-      "fundamentals": {
-        "roe": 53.24,
-        "ronw": 46.24,
-        "ebitdaMargin": 27.19,
-        "patMargin": 15.4,
-        "debtEquity": 3.59,
-        "eps": 9.46,
-        "pe": null,
-        "nav": 20.47
-      },
-      "issuePE": null,
-      "peers": [
-        {
-          "name": "Dollex Agrotech Limited",
-          "pe": 16.39
-        },
-        {
-          "name": "Dhampure Speciality Sugars Limited",
-          "pe": 22.65
-        }
-      ],
-      "peerMedianPE": 19.52,
-      "promoterPostPct": 65,
-      "freshCr": 94,
-      "ofsCr": 0,
-      "subscription": {
-        "qib": 4.27,
-        "nii": 1.07,
-        "retail": 2.35,
-        "overall": 1.74
-      }
-    },
     {
       "name": "Foodlink F&B Holdings",
       "segment": "mainboard",
@@ -98,7 +18,7 @@
       "estGainPct": 0.52,
       "dateText": "26 Nov - 30 Nov",
       "status": "Closed",
-      "lastUpdated": "1 Dec 2026",
+      "lastUpdated": "2 Dec 2026",
       "about": "Established in 2003, Foodlink F&B Holdings is one of the growing catering and hospitality providers across India and abroad. The company operates three different yet complementary businesses, including 1) Events Catering, 2) Casual Dining Restaurants & Cloud Kitchens, and 3) Banquets and Integrated F&B Services. So far, Foodlink F&B Holdings has operations in India and the United Arab Emirates and has handled catering events in Switzerland, Turkey, Italy, Spain, the UAE, France, Oman, Qatar, Egypt, Jordan, the Maldives, Thailand, and Nigeria. So far, Foodlink operates 30 casual Dining Restaurants and Cloud Kitchens. Furthermore, the firm has 5 centralised kitchens in India, situated in Mumbai (Maharashtra), Ahmedabad (Gujarat), Mohali (Punjab), Hyderabad (Telangana), and New Delhi.",
       "financials": [
         {
@@ -158,16 +78,16 @@
       "segment": "sme",
       "detailUrl": "https://ipowatch.in/airpro-technology-ipo-details/",
       "slug": "airpro-technology-ipo-details",
-      "gmp": 3,
-      "gmpText": "+₹ 3",
-      "trend": "up",
+      "gmp": 0,
+      "gmpText": "₹0",
+      "trend": "flat",
       "priceBandUpper": 99,
       "priceBandText": "₹99",
-      "estListing": 102,
-      "estGainPct": 3.03,
+      "estListing": 99,
+      "estGainPct": 0,
       "dateText": "27 Nov - 1 Dec",
-      "status": "Open",
-      "lastUpdated": "1 Dec 2026",
+      "status": "Closed",
+      "lastUpdated": "2 Dec 2026",
       "about": "Founded on February 17, 2014, Airpro Technology has designed, assembled, distributed, and serviced wired and wireless networking products and solutions. The company offers a diverse range of networking products, including wireless access points, WLAN controllers, Ethernet switches, gateways, outdoor wireless solutions, 4G/5G Customer Premises Equipment (CPE), and industrial Power over Ethernet (PoE) switches. Its products support applications across enterprise networks, campuses, industrial facilities, and locations that require wireless broadband connectivity. Along with hardware products, the company also offers various networking solutions through its software cloud-based platform, AirproCloud. The company offers a network management system and customized device software to help businesses monitor and manage their networks and internet systems.",
       "financials": [
         {
@@ -227,9 +147,9 @@
       "freshCr": 28.91,
       "ofsCr": 6.73,
       "subscription": {
-        "nii": 0.71,
-        "retail": 1.45,
-        "overall": 1.08
+        "nii": 1.12,
+        "retail": 2.42,
+        "overall": 1.77
       }
     },
     {
@@ -237,16 +157,16 @@
       "segment": "sme",
       "detailUrl": "https://ipowatch.in/a-j-packaging-ipo-details/",
       "slug": "a-j-packaging-ipo-details",
-      "gmp": 26,
-      "gmpText": "+₹ 26",
+      "gmp": 25,
+      "gmpText": "+₹ 25",
       "trend": "up",
       "priceBandUpper": 180,
       "priceBandText": "₹175 - ₹180",
-      "estListing": 206,
-      "estGainPct": 14.44,
+      "estListing": 205,
+      "estGainPct": 13.89,
       "dateText": "1 Dec - 3 Dec",
       "status": "Open",
-      "lastUpdated": "1 Dec 2026",
+      "lastUpdated": "2 Dec 2026",
       "about": "Incorporated on 6 July 1995, A J Packaging is one of the leading manufacturers of metal tin cans in diverse shapes, including oval, rectangular, and round, and sizes ranging from 50 grams to 500 grams and 50 ml to 5000 ml. Its product portfolio consists of printed, lacquered, embossed, uniquely shaped, and fully customizable metal tin cans. Its products are mainly used to meet packaging requirements for storing solid, powdered, and liquid goods. A J Packaging operates a B2B model, where it sells its products to other well-established businesses such as Indus Coffee, Vayhan Coffee, Modigold and Beverages, Mrs. Bectors Food Specialities Limited, Haldirams Foods International Private Limited, R K Ganapathi Chettiar, SLN Coffee Private Limited, Marino Foods Private Limited, and Asian Paints Limited. Furthermore, its manufacturing facilities are located in Hyderabad (Telangana), Ghaziabad (Uttar Pradesh), and Khandala (Maharashtra).",
       "financials": [
         {
@@ -315,7 +235,13 @@
       "peerMedianPE": 26.13,
       "promoterPostPct": 0,
       "freshCr": 49.5,
-      "ofsCr": 4.5
+      "ofsCr": 4.5,
+      "subscription": {
+        "qib": 11.65,
+        "nii": 6.11,
+        "retail": 7.07,
+        "overall": 8.15
+      }
     },
     {
       "name": "Matangi Rubber",
@@ -331,7 +257,7 @@
       "estGainPct": 19.77,
       "dateText": "1 Dec - 3 Dec",
       "status": "Open",
-      "lastUpdated": "1 Dec 2026",
+      "lastUpdated": "2 Dec 2026",
       "about": "Founded on June 23, 2004, Matangi Rubber is one of the leading manufacturers of tyres, tyre flaps, tubes & rubber compounds. Its products are used in both 2-wheeler and 3-wheeler vehicles, while its tyre flaps and tubes are used on trucks, buses, and heavy utility vehicles. The company operates through 3 business models: Manufacturing and selling : it manufactures and sells tyre tubes under its own brand Contract manufacturing : it produces customised tyre flaps featuring clients’ logos. Job work services : it processes raw materials customers provide into tyres, tyre flaps, and tubes. Matangi Rubber also manufactures rubber compounds used in the production of other rubber products. The company operates 5 manufacturing facilities across 3 locations: 2 in Uttarakhand, 2 in Madhya Pradesh, and 1 in Tamil Nadu.",
       "financials": [
         {
@@ -393,23 +319,29 @@
       "peerMedianPE": 20.5,
       "promoterPostPct": 60.01,
       "freshCr": 99.1,
-      "ofsCr": 26.06
+      "ofsCr": 26.06,
+      "subscription": {
+        "qib": 10.56,
+        "nii": 55.18,
+        "retail": 29.18,
+        "overall": 29.43
+      }
     },
     {
       "name": "Swara Baby Products",
       "segment": "mainboard",
       "detailUrl": "https://ipowatch.in/swara-baby-products-ipo-details/",
       "slug": "swara-baby-products-ipo-details",
-      "gmp": 2,
-      "gmpText": "+₹ 2",
-      "trend": "up",
+      "gmp": 1,
+      "gmpText": "+₹ 1",
+      "trend": "down",
       "priceBandUpper": 111,
       "priceBandText": "₹105 - ₹111",
-      "estListing": 113,
-      "estGainPct": 1.8,
+      "estListing": 112,
+      "estGainPct": 0.9,
       "dateText": "2 Dec - 4 Dec",
-      "status": "Upcoming",
-      "lastUpdated": "1 Dec 2026",
+      "status": "Open",
+      "lastUpdated": "2 Dec 2026",
       "about": "Swara Baby Products, founded in November 2016, is one of the leading manufacturers of disposable hygiene products, including baby diapers, adult products, and feminine hygiene products. Its product range includes baby tape-style diapers, baby pant-style diapers, adult tape-style diapers, adult pant-style diapers, sanitary napkins, panty liners, and related hygiene products. The firm markets its products under its own consumer brands \"Cuddles\" (baby diapers) and \"Shields\" (adult diapers) through both online and offline retail channels. Moreover, the firm also expanded its product portfolio by entering the feminine hygiene segment through the acquisition of KAEHPL. Furthermore, its manufacturing facility is strategically located and supported by strong research, quality control, and an integrated supply chain.",
       "financials": [
         {
@@ -448,31 +380,37 @@
         "ronw": 17.28,
         "ebitdaMargin": 15.9,
         "patMargin": 8.21,
-        "debtEquity": null,
-        "eps": 4.24,
-        "pe": null,
+        "debtEquity": 0.81,
+        "eps": 3.91,
+        "pe": 28.39,
         "nav": 22.65
       },
-      "issuePE": null,
+      "issuePE": 28.39,
       "promoterPostPct": 75.09,
       "freshCr": 500,
-      "ofsCr": 303
+      "ofsCr": 300,
+      "subscription": {
+        "qib": 0.44,
+        "nii": 0.03,
+        "retail": 0.1,
+        "overall": 0.18
+      }
     },
     {
       "name": "Monomark Engineering",
       "segment": "mainboard",
       "detailUrl": "https://ipowatch.in/monomark-engineering-ipo-details/",
       "slug": "monomark-engineering-ipo-details",
-      "gmp": 17,
-      "gmpText": "+₹ 17",
+      "gmp": 18,
+      "gmpText": "+₹ 18",
       "trend": "up",
       "priceBandUpper": 65,
       "priceBandText": "₹60 - ₹65",
-      "estListing": 82,
-      "estGainPct": 26.15,
+      "estListing": 83,
+      "estGainPct": 27.69,
       "dateText": "2 Dec - 4 Dec",
-      "status": "Upcoming",
-      "lastUpdated": "1 Dec 2026",
+      "status": "Open",
+      "lastUpdated": "2 Dec 2026",
       "about": "Founded in 2005, Monomark Engineering is an Industrial engineering and services company that provides industrial operations and maintenance (O&M) services, metal fabrication solutions, and industrial project execution services to clients across the metals, cement, ports, and engineering/OEMs sectors. The company operates its manufacturing facility in Chittorgarh, Rajasthan, and has offices and project sites across multiple states, including Rajasthan, Maharashtra, Madhya Pradesh, Gujarat, Goa, and Dadra and Nagar Haveli and Daman and Diu. Monomark Engineering operates its business through 2 project models: EPC and FEIC. Under the EPC model, it manages the entire project lifecycle, including engineering, procurement, construction, erection, installation, and commissioning. Under the FEIC model, it works on on-site fabrication, erection, installation, and commissioning, while clients or other contractors are responsible for design and purchasing.",
       "financials": [
         {
@@ -519,11 +457,11 @@
         "ebitdaMargin": 8.67,
         "patMargin": 4.61,
         "debtEquity": 0.77,
-        "eps": 3.84,
-        "pe": null,
+        "eps": 3.75,
+        "pe": 17.33,
         "nav": 16.91
       },
-      "issuePE": null,
+      "issuePE": 17.33,
       "peers": [
         {
           "name": "Thermax Limited",
@@ -543,9 +481,15 @@
         }
       ],
       "peerMedianPE": 31.52,
-      "promoterPostPct": 0,
+      "promoterPostPct": 65.69,
       "freshCr": 176,
-      "ofsCr": 0
+      "ofsCr": 0,
+      "subscription": {
+        "qib": 0.77,
+        "nii": 13.08,
+        "retail": 10.08,
+        "overall": 8.06
+      }
     },
     {
       "name": "Vishwas Refoils & Consumer",
@@ -561,7 +505,7 @@
       "estGainPct": 3.33,
       "dateText": "3 Dec - 7 Dec",
       "status": "Upcoming",
-      "lastUpdated": "1 Dec 2026",
+      "lastUpdated": "2 Dec 2026",
       "about": "Founded on March 18, 2023, Vishwas Refoils & Consumer Limited is one of the leading manufacturers and processors of Indian edible oils. The company makes a wide range of edible oils, including refined palmolein, sunflower, groundnut, cottonseed, corn, castor, soybean, rice bran oils, filtered mustard oil, and mild mustard oil. The company sells its products under the brand “Vishwas”, in various packaging and price points, including pouches, bottles, jars, and tins. Furthermore, it also supplies edible oils in bulk to other food processing businesses. Its products are used by households and businesses, including bakeries, snack manufacturers, hotels, restaurants, and caterers. Moreover, the company is also involved in the trading of edible oils depending on market conditions.",
       "financials": [
         {
@@ -601,11 +545,11 @@
         "ebitdaMargin": 2.5,
         "patMargin": 1.63,
         "debtEquity": 0.72,
-        "eps": 7.9,
-        "pe": null,
+        "eps": 7.56,
+        "pe": 11.9,
         "nav": 22.53
       },
-      "issuePE": null,
+      "issuePE": 11.9,
       "peers": [
         {
           "name": "M. K. Proteins Limited",
@@ -626,16 +570,16 @@
       "segment": "mainboard",
       "detailUrl": "https://ipowatch.in/encube-ethicals-ipo-details/",
       "slug": "encube-ethicals-ipo-details",
-      "gmp": 166,
-      "gmpText": "+₹ 166",
+      "gmp": 186,
+      "gmpText": "+₹ 186",
       "trend": "up",
       "priceBandUpper": 657,
       "priceBandText": "₹625 - ₹657",
-      "estListing": 823,
-      "estGainPct": 25.27,
+      "estListing": 843,
+      "estGainPct": 28.31,
       "dateText": "3 Dec - 7 Dec",
       "status": "Upcoming",
-      "lastUpdated": "1 Dec 2026",
+      "lastUpdated": "2 Dec 2026",
       "about": "Founded in September 1995, Encube Ethicals is one of the leading pharmaceutical formulation companies that manufactures both topical and transdermal dosage forms. The company serves more than 50 countries, including the United States, the UK, Europe, and India. The company operates through 3 main business divisions: Global generics: manufacturing generic medicines and supplying them to the international market. Global CDMO (Contract Development and Manufacturing Organization): manufacturing medicines for other pharmaceutical companies. Indian branded formulations: manufacturing and selling under its own brand Encube Ethicals covers the entire pharmaceutical product lifecycle from Research & Development (R&D), formulation development, manufacturing, Regulatory compliance, and commercialization. Furthermore, the company is growing rapidly in the US topical generics market and building a strong presence in the regulated international market.",
       "financials": [
         {
@@ -675,11 +619,11 @@
         "ebitdaMargin": 35.88,
         "patMargin": 23.62,
         "debtEquity": 0.13,
-        "eps": 14.38,
-        "pe": null,
+        "eps": 14.32,
+        "pe": 45.88,
         "nav": 64.29
       },
-      "issuePE": null,
+      "issuePE": 45.88,
       "peers": [
         {
           "name": "Gland Pharma Limited",
@@ -720,91 +664,148 @@
       "ofsCr": 2830.79
     },
     {
-      "name": "Tmc Transformers",
+      "name": "Integris Medtech",
       "segment": "mainboard",
-      "detailUrl": "https://ipowatch.in/tmc-transformers-ipo-details/",
-      "slug": "tmc-transformers-ipo-details",
-      "gmp": 80,
-      "gmpText": "+₹ 80",
+      "detailUrl": "https://ipowatch.in/integris-medtech-ipo-details/",
+      "slug": "integris-medtech-ipo-details",
+      "gmp": 19,
+      "gmpText": "+₹ 19",
       "trend": "up",
-      "priceBandUpper": 0,
-      "priceBandText": "₹0",
-      "estListing": null,
-      "estGainPct": null,
+      "priceBandUpper": 473,
+      "priceBandText": "₹450 - ₹473",
+      "estListing": 492,
+      "estGainPct": 4.02,
       "dateText": "4 Dec - 8 Dec",
       "status": "Upcoming",
-      "lastUpdated": "1 Dec 2026",
-      "about": "Founded in February 2009, TMC Transformers is one of the leading transformer makers in India. They design, manufacture, and supply a diverse range of power and distribution transformers in multiple voltage classes. Its product portfolio includes oil-filled transformers up to 160 MVA / 220 kV, dry-type transformers up to 20 MVA / 36 kV, and compact substations up to 3 MVA / 36 kV, serving multiple industries including railways, renewable energy, metro, power utilities, industrial, and distribution companies. TMC Transformers is the only company in India certified by RDSO and is one of the only two companies that make 100 MVA / 220 kV Scott-connected traction transformers for Indian Railways. Furthermore, its manufacturing facility is equipped with in-house engineering, testing, and certification capabilities.",
+      "lastUpdated": "2 Dec 2026",
+      "about": "Founded in 2008, Integris Medtech is one of the leading global medical products and laboratory solutions providers in India. The company develops, manufactures, commercialises, and sells a diverse range of medical devices and solutions, including cardiovascular devices, clinical diagnostics, and scientific laboratory solutions. The firm operates its manufacturing facilities across India, Germany, and the Netherlands, and supplies its products to more than 65 international markets across India, Europe, and Southeast Asia. Integris Medtech has two major business segments: Cardiovascular Devices and Laboratory Solutions. Furthermore, the company supplies its products to more than 9500 labs, over 2,000 hospitals and Cath labs, and offers more than 22,000 different products. Furthermore, the firm provides its products and services to laboratories and hospitals across five countries: India, Singapore, Thailand, Malaysia, and the Philippines.",
       "financials": [
         {
-          "period": "31 MAR 2024",
-          "revenue": 248,
+          "period": "31 MAR 2023",
+          "revenue": 1369.66,
           "expense": null,
-          "pat": 15.1,
-          "assets": 94.52
+          "pat": -40.54,
+          "assets": 2553.87
+        },
+        {
+          "period": "31 MAR 2024",
+          "revenue": 1582.26,
+          "expense": null,
+          "pat": -4.88,
+          "assets": 2989.2
         },
         {
           "period": "31 MAR 2025",
-          "revenue": 273.16,
+          "revenue": 1959.58,
           "expense": null,
-          "pat": 46.65,
-          "assets": 172.12
+          "pat": 70.68,
+          "assets": 3641.34
         },
         {
           "period": "31 MAR 2026",
-          "revenue": 419.65,
+          "revenue": 2656.76,
           "expense": null,
-          "pat": 95.71,
-          "assets": 395.2
+          "pat": 291.65,
+          "assets": 4196.89
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 744.03,
+          "expense": null,
+          "pat": 43.9,
+          "assets": 4182.04
         }
       ],
-      "revenueTrend": "up",
+      "revenueTrend": "down",
       "patTrend": "up",
       "fundamentals": {
-        "roe": 75.21,
-        "ronw": 62.28,
-        "ebitdaMargin": 31.89,
-        "patMargin": 22.94,
-        "debtEquity": 0.13,
-        "eps": 14.11,
-        "pe": null,
-        "nav": 26.27
+        "roe": 12.63,
+        "ronw": 7.47,
+        "ebitdaMargin": 15.99,
+        "patMargin": 11.31,
+        "debtEquity": 0.36,
+        "eps": 26.92,
+        "pe": 17.57,
+        "nav": 363.77
       },
-      "issuePE": null,
+      "issuePE": 17.57,
       "peers": [
         {
-          "name": "Transformers & Rectifiers India Limited",
-          "pe": 37.56
+          "name": "Laxmi Dental Limited",
+          "pe": 36.06
         },
         {
-          "name": "Voltamp Transformers Limited",
-          "pe": 34.65
-        },
-        {
-          "name": "Atlanta Electricals Limited",
-          "pe": 67.46
-        },
-        {
-          "name": "Shilchar Technologies Limited",
-          "pe": 33.22
-        },
-        {
-          "name": "Marsons Limited",
-          "pe": 43.59
-        },
-        {
-          "name": "Indo Tech Transformers Limited",
-          "pe": 33.27
-        },
-        {
-          "name": "Danish Power Limited",
-          "pe": 29.31
+          "name": "Poly Medicure Limited",
+          "pe": 51.55
         }
       ],
-      "peerMedianPE": 34.65,
-      "promoterPostPct": 0,
-      "freshCr": 550,
-      "ofsCr": 0
+      "peerMedianPE": 43.8,
+      "promoterPostPct": 66.28,
+      "freshCr": 600,
+      "ofsCr": 512.6
+    },
+    {
+      "name": "Travelstack Tech",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/travelstack-tech-ipo-details/",
+      "slug": "travelstack-tech-ipo-details",
+      "gmp": 0,
+      "gmpText": "₹0",
+      "trend": "flat",
+      "priceBandUpper": 175,
+      "priceBandText": "₹166 - ₹175",
+      "estListing": 175,
+      "estGainPct": 0,
+      "dateText": "4 Dec - 8 Dec",
+      "status": "Upcoming",
+      "lastUpdated": "2 Dec 2026",
+      "about": "Travelstack Tech is one of the leading technology-based companies that offers a wide range of digital solutions through the TravelPlus platform, especially for the travel and tourism industry. It basically builds platforms and tools helping travel businesses effectively manage bookings and customer engagement. Travelstack develops travel apps with a focus on managing travel operations through innovative, scalable, and user-friendly solutions. Furthermore, the company offers various products and technology services that can help with booking management, travel inventory distribution, and customer engagement. All of its solutions are particularly designed to help travel agencies, tour operators, and travel enterprises to enhance their business operations and offer seamless travel experience.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 559.08,
+          "expense": null,
+          "pat": -114.07,
+          "assets": 199.09
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 725.22,
+          "expense": null,
+          "pat": -6.27,
+          "assets": 220.79
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 975.07,
+          "expense": null,
+          "pat": 43.16,
+          "assets": 322.23
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 236.07,
+          "expense": null,
+          "pat": 2.97,
+          "assets": 345.71
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 26.63,
+        "ronw": 26.63,
+        "ebitdaMargin": 3.19,
+        "patMargin": 4.46,
+        "debtEquity": 0.46,
+        "eps": 10.49,
+        "pe": 16.68,
+        "nav": 13.16
+      },
+      "issuePE": 16.68,
+      "promoterPostPct": 54.22,
+      "freshCr": 200,
+      "ofsCr": 462.65
     }
   ]
 }
