@@ -1,189 +1,24 @@
 {
-  "generatedAt": "2026-12-08T03:03:06.896Z",
+  "generatedAt": "2026-12-09T00:10:38.859Z",
   "source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
   "disclaimer": "GMP (Grey Market Premium) is an unofficial, speculative indicator from the unregulated grey market and can change daily. Nothing here is investment advice.",
   "trackRecord": null,
   "ipos": [
     {
-      "name": "Swara Baby Products",
-      "segment": "mainboard",
-      "detailUrl": "https://ipowatch.in/swara-baby-products-ipo-details/",
-      "slug": "swara-baby-products-ipo-details",
-      "gmp": 1,
-      "gmpText": "+₹ 1",
-      "trend": "up",
-      "priceBandUpper": 111,
-      "priceBandText": "₹105 - ₹111",
-      "estListing": 112,
-      "estGainPct": 0.9,
-      "dateText": "2 Dec - 4 Dec",
-      "status": "Closed",
-      "lastUpdated": "7 Dec 2026",
-      "about": null,
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 766.61,
-          "expense": null,
-          "pat": 93.97,
-          "assets": 780.15
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 959.67,
-          "expense": null,
-          "pat": 80.67,
-          "assets": 1002.31
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 1212.44,
-          "expense": null,
-          "pat": 95.59,
-          "assets": 1368.2
-        },
-        {
-          "period": "30 JUN 2026",
-          "revenue": 334.83,
-          "expense": null,
-          "pat": 16.61,
-          "assets": 1437.15
-        }
-      ],
-      "revenueTrend": "down",
-      "patTrend": "down",
-      "fundamentals": {
-        "roe": null,
-        "ronw": 17.28,
-        "ebitdaMargin": 15.9,
-        "patMargin": 8.21,
-        "debtEquity": 0.81,
-        "eps": 3.91,
-        "pe": 28.39,
-        "nav": 22.65
-      },
-      "issuePE": 28.39,
-      "peers": [],
-      "promoterPostPct": 75.09,
-      "freshCr": 499.88,
-      "ofsCr": 181.69,
-      "subscription": {
-        "qib": 1.69,
-        "nii": 0.41,
-        "retail": 0.37,
-        "overall": 1.01
-      }
-    },
-    {
-      "name": "Monomark Engineering",
-      "segment": "mainboard",
-      "detailUrl": "https://ipowatch.in/monomark-engineering-ipo-details/",
-      "slug": "monomark-engineering-ipo-details",
-      "gmp": 16,
-      "gmpText": "+₹ 16",
-      "trend": "down",
-      "priceBandUpper": 65,
-      "priceBandText": "₹60 - ₹65",
-      "estListing": 81,
-      "estGainPct": 24.62,
-      "dateText": "2 Dec - 4 Dec",
-      "status": "Closed",
-      "lastUpdated": "7 Dec 2026",
-      "about": null,
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 392.14,
-          "expense": null,
-          "pat": 14.83,
-          "assets": 240.81
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 477.29,
-          "expense": null,
-          "pat": 18.21,
-          "assets": 293.52
-        },
-        {
-          "period": "30 SEPT 2025",
-          "revenue": 259.16,
-          "expense": null,
-          "pat": 12.36,
-          "assets": 343.46
-        },
-        {
-          "period": "06 MAR 2026",
-          "revenue": 142.82,
-          "expense": null,
-          "pat": 3.02,
-          "assets": 349.3
-        },
-        {
-          "period": "13 MAR 2026",
-          "revenue": 564.74,
-          "expense": null,
-          "pat": 25.9,
-          "assets": 342.19
-        }
-      ],
-      "revenueTrend": "up",
-      "patTrend": "up",
-      "fundamentals": {
-        "roe": 27.27,
-        "ronw": 22.19,
-        "ebitdaMargin": 8.67,
-        "patMargin": 4.61,
-        "debtEquity": 0.77,
-        "eps": 3.75,
-        "pe": 17.33,
-        "nav": 16.91
-      },
-      "issuePE": 17.33,
-      "peers": [
-        {
-          "name": "Thermax Limited",
-          "pe": 48.66
-        },
-        {
-          "name": "Power Mech Projects Limited",
-          "pe": 18.79
-        },
-        {
-          "name": "Thejo Engineering Limited",
-          "pe": 44.24
-        },
-        {
-          "name": "ANI Integrated Services Limited",
-          "pe": 5.99
-        }
-      ],
-      "peerMedianPE": 31.52,
-      "promoterPostPct": 65.69,
-      "freshCr": 175.5,
-      "ofsCr": 0,
-      "subscription": {
-        "qib": 133.14,
-        "nii": 271.43,
-        "retail": 87.39,
-        "overall": 139.9
-      }
-    },
-    {
       "name": "Encube Ethicals",
       "segment": "mainboard",
       "detailUrl": "https://ipowatch.in/encube-ethicals-ipo-details/",
       "slug": "encube-ethicals-ipo-details",
-      "gmp": 228,
-      "gmpText": "+₹ 228",
-      "trend": "down",
+      "gmp": 237,
+      "gmpText": "+₹ 237",
+      "trend": "up",
       "priceBandUpper": 657,
       "priceBandText": "₹625 - ₹657",
-      "estListing": 885,
-      "estGainPct": 34.7,
+      "estListing": 894,
+      "estGainPct": 36.07,
       "dateText": "3 Dec - 7 Dec",
       "status": "Closed",
-      "lastUpdated": "7 Dec 2026",
+      "lastUpdated": "8 Dec 2026",
       "about": "Founded in September 1995, Encube Ethicals is one of the leading pharmaceutical formulation companies that manufactures both topical and transdermal dosage forms. The company serves more than 50 countries, including the United States, the UK, Europe, and India. The company operates through 3 main business divisions: Global generics: manufacturing generic medicines and supplying them to the international market. Global CDMO (Contract Development and Manufacturing Organization): manufacturing medicines for other pharmaceutical companies. Indian branded formulations: manufacturing and selling under its own brand Encube Ethicals covers the entire pharmaceutical product lifecycle from Research & Development (R&D), formulation development, manufacturing, Regulatory compliance, and commercialization. Furthermore, the company is growing rapidly in the US topical generics market and building a strong presence in the regulated international market.",
       "financials": [
         {
@@ -265,13 +100,7 @@
       "peerMedianPE": 29.86,
       "promoterPostPct": 71.49,
       "freshCr": 0,
-      "ofsCr": 2830.79,
-      "subscription": {
-        "qib": 237.95,
-        "nii": 66.15,
-        "retail": 8.28,
-        "overall": 85.95
-      }
+      "ofsCr": 2830.79
     },
     {
       "name": "Vishwas Refoils & Consumer",
@@ -287,7 +116,7 @@
       "estGainPct": 1.11,
       "dateText": "3 Dec - 7 Dec",
       "status": "Closed",
-      "lastUpdated": "7 Dec 2026",
+      "lastUpdated": "8 Dec 2026",
       "about": "Founded on March 18, 2023, Vishwas Refoils & Consumer Limited is one of the leading manufacturers and processors of Indian edible oils. The company makes a wide range of edible oils, including refined palmolein, sunflower, groundnut, cottonseed, corn, castor, soybean, rice bran oils, filtered mustard oil, and mild mustard oil. The company sells its products under the brand “Vishwas”, in various packaging and price points, including pouches, bottles, jars, and tins. Furthermore, it also supplies edible oils in bulk to other food processing businesses. Its products are used by households and businesses, including bakeries, snack manufacturers, hotels, restaurants, and caterers. Moreover, the company is also involved in the trading of edible oils depending on market conditions.",
       "financials": [
         {
@@ -345,29 +174,23 @@
       "peerMedianPE": 15.5,
       "promoterPostPct": 59.05,
       "freshCr": 25.78,
-      "ofsCr": 0,
-      "subscription": {
-        "qib": 3.57,
-        "nii": 19.35,
-        "retail": 8.82,
-        "overall": 9.73
-      }
+      "ofsCr": 0
     },
     {
       "name": "Travelstack Tech",
       "segment": "mainboard",
       "detailUrl": "https://ipowatch.in/travelstack-tech-ipo-details/",
       "slug": "travelstack-tech-ipo-details",
-      "gmp": 1,
-      "gmpText": "+₹ 1",
-      "trend": "up",
+      "gmp": 0,
+      "gmpText": "₹0",
+      "trend": "flat",
       "priceBandUpper": 175,
       "priceBandText": "₹166 - ₹175",
-      "estListing": 176,
-      "estGainPct": 0.57,
+      "estListing": 175,
+      "estGainPct": 0,
       "dateText": "4 Dec - 8 Dec",
-      "status": "Open",
-      "lastUpdated": "7 Dec 2026",
+      "status": "Closed",
+      "lastUpdated": "8 Dec 2026",
       "about": "Travelstack Tech is one of the leading technology-based companies that offers a wide range of digital solutions through the TravelPlus platform, especially for the travel and tourism industry. It basically builds platforms and tools helping travel businesses effectively manage bookings and customer engagement. Travelstack develops travel apps with a focus on managing travel operations through innovative, scalable, and user-friendly solutions. Furthermore, the company offers various products and technology services that can help with booking management, travel inventory distribution, and customer engagement. All of its solutions are particularly designed to help travel agencies, tour operators, and travel enterprises to enhance their business operations and offer seamless travel experience.",
       "financials": [
         {
@@ -415,29 +238,23 @@
       "peers": [],
       "promoterPostPct": 18.1,
       "freshCr": 200,
-      "ofsCr": 462.65,
-      "subscription": {
-        "qib": 0.39,
-        "nii": 0.02,
-        "retail": 0.24,
-        "overall": 0.26
-      }
+      "ofsCr": 462.65
     },
     {
       "name": "Tmc Transformers",
       "segment": "mainboard",
       "detailUrl": "https://ipowatch.in/tmc-transformers-ipo-details/",
       "slug": "tmc-transformers-ipo-details",
-      "gmp": 31,
-      "gmpText": "+₹ 31",
+      "gmp": 15,
+      "gmpText": "+₹ 15",
       "trend": "up",
       "priceBandUpper": 642,
       "priceBandText": "₹611 - ₹642",
-      "estListing": 673,
-      "estGainPct": 4.83,
+      "estListing": 657,
+      "estGainPct": 2.34,
       "dateText": "4 Dec - 8 Dec",
-      "status": "Open",
-      "lastUpdated": "7 Dec 2026",
+      "status": "Closed",
+      "lastUpdated": "8 Dec 2026",
       "about": "Founded in February 2009, TMC Transformers is one of the leading transformer makers in India. They design, manufacture, and supply a diverse range of power and distribution transformers in multiple voltage classes. Its product portfolio includes oil-filled transformers up to 160 MVA / 220 kV, dry-type transformers up to 20 MVA / 36 kV, and compact substations up to 3 MVA / 36 kV, serving multiple industries including railways, renewable energy, metro, power utilities, industrial, and distribution companies. TMC Transformers is the only company in India certified by RDSO and is one of the only two companies that make 100 MVA / 220 kV Scott-connected traction transformers for Indian Railways. Furthermore, its manufacturing facility is equipped with in-house engineering, testing, and certification capabilities.",
       "financials": [
         {
@@ -515,13 +332,7 @@
       "peerMedianPE": 34.65,
       "promoterPostPct": 85.89,
       "freshCr": 549.79,
-      "ofsCr": 0,
-      "subscription": {
-        "qib": 0,
-        "nii": 0.69,
-        "retail": 1.92,
-        "overall": 0.55
-      }
+      "ofsCr": 0
     },
     {
       "name": "Shree Balajee Tapes & Packaging",
@@ -536,8 +347,8 @@
       "estListing": 114,
       "estGainPct": 0,
       "dateText": "4 Dec - 8 Dec",
-      "status": "Open",
-      "lastUpdated": "7 Dec 2026",
+      "status": "Closed",
+      "lastUpdated": "8 Dec 2026",
       "about": "Founded in March 2025, Shree Balajee Tapes and Packaging is one of the leading suppliers and manufacturers of BOPP tapes, paper tubes, paper cores, paper cones, HM-HDPE bags and sleeves, box strapping products and other similar packaging products. Its product range is mostly used for packaging, sealing, bundling, winding, storage and transportation applications. Furthermore, the company supplies its product range to various customers including FMCG, printing and packaging, textiles and garments, pharmaceuticals, manufacturing and other industrial sectors. Shree Balajee Tapes and Packaging manufactures products as per the customer’s requirements for dimensions, strength, thickness and other application-specific parameters.",
       "financials": [
         {
@@ -595,28 +406,23 @@
       "peerMedianPE": 44.55,
       "promoterPostPct": 72.3,
       "freshCr": 16.54,
-      "ofsCr": 0,
-      "subscription": {
-        "nii": 0.17,
-        "retail": 0.7,
-        "overall": 0.44
-      }
+      "ofsCr": 0
     },
     {
       "name": "Integris Medtech",
       "segment": "mainboard",
       "detailUrl": "https://ipowatch.in/integris-medtech-ipo-details/",
       "slug": "integris-medtech-ipo-details",
-      "gmp": 12,
-      "gmpText": "+₹ 12",
+      "gmp": 6,
+      "gmpText": "+₹ 6",
       "trend": "up",
       "priceBandUpper": 473,
       "priceBandText": "₹450 - ₹473",
-      "estListing": 485,
-      "estGainPct": 2.54,
+      "estListing": 479,
+      "estGainPct": 1.27,
       "dateText": "4 Dec - 8 Dec",
-      "status": "Open",
-      "lastUpdated": "7 Dec 2026",
+      "status": "Closed",
+      "lastUpdated": "8 Dec 2026",
       "about": "Founded in 2008, Integris Medtech is one of the leading global medical products and laboratory solutions providers in India. The company develops, manufactures, commercialises, and sells a diverse range of medical devices and solutions, including cardiovascular devices, clinical diagnostics, and scientific laboratory solutions. The firm operates its manufacturing facilities across India, Germany, and the Netherlands, and supplies its products to more than 65 international markets across India, Europe, and Southeast Asia. Integris Medtech has two major business segments: Cardiovascular Devices and Laboratory Solutions. Furthermore, the company supplies its products to more than 9500 labs, over 2,000 hospitals and Cath labs, and offers more than 22,000 different products. Furthermore, the firm provides its products and services to laboratories and hospitals across five countries: India, Singapore, Thailand, Malaysia, and the Philippines.",
       "financials": [
         {
@@ -674,29 +480,23 @@
       "peerMedianPE": 43.8,
       "promoterPostPct": 66.28,
       "freshCr": 600,
-      "ofsCr": 512.6,
-      "subscription": {
-        "qib": 0.01,
-        "nii": 0.29,
-        "retail": 0.78,
-        "overall": 0.23
-      }
+      "ofsCr": 512.6
     },
     {
       "name": "Gujarat Victory Forgings",
       "segment": "mainboard",
       "detailUrl": "https://ipowatch.in/gujarat-victory-forgings-ipo-details/",
       "slug": "gujarat-victory-forgings-ipo-details",
-      "gmp": 13,
-      "gmpText": "+₹ 13",
-      "trend": "up",
+      "gmp": 7,
+      "gmpText": "+₹ 7",
+      "trend": "down",
       "priceBandUpper": 152,
       "priceBandText": "₹142 - ₹152",
-      "estListing": 165,
-      "estGainPct": 8.55,
+      "estListing": 159,
+      "estGainPct": 4.61,
       "dateText": "7 Dec - 9 Dec",
       "status": "Open",
-      "lastUpdated": "7 Dec 2026",
+      "lastUpdated": "8 Dec 2026",
       "about": "Founded in September 1990, Gujarat Victory Forgings is one of the leading manufacturers of non-ferrous metal products. The company processes and recycles waste metal to create new metal products. Its product range includes high-purity copper cathodes (99.96%- 99.99% copper) and copper-related products, such as tubes, pipes, ingots, busbars, rods, and master alloys (copper arsenic, phosphorus, nickel, chromium, zirconium, and silicon alloys). Gujarat Victory Forgings operates 3 manufacturing facilities: one in Panchmahals, Gujarat, and two in Vadodara, Gujarat. Its products cater to a wide range of industries including power infrastructure, electric vehicles, construction, renewable energy, and storage.",
       "financials": [
         {
@@ -750,13 +550,7 @@
       "peerMedianPE": 27.52,
       "promoterPostPct": 74.93,
       "freshCr": 98.8,
-      "ofsCr": 182.4,
-      "subscription": {
-        "qib": 0.72,
-        "nii": 1.06,
-        "retail": 0.49,
-        "overall": 0.68
-      }
+      "ofsCr": 182.4
     },
     {
       "name": "Cloud Interiors",
@@ -772,7 +566,7 @@
       "estGainPct": 0,
       "dateText": "7 Dec - 9 Dec",
       "status": "Open",
-      "lastUpdated": "7 Dec 2026",
+      "lastUpdated": "8 Dec 2026",
       "about": "Established in September 2014, Cloud Interiors is one of the growing interior fit-out solutions companies that design, execute, and deliver corporate and commercial interior spaces across India. The company offers complete interior contracting services for offices, laboratories, hospitals, retail outlets, lounges, and other specialized environments. As of February 28, 2026, the company has completed 50+ projects. Its product range consists of a diverse range of fit-out solutions including interior works, HVAC and mechanical installations, electrical systems, furniture, joinery, upholstery, and final finishing activities. Furthermore, it also operates an in-house manufacturing facility for bespoke furniture and upholstery, enabling better quality control, faster execution, and tailored client solutions.",
       "financials": [
         {
@@ -820,13 +614,151 @@
       "peers": [],
       "promoterPostPct": 54.91,
       "freshCr": 36.43,
-      "ofsCr": 6.6,
-      "subscription": {
-        "qib": 9.74,
-        "nii": 6.1,
-        "retail": 0.04,
-        "overall": 1.65
-      }
+      "ofsCr": 6.6
+    },
+    {
+      "name": "Yogiraj Powertech",
+      "segment": "sme",
+      "detailUrl": "https://ipowatch.in/yogiraj-powertech-ipo-details/",
+      "slug": "yogiraj-powertech-ipo-details",
+      "gmp": 15,
+      "gmpText": "+₹ 15",
+      "trend": "up",
+      "priceBandUpper": 81,
+      "priceBandText": "₹81",
+      "estListing": 96,
+      "estGainPct": 18.52,
+      "dateText": "7 Dec - 9 Dec",
+      "status": "Open",
+      "lastUpdated": "8 Dec 2026",
+      "about": null,
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 86.9,
+          "expense": null,
+          "pat": 2.67,
+          "assets": 86.59
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 92.37,
+          "expense": null,
+          "pat": 8.07,
+          "assets": 90.39
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 96.87,
+          "expense": null,
+          "pat": 11.41,
+          "assets": 132.33
+        },
+        {
+          "period": "30 SEPT 2026",
+          "revenue": 31.76,
+          "expense": null,
+          "pat": 3.11,
+          "assets": 113.91
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 27.13,
+        "ronw": 27.13,
+        "ebitdaMargin": 22.8,
+        "patMargin": 11.82,
+        "debtEquity": 1.21,
+        "eps": 7.33,
+        "pe": 11.05,
+        "nav": 27.02
+      },
+      "issuePE": 11.05,
+      "peers": [
+        {
+          "name": "Lakshya Powertech Limited",
+          "pe": 9.94
+        },
+        {
+          "name": "Parth Electricals and Engineering Limited",
+          "pe": 44.02
+        }
+      ],
+      "peerMedianPE": 26.98,
+      "promoterPostPct": 70.5,
+      "freshCr": 52.73,
+      "ofsCr": 0
+    },
+    {
+      "name": "Shreyas Fabtech",
+      "segment": "sme",
+      "detailUrl": "https://ipowatch.in/shreyas-fabtech-ipo-details/",
+      "slug": "shreyas-fabtech-ipo-details",
+      "gmp": 3,
+      "gmpText": "+₹ 3",
+      "trend": "up",
+      "priceBandUpper": 70,
+      "priceBandText": "₹66 - ₹70",
+      "estListing": 73,
+      "estGainPct": 4.29,
+      "dateText": "7 Dec - 9 Dec",
+      "status": "Open",
+      "lastUpdated": "8 Dec 2026",
+      "about": null,
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 35.63,
+          "expense": null,
+          "pat": 4.91,
+          "assets": 29.59
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 77.44,
+          "expense": null,
+          "pat": 9.2,
+          "assets": 40.6
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 67.04,
+          "expense": null,
+          "pat": 13.08,
+          "assets": 67.64
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 18.17,
+          "expense": null,
+          "pat": 2.45,
+          "assets": 68.5
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "down",
+      "fundamentals": {
+        "roe": 40.6,
+        "ronw": 40.6,
+        "ebitdaMargin": 28.52,
+        "patMargin": 20.2,
+        "debtEquity": 0.4,
+        "eps": 8.81,
+        "pe": null,
+        "nav": 26.13
+      },
+      "issuePE": null,
+      "peers": [
+        {
+          "name": "Sambhv Steel Tubes Limited",
+          "pe": 24.76
+        }
+      ],
+      "peerMedianPE": 24.76,
+      "promoterPostPct": 71.97,
+      "freshCr": 40.4,
+      "ofsCr": 0
     }
   ]
 }
