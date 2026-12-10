@@ -1,180 +1,82 @@
 {
-  "generatedAt": "2026-12-09T00:10:38.859Z",
+  "generatedAt": "2026-12-10T04:18:27.240Z",
   "source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
   "disclaimer": "GMP (Grey Market Premium) is an unofficial, speculative indicator from the unregulated grey market and can change daily. Nothing here is investment advice.",
   "trackRecord": null,
   "ipos": [
     {
-      "name": "Encube Ethicals",
+      "name": "Integris Medtech",
       "segment": "mainboard",
-      "detailUrl": "https://ipowatch.in/encube-ethicals-ipo-details/",
-      "slug": "encube-ethicals-ipo-details",
-      "gmp": 237,
-      "gmpText": "+₹ 237",
+      "detailUrl": "https://ipowatch.in/integris-medtech-ipo-details/",
+      "slug": "integris-medtech-ipo-details",
+      "gmp": 3,
+      "gmpText": "+₹ 3",
       "trend": "up",
-      "priceBandUpper": 657,
-      "priceBandText": "₹625 - ₹657",
-      "estListing": 894,
-      "estGainPct": 36.07,
-      "dateText": "3 Dec - 7 Dec",
+      "priceBandUpper": 473,
+      "priceBandText": "₹450 - ₹473",
+      "estListing": 476,
+      "estGainPct": 0.63,
+      "dateText": "4 Dec - 8 Dec",
       "status": "Closed",
-      "lastUpdated": "8 Dec 2026",
-      "about": "Founded in September 1995, Encube Ethicals is one of the leading pharmaceutical formulation companies that manufactures both topical and transdermal dosage forms. The company serves more than 50 countries, including the United States, the UK, Europe, and India. The company operates through 3 main business divisions: Global generics: manufacturing generic medicines and supplying them to the international market. Global CDMO (Contract Development and Manufacturing Organization): manufacturing medicines for other pharmaceutical companies. Indian branded formulations: manufacturing and selling under its own brand Encube Ethicals covers the entire pharmaceutical product lifecycle from Research & Development (R&D), formulation development, manufacturing, Regulatory compliance, and commercialization. Furthermore, the company is growing rapidly in the US topical generics market and building a strong presence in the regulated international market.",
+      "lastUpdated": "10 Dec 2026",
+      "about": "Founded in 2008, Integris Medtech is one of the leading global medical products and laboratory solutions providers in India. The company develops, manufactures, commercialises, and sells a diverse range of medical devices and solutions, including cardiovascular devices, clinical diagnostics, and scientific laboratory solutions. The firm operates its manufacturing facilities across India, Germany, and the Netherlands, and supplies its products to more than 65 international markets across India, Europe, and Southeast Asia. Integris Medtech has two major business segments: Cardiovascular Devices and Laboratory Solutions. Furthermore, the company supplies its products to more than 9500 labs, over 2,000 hospitals and Cath labs, and offers more than 22,000 different products. Furthermore, the firm provides its products and services to laboratories and hospitals across five countries: India, Singapore, Thailand, Malaysia, and the Philippines.",
       "financials": [
         {
           "period": "31 MAR 2024",
-          "revenue": 1098.2,
+          "revenue": 1582.26,
           "expense": null,
-          "pat": 156.1,
-          "assets": 1871.8
+          "pat": -4.88,
+          "assets": 2989.2
         },
         {
           "period": "31 MAR 2025",
-          "revenue": 1369,
+          "revenue": 1959.58,
           "expense": null,
-          "pat": 249.6,
-          "assets": 2300.1
+          "pat": 70.68,
+          "assets": 3641.34
         },
         {
           "period": "31 MAR 2026",
-          "revenue": 1911.8,
+          "revenue": 2656.76,
           "expense": null,
-          "pat": 436.7,
-          "assets": 2792.1
-        },
-        {
-          "period": "30 SEPT 2026",
-          "revenue": 1091.9,
-          "expense": null,
-          "pat": 280.3,
-          "assets": 3107.9
-        }
-      ],
-      "revenueTrend": "down",
-      "patTrend": "up",
-      "fundamentals": {
-        "roe": 25.65,
-        "ronw": 25.21,
-        "ebitdaMargin": 35.88,
-        "patMargin": 23.62,
-        "debtEquity": 0.13,
-        "eps": 14.32,
-        "pe": 45.88,
-        "nav": 64.29
-      },
-      "issuePE": 45.88,
-      "peers": [
-        {
-          "name": "Gland Pharma Limited",
-          "pe": 54.09
-        },
-        {
-          "name": "Rubicon Research Limited",
-          "pe": 120.89
-        },
-        {
-          "name": "Alembic Pharmaceutical s Limited",
-          "pe": 29.69
-        },
-        {
-          "name": "Glenmark Pharmaceutical s Limited",
-          "pe": 56.86
-        },
-        {
-          "name": "Aurobindo Pharma Limited",
-          "pe": 30.03
-        },
-        {
-          "name": "Zydus Lifesciences Limited",
-          "pe": 23.81
-        },
-        {
-          "name": "Dr. Reddy’s Laboratories Limited",
-          "pe": 27.57
-        },
-        {
-          "name": "Lupin Limited",
-          "pe": 17.23
-        }
-      ],
-      "peerMedianPE": 29.86,
-      "promoterPostPct": 71.49,
-      "freshCr": 0,
-      "ofsCr": 2830.79
-    },
-    {
-      "name": "Vishwas Refoils & Consumer",
-      "segment": "sme",
-      "detailUrl": "https://ipowatch.in/vishwas-refoils-consumer-ipo-details/",
-      "slug": "vishwas-refoils-consumer-ipo-details",
-      "gmp": 1,
-      "gmpText": "+₹ 1",
-      "trend": "up",
-      "priceBandUpper": 90,
-      "priceBandText": "₹85 - ₹90",
-      "estListing": 91,
-      "estGainPct": 1.11,
-      "dateText": "3 Dec - 7 Dec",
-      "status": "Closed",
-      "lastUpdated": "8 Dec 2026",
-      "about": "Founded on March 18, 2023, Vishwas Refoils & Consumer Limited is one of the leading manufacturers and processors of Indian edible oils. The company makes a wide range of edible oils, including refined palmolein, sunflower, groundnut, cottonseed, corn, castor, soybean, rice bran oils, filtered mustard oil, and mild mustard oil. The company sells its products under the brand “Vishwas”, in various packaging and price points, including pouches, bottles, jars, and tins. Furthermore, it also supplies edible oils in bulk to other food processing businesses. Its products are used by households and businesses, including bakeries, snack manufacturers, hotels, restaurants, and caterers. Moreover, the company is also involved in the trading of edible oils depending on market conditions.",
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 79.79,
-          "expense": null,
-          "pat": 0.73,
-          "assets": 15.02
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 237.3,
-          "expense": null,
-          "pat": 2.74,
-          "assets": 20.06
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 310.27,
-          "expense": null,
-          "pat": 5.06,
-          "assets": 28.56
+          "pat": 291.65,
+          "assets": 4196.89
         },
         {
           "period": "30 JUN 2026",
-          "revenue": 62.06,
+          "revenue": 744.03,
           "expense": null,
-          "pat": 7.11,
-          "assets": 29.6
+          "pat": 43.9,
+          "assets": 4182.04
         }
       ],
       "revenueTrend": "down",
       "patTrend": "up",
       "fundamentals": {
-        "roe": 45.91,
-        "ronw": 45.91,
-        "ebitdaMargin": 2.5,
-        "patMargin": 1.63,
-        "debtEquity": 0.72,
-        "eps": 7.56,
-        "pe": 11.9,
-        "nav": 22.53
+        "roe": 12.63,
+        "ronw": 7.47,
+        "ebitdaMargin": 15.99,
+        "patMargin": 11.31,
+        "debtEquity": 0.36,
+        "eps": 26.92,
+        "pe": 17.57,
+        "nav": 363.77
       },
-      "issuePE": 11.9,
+      "issuePE": 17.57,
       "peers": [
         {
-          "name": "M. K. Proteins Limited",
-          "pe": 21.61
+          "name": "Laxmi Dental Limited",
+          "pe": 36.06
         },
         {
-          "name": "Kriti Nutrients Limited",
-          "pe": 9.4
+          "name": "Poly Medicure Limited",
+          "pe": 51.55
         }
       ],
-      "peerMedianPE": 15.5,
-      "promoterPostPct": 59.05,
-      "freshCr": 25.78,
-      "ofsCr": 0
+      "peerMedianPE": 43.8,
+      "promoterPostPct": 66.28,
+      "freshCr": 600,
+      "ofsCr": 512.6
     },
     {
       "name": "Travelstack Tech",
@@ -190,7 +92,7 @@
       "estGainPct": 0,
       "dateText": "4 Dec - 8 Dec",
       "status": "Closed",
-      "lastUpdated": "8 Dec 2026",
+      "lastUpdated": "10 Dec 2026",
       "about": "Travelstack Tech is one of the leading technology-based companies that offers a wide range of digital solutions through the TravelPlus platform, especially for the travel and tourism industry. It basically builds platforms and tools helping travel businesses effectively manage bookings and customer engagement. Travelstack develops travel apps with a focus on managing travel operations through innovative, scalable, and user-friendly solutions. Furthermore, the company offers various products and technology services that can help with booking management, travel inventory distribution, and customer engagement. All of its solutions are particularly designed to help travel agencies, tour operators, and travel enterprises to enhance their business operations and offer seamless travel experience.",
       "financials": [
         {
@@ -245,16 +147,16 @@
       "segment": "mainboard",
       "detailUrl": "https://ipowatch.in/tmc-transformers-ipo-details/",
       "slug": "tmc-transformers-ipo-details",
-      "gmp": 15,
-      "gmpText": "+₹ 15",
+      "gmp": 5,
+      "gmpText": "+₹ 5",
       "trend": "up",
       "priceBandUpper": 642,
       "priceBandText": "₹611 - ₹642",
-      "estListing": 657,
-      "estGainPct": 2.34,
+      "estListing": 647,
+      "estGainPct": 0.78,
       "dateText": "4 Dec - 8 Dec",
       "status": "Closed",
-      "lastUpdated": "8 Dec 2026",
+      "lastUpdated": "10 Dec 2026",
       "about": "Founded in February 2009, TMC Transformers is one of the leading transformer makers in India. They design, manufacture, and supply a diverse range of power and distribution transformers in multiple voltage classes. Its product portfolio includes oil-filled transformers up to 160 MVA / 220 kV, dry-type transformers up to 20 MVA / 36 kV, and compact substations up to 3 MVA / 36 kV, serving multiple industries including railways, renewable energy, metro, power utilities, industrial, and distribution companies. TMC Transformers is the only company in India certified by RDSO and is one of the only two companies that make 100 MVA / 220 kV Scott-connected traction transformers for Indian Railways. Furthermore, its manufacturing facility is equipped with in-house engineering, testing, and certification capabilities.",
       "financials": [
         {
@@ -348,7 +250,7 @@
       "estGainPct": 0,
       "dateText": "4 Dec - 8 Dec",
       "status": "Closed",
-      "lastUpdated": "8 Dec 2026",
+      "lastUpdated": "10 Dec 2026",
       "about": "Founded in March 2025, Shree Balajee Tapes and Packaging is one of the leading suppliers and manufacturers of BOPP tapes, paper tubes, paper cores, paper cones, HM-HDPE bags and sleeves, box strapping products and other similar packaging products. Its product range is mostly used for packaging, sealing, bundling, winding, storage and transportation applications. Furthermore, the company supplies its product range to various customers including FMCG, printing and packaging, textiles and garments, pharmaceuticals, manufacturing and other industrial sectors. Shree Balajee Tapes and Packaging manufactures products as per the customer’s requirements for dimensions, strength, thickness and other application-specific parameters.",
       "financials": [
         {
@@ -409,94 +311,20 @@
       "ofsCr": 0
     },
     {
-      "name": "Integris Medtech",
-      "segment": "mainboard",
-      "detailUrl": "https://ipowatch.in/integris-medtech-ipo-details/",
-      "slug": "integris-medtech-ipo-details",
-      "gmp": 6,
-      "gmpText": "+₹ 6",
-      "trend": "up",
-      "priceBandUpper": 473,
-      "priceBandText": "₹450 - ₹473",
-      "estListing": 479,
-      "estGainPct": 1.27,
-      "dateText": "4 Dec - 8 Dec",
-      "status": "Closed",
-      "lastUpdated": "8 Dec 2026",
-      "about": "Founded in 2008, Integris Medtech is one of the leading global medical products and laboratory solutions providers in India. The company develops, manufactures, commercialises, and sells a diverse range of medical devices and solutions, including cardiovascular devices, clinical diagnostics, and scientific laboratory solutions. The firm operates its manufacturing facilities across India, Germany, and the Netherlands, and supplies its products to more than 65 international markets across India, Europe, and Southeast Asia. Integris Medtech has two major business segments: Cardiovascular Devices and Laboratory Solutions. Furthermore, the company supplies its products to more than 9500 labs, over 2,000 hospitals and Cath labs, and offers more than 22,000 different products. Furthermore, the firm provides its products and services to laboratories and hospitals across five countries: India, Singapore, Thailand, Malaysia, and the Philippines.",
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 1582.26,
-          "expense": null,
-          "pat": -4.88,
-          "assets": 2989.2
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 1959.58,
-          "expense": null,
-          "pat": 70.68,
-          "assets": 3641.34
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 2656.76,
-          "expense": null,
-          "pat": 291.65,
-          "assets": 4196.89
-        },
-        {
-          "period": "30 JUN 2026",
-          "revenue": 744.03,
-          "expense": null,
-          "pat": 43.9,
-          "assets": 4182.04
-        }
-      ],
-      "revenueTrend": "down",
-      "patTrend": "up",
-      "fundamentals": {
-        "roe": 12.63,
-        "ronw": 7.47,
-        "ebitdaMargin": 15.99,
-        "patMargin": 11.31,
-        "debtEquity": 0.36,
-        "eps": 26.92,
-        "pe": 17.57,
-        "nav": 363.77
-      },
-      "issuePE": 17.57,
-      "peers": [
-        {
-          "name": "Laxmi Dental Limited",
-          "pe": 36.06
-        },
-        {
-          "name": "Poly Medicure Limited",
-          "pe": 51.55
-        }
-      ],
-      "peerMedianPE": 43.8,
-      "promoterPostPct": 66.28,
-      "freshCr": 600,
-      "ofsCr": 512.6
-    },
-    {
       "name": "Gujarat Victory Forgings",
       "segment": "mainboard",
       "detailUrl": "https://ipowatch.in/gujarat-victory-forgings-ipo-details/",
       "slug": "gujarat-victory-forgings-ipo-details",
-      "gmp": 7,
-      "gmpText": "+₹ 7",
+      "gmp": 1,
+      "gmpText": "+₹ 1",
       "trend": "down",
       "priceBandUpper": 152,
       "priceBandText": "₹142 - ₹152",
-      "estListing": 159,
-      "estGainPct": 4.61,
+      "estListing": 153,
+      "estGainPct": 0.66,
       "dateText": "7 Dec - 9 Dec",
-      "status": "Open",
-      "lastUpdated": "8 Dec 2026",
+      "status": "Closed",
+      "lastUpdated": "10 Dec 2026",
       "about": "Founded in September 1990, Gujarat Victory Forgings is one of the leading manufacturers of non-ferrous metal products. The company processes and recycles waste metal to create new metal products. Its product range includes high-purity copper cathodes (99.96%- 99.99% copper) and copper-related products, such as tubes, pipes, ingots, busbars, rods, and master alloys (copper arsenic, phosphorus, nickel, chromium, zirconium, and silicon alloys). Gujarat Victory Forgings operates 3 manufacturing facilities: one in Panchmahals, Gujarat, and two in Vadodara, Gujarat. Its products cater to a wide range of industries including power infrastructure, electric vehicles, construction, renewable energy, and storage.",
       "financials": [
         {
@@ -559,14 +387,14 @@
       "slug": "cloud-interiors-ipo-details",
       "gmp": 0,
       "gmpText": "₹0",
-      "trend": "flat",
+      "trend": "down",
       "priceBandUpper": 66,
       "priceBandText": "₹64 - ₹66",
       "estListing": 66,
       "estGainPct": 0,
       "dateText": "7 Dec - 9 Dec",
-      "status": "Open",
-      "lastUpdated": "8 Dec 2026",
+      "status": "Closed",
+      "lastUpdated": "10 Dec 2026",
       "about": "Established in September 2014, Cloud Interiors is one of the growing interior fit-out solutions companies that design, execute, and deliver corporate and commercial interior spaces across India. The company offers complete interior contracting services for offices, laboratories, hospitals, retail outlets, lounges, and other specialized environments. As of February 28, 2026, the company has completed 50+ projects. Its product range consists of a diverse range of fit-out solutions including interior works, HVAC and mechanical installations, electrical systems, furniture, joinery, upholstery, and final finishing activities. Furthermore, it also operates an in-house manufacturing facility for bespoke furniture and upholstery, enabling better quality control, faster execution, and tailored client solutions.",
       "financials": [
         {
@@ -621,16 +449,16 @@
       "segment": "sme",
       "detailUrl": "https://ipowatch.in/yogiraj-powertech-ipo-details/",
       "slug": "yogiraj-powertech-ipo-details",
-      "gmp": 15,
-      "gmpText": "+₹ 15",
-      "trend": "up",
+      "gmp": 1,
+      "gmpText": "+₹ 1",
+      "trend": "down",
       "priceBandUpper": 81,
       "priceBandText": "₹81",
-      "estListing": 96,
-      "estGainPct": 18.52,
+      "estListing": 82,
+      "estGainPct": 1.23,
       "dateText": "7 Dec - 9 Dec",
-      "status": "Open",
-      "lastUpdated": "8 Dec 2026",
+      "status": "Closed",
+      "lastUpdated": "10 Dec 2026",
       "about": null,
       "financials": [
         {
@@ -703,8 +531,8 @@
       "estListing": 73,
       "estGainPct": 4.29,
       "dateText": "7 Dec - 9 Dec",
-      "status": "Open",
-      "lastUpdated": "8 Dec 2026",
+      "status": "Closed",
+      "lastUpdated": "10 Dec 2026",
       "about": null,
       "financials": [
         {
@@ -758,6 +586,166 @@
       "peerMedianPE": 24.76,
       "promoterPostPct": 71.97,
       "freshCr": 40.4,
+      "ofsCr": 0
+    },
+    {
+      "name": "Milestone Gears",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/milestone-gears-ipo-details/",
+      "slug": "milestone-gears-ipo-details",
+      "gmp": 5,
+      "gmpText": "+₹ 5",
+      "trend": "up",
+      "priceBandUpper": 222,
+      "priceBandText": "₹211 - ₹222",
+      "estListing": 227,
+      "estGainPct": 2.25,
+      "dateText": "8 Dec - 10 Dec",
+      "status": "Open",
+      "lastUpdated": "10 Dec 2026",
+      "about": "Founded in 1984, Milestone Gears is one of India's leading manufacturers of high-precision, complex engineered transmission components. The company manufactures bull gears, rear axles, spindles, internal ring gears, and bevel gears, serving a wide range of sectors including tractors, construction equipment, electric vehicles (EVs), locomotives, windmills, agricultural, and other heavy industries. The company supplies its products to both Indian and global original equipment manufacturers (OEMs). So far, the company has exported its products to over 10 countries, including the United States, the United Kingdom, Turkey, Germany, Belgium, Italy, Brazil, China, Hungary, and Malaysia. Furthermore, Milestone Gears operates 9 manufacturing facilities situated in Punjab, Haryana, and Himachal Pradesh, covering over 398,000 sq. ft. of built-up area on more than 700,000 sq. ft. of land.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 535.99,
+          "expense": null,
+          "pat": 6.72,
+          "assets": 521.61
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 546.89,
+          "expense": null,
+          "pat": 22.06,
+          "assets": 617.67
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 734.14,
+          "expense": null,
+          "pat": 33.51,
+          "assets": 787.87
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 231.19,
+          "expense": null,
+          "pat": 16.6,
+          "assets": 821.78
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 23.39,
+        "ronw": 20.91,
+        "ebitdaMargin": 19.09,
+        "patMargin": 4.6,
+        "debtEquity": 3.17,
+        "eps": 3.17,
+        "pe": 59.68,
+        "nav": 17.8
+      },
+      "issuePE": 59.68,
+      "peers": [
+        {
+          "name": "Shanthi Gears Ltd",
+          "pe": 38.49
+        },
+        {
+          "name": "Ramkrishna Forgings Ltd",
+          "pe": 23.67
+        },
+        {
+          "name": "Happy Forgings Ltd",
+          "pe": 35.38
+        },
+        {
+          "name": "Sona BLW Precision Forgings Ltd",
+          "pe": 49.38
+        },
+        {
+          "name": "Bharat Forge Ltd",
+          "pe": 69.93
+        }
+      ],
+      "peerMedianPE": 38.49,
+      "promoterPostPct": 59.94,
+      "freshCr": 800,
+      "ofsCr": 175
+    },
+    {
+      "name": "Mehta Hitech",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/mehta-hitech-industries-ipo-details/",
+      "slug": "mehta-hitech-industries-ipo-details",
+      "gmp": 24,
+      "gmpText": "+₹ 24",
+      "trend": "down",
+      "priceBandUpper": 240,
+      "priceBandText": "₹225 - ₹240",
+      "estListing": 264,
+      "estGainPct": 10,
+      "dateText": "8 Dec - 10 Dec",
+      "status": "Open",
+      "lastUpdated": "10 Dec 2026",
+      "about": "Established on June 6, 2000, Mehta Hitech Industries is a prominent manufacturer of computer numerical control (“CNC”) and laser-based machinery and digital printing equipment. The company makes machinery and equipment for leather, textiles, pharmaceuticals, rubber, glass, ceramics, stone, marble, woodworking, metalworking, aerospace and automotive industries. Mehta Hitech operates through 4 product segments: CO2 laser equipment, fibre laser equipment, CNC routers and digital printers. Its CO2 laser is used for engraving, cutting and marking machines Its Fibre laser machines are used for cutting, marking and welding. Its CNC router machines are used for wood, acrylic, stone, granite and non-ferrous metals, along with flatbed cutting plotters. Furthermore, the company also makes and supplies accessories, consumables and spare parts for its machines and provides maintenance and repair services.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 195.58,
+          "expense": null,
+          "pat": 6.61,
+          "assets": 111.88
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 257.52,
+          "expense": null,
+          "pat": 18.53,
+          "assets": 141.95
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 330.27,
+          "expense": null,
+          "pat": 11.98,
+          "assets": 199.9
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 87.53,
+          "expense": null,
+          "pat": 4.32,
+          "assets": 226
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "down",
+      "fundamentals": {
+        "roe": 21.71,
+        "ronw": 17.36,
+        "ebitdaMargin": 6.04,
+        "patMargin": 3.64,
+        "debtEquity": 0.62,
+        "eps": 6.78,
+        "pe": null,
+        "nav": 39.07
+      },
+      "issuePE": null,
+      "peers": [
+        {
+          "name": "Jyoti CNC Automation Limited",
+          "pe": 70.36
+        },
+        {
+          "name": "MacPower CNC Machines Limited",
+          "pe": 61.9
+        }
+      ],
+      "peerMedianPE": 66.13,
+      "promoterPostPct": 69.85,
+      "freshCr": 153.5,
       "ofsCr": 0
     }
   ]
