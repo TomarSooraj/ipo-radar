@@ -1,591 +1,881 @@
 {
-  "generatedAt": "2026-12-10T04:18:27.240Z",
+  "generatedAt": "2026-12-11T06:40:07.764Z",
   "source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
   "disclaimer": "GMP (Grey Market Premium) is an unofficial, speculative indicator from the unregulated grey market and can change daily. Nothing here is investment advice.",
   "trackRecord": null,
   "ipos": [
     {
-      "name": "Integris Medtech",
+      "name": "Atomberg Technologies",
       "segment": "mainboard",
-      "detailUrl": "https://ipowatch.in/integris-medtech-ipo-details/",
-      "slug": "integris-medtech-ipo-details",
-      "gmp": 3,
-      "gmpText": "+₹ 3",
-      "trend": "up",
-      "priceBandUpper": 473,
-      "priceBandText": "₹450 - ₹473",
-      "estListing": 476,
-      "estGainPct": 0.63,
-      "dateText": "4 Dec - 8 Dec",
-      "status": "Closed",
-      "lastUpdated": "10 Dec 2026",
-      "about": "Founded in 2008, Integris Medtech is one of the leading global medical products and laboratory solutions providers in India. The company develops, manufactures, commercialises, and sells a diverse range of medical devices and solutions, including cardiovascular devices, clinical diagnostics, and scientific laboratory solutions. The firm operates its manufacturing facilities across India, Germany, and the Netherlands, and supplies its products to more than 65 international markets across India, Europe, and Southeast Asia. Integris Medtech has two major business segments: Cardiovascular Devices and Laboratory Solutions. Furthermore, the company supplies its products to more than 9500 labs, over 2,000 hospitals and Cath labs, and offers more than 22,000 different products. Furthermore, the firm provides its products and services to laboratories and hospitals across five countries: India, Singapore, Thailand, Malaysia, and the Philippines.",
+      "detailUrl": "https://ipowatch.in/atomberg-technologies-ipo-details/",
+      "slug": "atomberg-technologies-ipo-details",
+      "gmp": 40,
+      "gmpText": "+₹ 40",
+      "trend": "down",
+      "priceBandUpper": 127,
+      "priceBandText": "₹127",
+      "estListing": 167,
+      "estGainPct": 31.5,
+      "dateText": "11 Dec - 15 Dec",
+      "status": "Open",
+      "lastUpdated": "11 Dec 2026",
+      "about": "Established in April 2012, Atomberg Technologies makes consumer appliances including home appliances and kitchen appliances for Indian households. The company also designs, manufactures and supplies proprietary components, including motors and electronic controllers serving businesses across various industries. The company has its in-house technology covering motor design, power electronics, control systems, firmware, software, connectivity and product design. Its product range includes home appliances such as ceiling fans, other types of fans and smart locks, as well as kitchen appliances such as mixer grinders, water purifiers and cold-pressed juicers. Atomberg operates an integrated manufacturing facility in Pune, Maharashtra, where it manufactures various products, including ceiling, table, pedestal, wall, and exhaust fans, as well as smart locks.",
       "financials": [
         {
           "period": "31 MAR 2024",
-          "revenue": 1582.26,
+          "revenue": 825.93,
           "expense": null,
-          "pat": -4.88,
-          "assets": 2989.2
+          "pat": -199.08,
+          "assets": 844.97
         },
         {
           "period": "31 MAR 2025",
-          "revenue": 1959.58,
+          "revenue": 1000.65,
           "expense": null,
-          "pat": 70.68,
-          "assets": 3641.34
+          "pat": -117.41,
+          "assets": 951.12
         },
         {
           "period": "31 MAR 2026",
-          "revenue": 2656.76,
+          "revenue": 1324.03,
           "expense": null,
-          "pat": 291.65,
-          "assets": 4196.89
+          "pat": -148.88,
+          "assets": 1194.64
+        }
+      ],
+      "revenueTrend": "up",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": -67.05,
+        "ronw": -67.05,
+        "ebitdaMargin": -2.87,
+        "patMargin": null,
+        "debtEquity": null,
+        "eps": -2.89,
+        "pe": -43.94,
+        "nav": 5.21
+      },
+      "issuePE": -43.94,
+      "promoterPostPct": 25.93,
+      "freshCr": 425,
+      "ofsCr": 904.57
+    },
+    {
+      "name": "Oravel Stays (Oyo)",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/oravel-stays-ipo-details/",
+      "slug": "oravel-stays-ipo-details",
+      "gmp": 0.6,
+      "gmpText": "+₹ 0.6",
+      "trend": "down",
+      "priceBandUpper": 13,
+      "priceBandText": "₹13",
+      "estListing": 13.6,
+      "estGainPct": 4.62,
+      "dateText": "11 Dec - 15 Dec",
+      "status": "Open",
+      "lastUpdated": "11 Dec 2026",
+      "about": "Founded in 2012, Oravel Stays Limited, widely known as OYO, is a multinational hospitality company that helps property owners and travelers find affordable and quality accommodation. The company offers a diverse range of portfolio of accommodation formats under brands such as OYO Rooms, OYO Townhouse, OYO Homes, Capital O, Palette, Collection O, and Sunday Hotels, serving travelers, business guests, families, and long-stay customers across multiple countries. OYO works with hotels, homes, resorts and other accommodation providers, enabling businesses to use OYO's technology, brand name and operational expertise to improve revenue, attract customers, and increase room bookings. Its technology-driven platform lets customers discover, compare, and book accommodations easily, providing a hassle-free booking experience.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 5541.59,
+          "expense": null,
+          "pat": 229.58,
+          "assets": 6443.47
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 6325.89,
+          "expense": null,
+          "pat": 244.82,
+          "assets": 16695.32
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 9697.93,
+          "expense": null,
+          "pat": 994.18,
+          "assets": 20019.9
         },
         {
           "period": "30 JUN 2026",
-          "revenue": 744.03,
+          "revenue": 2884.34,
           "expense": null,
-          "pat": 43.9,
-          "assets": 4182.04
+          "pat": 353.02,
+          "assets": 20744.02
         }
       ],
       "revenueTrend": "down",
       "patTrend": "up",
       "fundamentals": {
-        "roe": 12.63,
-        "ronw": 7.47,
-        "ebitdaMargin": 15.99,
-        "patMargin": 11.31,
-        "debtEquity": 0.36,
-        "eps": 26.92,
-        "pe": 17.57,
-        "nav": 363.77
+        "roe": null,
+        "ronw": 15.17,
+        "ebitdaMargin": null,
+        "patMargin": null,
+        "debtEquity": 1.67,
+        "eps": 0.66,
+        "pe": 19.7,
+        "nav": 4.51
       },
-      "issuePE": 17.57,
+      "issuePE": 19.7,
       "peers": [
         {
-          "name": "Laxmi Dental Limited",
-          "pe": 36.06
+          "name": "Itc Hotels Ltd.",
+          "pe": 50.67
         },
         {
-          "name": "Poly Medicure Limited",
-          "pe": 51.55
+          "name": "The Indian Hotels Company Limited",
+          "pe": 61.88
+        },
+        {
+          "name": "Lemon Tree Hotels Ltd.",
+          "pe": 43.22
+        },
+        {
+          "name": "Tbo Tek Ltd.",
+          "pe": 65.97
         }
       ],
-      "peerMedianPE": 43.8,
-      "promoterPostPct": 66.28,
-      "freshCr": 600,
-      "ofsCr": 512.6
-    },
-    {
-      "name": "Travelstack Tech",
-      "segment": "mainboard",
-      "detailUrl": "https://ipowatch.in/travelstack-tech-ipo-details/",
-      "slug": "travelstack-tech-ipo-details",
-      "gmp": 0,
-      "gmpText": "₹0",
-      "trend": "flat",
-      "priceBandUpper": 175,
-      "priceBandText": "₹166 - ₹175",
-      "estListing": 175,
-      "estGainPct": 0,
-      "dateText": "4 Dec - 8 Dec",
-      "status": "Closed",
-      "lastUpdated": "10 Dec 2026",
-      "about": "Travelstack Tech is one of the leading technology-based companies that offers a wide range of digital solutions through the TravelPlus platform, especially for the travel and tourism industry. It basically builds platforms and tools helping travel businesses effectively manage bookings and customer engagement. Travelstack develops travel apps with a focus on managing travel operations through innovative, scalable, and user-friendly solutions. Furthermore, the company offers various products and technology services that can help with booking management, travel inventory distribution, and customer engagement. All of its solutions are particularly designed to help travel agencies, tour operators, and travel enterprises to enhance their business operations and offer seamless travel experience.",
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 559.08,
-          "expense": null,
-          "pat": -114.07,
-          "assets": 199.09
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 725.22,
-          "expense": null,
-          "pat": -6.27,
-          "assets": 220.79
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 975.07,
-          "expense": null,
-          "pat": 43.16,
-          "assets": 322.23
-        },
-        {
-          "period": "30 JUN 2026",
-          "revenue": 236.07,
-          "expense": null,
-          "pat": 2.97,
-          "assets": 345.71
-        }
-      ],
-      "revenueTrend": "down",
-      "patTrend": "up",
-      "fundamentals": {
-        "roe": 26.63,
-        "ronw": 26.63,
-        "ebitdaMargin": 3.19,
-        "patMargin": 4.46,
-        "debtEquity": 0.46,
-        "eps": 2.96,
-        "pe": 59.12,
-        "nav": 13.16
-      },
-      "issuePE": 59.12,
-      "peers": [],
-      "promoterPostPct": 18.1,
-      "freshCr": 200,
-      "ofsCr": 462.65
-    },
-    {
-      "name": "Tmc Transformers",
-      "segment": "mainboard",
-      "detailUrl": "https://ipowatch.in/tmc-transformers-ipo-details/",
-      "slug": "tmc-transformers-ipo-details",
-      "gmp": 5,
-      "gmpText": "+₹ 5",
-      "trend": "up",
-      "priceBandUpper": 642,
-      "priceBandText": "₹611 - ₹642",
-      "estListing": 647,
-      "estGainPct": 0.78,
-      "dateText": "4 Dec - 8 Dec",
-      "status": "Closed",
-      "lastUpdated": "10 Dec 2026",
-      "about": "Founded in February 2009, TMC Transformers is one of the leading transformer makers in India. They design, manufacture, and supply a diverse range of power and distribution transformers in multiple voltage classes. Its product portfolio includes oil-filled transformers up to 160 MVA / 220 kV, dry-type transformers up to 20 MVA / 36 kV, and compact substations up to 3 MVA / 36 kV, serving multiple industries including railways, renewable energy, metro, power utilities, industrial, and distribution companies. TMC Transformers is the only company in India certified by RDSO and is one of the only two companies that make 100 MVA / 220 kV Scott-connected traction transformers for Indian Railways. Furthermore, its manufacturing facility is equipped with in-house engineering, testing, and certification capabilities.",
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 248,
-          "expense": null,
-          "pat": 15.1,
-          "assets": 94.52
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 273.16,
-          "expense": null,
-          "pat": 46.65,
-          "assets": 172.12
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 419.65,
-          "expense": null,
-          "pat": 95.71,
-          "assets": 395.2
-        },
-        {
-          "period": "30 JUN 2026",
-          "revenue": 151.59,
-          "expense": null,
-          "pat": -6.36,
-          "assets": 496.81
-        }
-      ],
-      "revenueTrend": "down",
-      "patTrend": "down",
-      "fundamentals": {
-        "roe": 75.21,
-        "ronw": 62.28,
-        "ebitdaMargin": 31.89,
-        "patMargin": 22.94,
-        "debtEquity": 0.13,
-        "eps": 13.51,
-        "pe": 47.52,
-        "nav": 26.27
-      },
-      "issuePE": 47.52,
-      "peers": [
-        {
-          "name": "Transformers & Rectifiers India Limited",
-          "pe": 37.56
-        },
-        {
-          "name": "Voltamp Transformers Limited",
-          "pe": 34.65
-        },
-        {
-          "name": "Atlanta Electricals Limited",
-          "pe": 67.46
-        },
-        {
-          "name": "Shilchar Technologies Limited",
-          "pe": 33.22
-        },
-        {
-          "name": "Marsons Limited",
-          "pe": 43.59
-        },
-        {
-          "name": "Indo Tech Transformers Limited",
-          "pe": 33.27
-        },
-        {
-          "name": "Danish Power Limited",
-          "pe": 29.31
-        }
-      ],
-      "peerMedianPE": 34.65,
-      "promoterPostPct": 85.89,
-      "freshCr": 549.79,
+      "peerMedianPE": 56.28,
+      "promoterPostPct": 0,
+      "freshCr": 3350,
       "ofsCr": 0
     },
     {
-      "name": "Shree Balajee Tapes & Packaging",
+      "name": "Govindah Nutrition",
       "segment": "sme",
-      "detailUrl": "https://ipowatch.in/shree-balajee-tapes-packaging-ipo-details/",
-      "slug": "shree-balajee-tapes-packaging-ipo-details",
-      "gmp": 0,
-      "gmpText": "₹0",
-      "trend": "flat",
-      "priceBandUpper": 114,
-      "priceBandText": "₹114",
-      "estListing": 114,
-      "estGainPct": 0,
-      "dateText": "4 Dec - 8 Dec",
-      "status": "Closed",
-      "lastUpdated": "10 Dec 2026",
-      "about": "Founded in March 2025, Shree Balajee Tapes and Packaging is one of the leading suppliers and manufacturers of BOPP tapes, paper tubes, paper cores, paper cones, HM-HDPE bags and sleeves, box strapping products and other similar packaging products. Its product range is mostly used for packaging, sealing, bundling, winding, storage and transportation applications. Furthermore, the company supplies its product range to various customers including FMCG, printing and packaging, textiles and garments, pharmaceuticals, manufacturing and other industrial sectors. Shree Balajee Tapes and Packaging manufactures products as per the customer’s requirements for dimensions, strength, thickness and other application-specific parameters.",
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 8.29,
-          "expense": null,
-          "pat": 0.79,
-          "assets": 7.83
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 11.62,
-          "expense": null,
-          "pat": 1.29,
-          "assets": 8.22
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 14.17,
-          "expense": null,
-          "pat": 2.8,
-          "assets": 13.68
-        },
-        {
-          "period": "30 SEPT 2026",
-          "revenue": 8.24,
-          "expense": null,
-          "pat": 2.01,
-          "assets": 22.97
-        }
-      ],
-      "revenueTrend": "down",
-      "patTrend": "up",
-      "fundamentals": {
-        "roe": 51.57,
-        "ronw": 51.57,
-        "ebitdaMargin": 28,
-        "patMargin": 19.95,
-        "debtEquity": 0.38,
-        "eps": 6.95,
-        "pe": 16.4,
-        "nav": 16.95
-      },
-      "issuePE": 16.4,
-      "peers": [
-        {
-          "name": "Sonal Adhesive Limited",
-          "pe": 57.75
-        },
-        {
-          "name": "Srivasavi Adhesive Limited",
-          "pe": 31.34
-        }
-      ],
-      "peerMedianPE": 44.55,
-      "promoterPostPct": 72.3,
-      "freshCr": 16.54,
-      "ofsCr": 0
-    },
-    {
-      "name": "Gujarat Victory Forgings",
-      "segment": "mainboard",
-      "detailUrl": "https://ipowatch.in/gujarat-victory-forgings-ipo-details/",
-      "slug": "gujarat-victory-forgings-ipo-details",
-      "gmp": 1,
-      "gmpText": "+₹ 1",
-      "trend": "down",
-      "priceBandUpper": 152,
-      "priceBandText": "₹142 - ₹152",
-      "estListing": 153,
-      "estGainPct": 0.66,
-      "dateText": "7 Dec - 9 Dec",
-      "status": "Closed",
-      "lastUpdated": "10 Dec 2026",
-      "about": "Founded in September 1990, Gujarat Victory Forgings is one of the leading manufacturers of non-ferrous metal products. The company processes and recycles waste metal to create new metal products. Its product range includes high-purity copper cathodes (99.96%- 99.99% copper) and copper-related products, such as tubes, pipes, ingots, busbars, rods, and master alloys (copper arsenic, phosphorus, nickel, chromium, zirconium, and silicon alloys). Gujarat Victory Forgings operates 3 manufacturing facilities: one in Panchmahals, Gujarat, and two in Vadodara, Gujarat. Its products cater to a wide range of industries including power infrastructure, electric vehicles, construction, renewable energy, and storage.",
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 515.46,
-          "expense": null,
-          "pat": 9.31,
-          "assets": 181.27
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 614.11,
-          "expense": null,
-          "pat": 20.38,
-          "assets": 251.36
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 834.1,
-          "expense": null,
-          "pat": 49.92,
-          "assets": 322.31
-        },
-        {
-          "period": "30 JUN 2026",
-          "revenue": 287.82,
-          "expense": null,
-          "pat": 15.22,
-          "assets": 326.12
-        }
-      ],
-      "revenueTrend": "down",
-      "patTrend": "up",
-      "fundamentals": {
-        "roe": 36.42,
-        "ronw": 37.19,
-        "ebitdaMargin": 6.77,
-        "patMargin": 6.11,
-        "debtEquity": 0.3,
-        "eps": 7.4,
-        "pe": 27.52,
-        "nav": 19.9
-      },
-      "issuePE": 27.52,
-      "peers": [
-        {
-          "name": "Jain Resource Recycling Ltd",
-          "pe": 27.52
-        }
-      ],
-      "peerMedianPE": 27.52,
-      "promoterPostPct": 74.93,
-      "freshCr": 98.8,
-      "ofsCr": 182.4
-    },
-    {
-      "name": "Cloud Interiors",
-      "segment": "sme",
-      "detailUrl": "https://ipowatch.in/cloud-interiors-ipo-details/",
-      "slug": "cloud-interiors-ipo-details",
-      "gmp": 0,
-      "gmpText": "₹0",
-      "trend": "down",
-      "priceBandUpper": 66,
-      "priceBandText": "₹64 - ₹66",
-      "estListing": 66,
-      "estGainPct": 0,
-      "dateText": "7 Dec - 9 Dec",
-      "status": "Closed",
-      "lastUpdated": "10 Dec 2026",
-      "about": "Established in September 2014, Cloud Interiors is one of the growing interior fit-out solutions companies that design, execute, and deliver corporate and commercial interior spaces across India. The company offers complete interior contracting services for offices, laboratories, hospitals, retail outlets, lounges, and other specialized environments. As of February 28, 2026, the company has completed 50+ projects. Its product range consists of a diverse range of fit-out solutions including interior works, HVAC and mechanical installations, electrical systems, furniture, joinery, upholstery, and final finishing activities. Furthermore, it also operates an in-house manufacturing facility for bespoke furniture and upholstery, enabling better quality control, faster execution, and tailored client solutions.",
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 28.28,
-          "expense": null,
-          "pat": 10.88,
-          "assets": 21.21
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 33,
-          "expense": null,
-          "pat": 33.02,
-          "assets": 31.38
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 51.19,
-          "expense": null,
-          "pat": 8.49,
-          "assets": 63.62
-        },
-        {
-          "period": "30 JUN 2026",
-          "revenue": 13.37,
-          "expense": null,
-          "pat": 2.28,
-          "assets": 68.86
-        }
-      ],
-      "revenueTrend": "down",
-      "patTrend": "down",
-      "fundamentals": {
-        "roe": 39.28,
-        "ronw": 9.87,
-        "ebitdaMargin": 26.56,
-        "patMargin": 16.59,
-        "debtEquity": 0.92,
-        "eps": 6.69,
-        "pe": 9.87,
-        "nav": 399.21
-      },
-      "issuePE": 9.87,
-      "peers": [],
-      "promoterPostPct": 54.91,
-      "freshCr": 36.43,
-      "ofsCr": 6.6
-    },
-    {
-      "name": "Yogiraj Powertech",
-      "segment": "sme",
-      "detailUrl": "https://ipowatch.in/yogiraj-powertech-ipo-details/",
-      "slug": "yogiraj-powertech-ipo-details",
-      "gmp": 1,
-      "gmpText": "+₹ 1",
-      "trend": "down",
-      "priceBandUpper": 81,
-      "priceBandText": "₹81",
-      "estListing": 82,
-      "estGainPct": 1.23,
-      "dateText": "7 Dec - 9 Dec",
-      "status": "Closed",
-      "lastUpdated": "10 Dec 2026",
-      "about": null,
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 86.9,
-          "expense": null,
-          "pat": 2.67,
-          "assets": 86.59
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 92.37,
-          "expense": null,
-          "pat": 8.07,
-          "assets": 90.39
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 96.87,
-          "expense": null,
-          "pat": 11.41,
-          "assets": 132.33
-        },
-        {
-          "period": "30 SEPT 2026",
-          "revenue": 31.76,
-          "expense": null,
-          "pat": 3.11,
-          "assets": 113.91
-        }
-      ],
-      "revenueTrend": "down",
-      "patTrend": "up",
-      "fundamentals": {
-        "roe": 27.13,
-        "ronw": 27.13,
-        "ebitdaMargin": 22.8,
-        "patMargin": 11.82,
-        "debtEquity": 1.21,
-        "eps": 7.33,
-        "pe": 11.05,
-        "nav": 27.02
-      },
-      "issuePE": 11.05,
-      "peers": [
-        {
-          "name": "Lakshya Powertech Limited",
-          "pe": 9.94
-        },
-        {
-          "name": "Parth Electricals and Engineering Limited",
-          "pe": 44.02
-        }
-      ],
-      "peerMedianPE": 26.98,
-      "promoterPostPct": 70.5,
-      "freshCr": 52.73,
-      "ofsCr": 0
-    },
-    {
-      "name": "Shreyas Fabtech",
-      "segment": "sme",
-      "detailUrl": "https://ipowatch.in/shreyas-fabtech-ipo-details/",
-      "slug": "shreyas-fabtech-ipo-details",
-      "gmp": 3,
-      "gmpText": "+₹ 3",
+      "detailUrl": "https://ipowatch.in/govindah-nutrition-ipo-details/",
+      "slug": "govindah-nutrition-ipo-details",
+      "gmp": 10,
+      "gmpText": "+₹ 10",
       "trend": "up",
-      "priceBandUpper": 70,
-      "priceBandText": "₹66 - ₹70",
-      "estListing": 73,
-      "estGainPct": 4.29,
-      "dateText": "7 Dec - 9 Dec",
-      "status": "Closed",
-      "lastUpdated": "10 Dec 2026",
-      "about": null,
+      "priceBandUpper": 178,
+      "priceBandText": "₹178",
+      "estListing": 188,
+      "estGainPct": 5.62,
+      "dateText": "11 Dec - 15 Dec",
+      "status": "Open",
+      "lastUpdated": "11 Dec 2026",
+      "about": "Founded on November 7, 2017, Govindah Nutrition collects, processes and distributes packaged milk and milk-based products under the brand “Govin”. Its packaged dairy products include 6 unique variants of milk & dairy products including curd (dahi), chaach, paneer and ghee. Its milk portfolio includes full cream milk, cow milk, enriched standard milk, daily fresh toned milk and double-toned milk. Govindah Nutrition operates an automated, SCADA-controlled milk processing facility spread across 8 acres at Village Chayani, Kalapipal Tehsil, Shajapur district, Madhya Pradesh. The facility can process up to 1 lakh litres of milk per day, and they are planning to expand it to 2 lakh litres per day. It can produce up to 8,000 kg of ghee, 2,000 kg of dahi, 1,500 kg of paneer, and 3,000 litres of chaach per day.",
       "financials": [
         {
           "period": "31 MAR 2024",
-          "revenue": 35.63,
+          "revenue": 139.57,
           "expense": null,
-          "pat": 4.91,
-          "assets": 29.59
+          "pat": 3.27,
+          "assets": 64.63
         },
         {
           "period": "31 MAR 2025",
-          "revenue": 77.44,
+          "revenue": 177.2,
           "expense": null,
-          "pat": 9.2,
-          "assets": 40.6
+          "pat": 8.01,
+          "assets": 88.29
         },
         {
           "period": "31 MAR 2026",
-          "revenue": 67.04,
+          "revenue": 225.37,
           "expense": null,
-          "pat": 13.08,
-          "assets": 67.64
+          "pat": 12.21,
+          "assets": 109.51
         },
         {
           "period": "30 JUN 2026",
-          "revenue": 18.17,
+          "revenue": 64.54,
           "expense": null,
-          "pat": 2.45,
-          "assets": 68.5
+          "pat": 4.26,
+          "assets": 114.28
         }
       ],
       "revenueTrend": "down",
-      "patTrend": "down",
+      "patTrend": "up",
       "fundamentals": {
-        "roe": 40.6,
-        "ronw": 40.6,
-        "ebitdaMargin": 28.52,
-        "patMargin": 20.2,
-        "debtEquity": 0.4,
-        "eps": 8.81,
+        "roe": 37.58,
+        "ronw": 37.58,
+        "ebitdaMargin": 9.29,
+        "patMargin": 5.44,
+        "debtEquity": 1.37,
+        "eps": 10.86,
         "pe": null,
-        "nav": 26.13
+        "nav": 34.2
       },
       "issuePE": null,
       "peers": [
         {
-          "name": "Sambhv Steel Tubes Limited",
-          "pe": 24.76
+          "name": "Parag Milk Foods Limited",
+          "pe": 28.52
+        },
+        {
+          "name": "Heritage Foods Limited",
+          "pe": 22.69
+        },
+        {
+          "name": "Hatsun Agro Product Limited",
+          "pe": 67.14
+        },
+        {
+          "name": "Dodla Dairy Limited",
+          "pe": 21.91
         }
       ],
-      "peerMedianPE": 24.76,
-      "promoterPostPct": 71.97,
-      "freshCr": 40.4,
+      "peerMedianPE": 25.61,
+      "promoterPostPct": 64.85,
+      "freshCr": 72.08,
+      "ofsCr": 0
+    },
+    {
+      "name": "Social Worth Technologies",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/social-worth-technologies-ipo-details/",
+      "slug": "social-worth-technologies-ipo-details",
+      "gmp": 2,
+      "gmpText": "+₹ 2",
+      "trend": "down",
+      "priceBandUpper": 179,
+      "priceBandText": "₹179",
+      "estListing": 181,
+      "estGainPct": 1.12,
+      "dateText": "10 Dec - 14 Dec",
+      "status": "Open",
+      "lastUpdated": "11 Dec 2026",
+      "about": "Founded in October 2015, Social Worth Technologies (Fibe) is a leading digital lending platform offering consumer financing solutions to India's aspirational middle-income population. The company provides personal loans (PL) and purpose-driven financing (PDF) solutions through its fully digital lending platform across education, healthcare, insurance, travel, rooftop solar, e-commerce, and other consumption categories. Fibe uses artificial intelligence (AI), machine learning (ML), and data science for customer onboarding, underwriting, risk management, fraud detection, operations, and collections to deliver fast, paperless credit solutions. The company has built a nationwide network of more than 10,387 merchant locations. The company offers loans through its mobile app and manages the entire loan process digitally, from application to repayment.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 780.09,
+          "expense": null,
+          "pat": 101.25,
+          "assets": 2625.77
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 1224.86,
+          "expense": null,
+          "pat": 113.73,
+          "assets": 3769.36
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 1601.47,
+          "expense": null,
+          "pat": 257.47,
+          "assets": 6080.74
+        },
+        {
+          "period": "30 SEPT 2026",
+          "revenue": 1116.34,
+          "expense": null,
+          "pat": 224.59,
+          "assets": 7189.54
+        }
+      ],
+      "revenueTrend": "up",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 13.23,
+        "ronw": 14.95,
+        "ebitdaMargin": null,
+        "patMargin": 12.8,
+        "debtEquity": 1.63,
+        "eps": 8.6,
+        "pe": null,
+        "nav": 68
+      },
+      "issuePE": null,
+      "peers": [
+        {
+          "name": "Moneyview Limited",
+          "pe": 34.29
+        },
+        {
+          "name": "OnEMI Technology Solutions Limited",
+          "pe": 15.34
+        },
+        {
+          "name": "Poonawalla Fincorp Ltd",
+          "pe": 73.16
+        },
+        {
+          "name": "Sbi Cards And Payment Services Ltd",
+          "pe": 24.7
+        },
+        {
+          "name": "Bajaj Finance Ltd",
+          "pe": 35.56
+        }
+      ],
+      "peerMedianPE": 34.29,
+      "promoterPostPct": 0,
+      "freshCr": 750.42,
+      "ofsCr": 668.39
+    },
+    {
+      "name": "Lalbaba Engineering",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/lalbaba-engineering-ipo-details/",
+      "slug": "lalbaba-engineering-ipo-details",
+      "gmp": 83,
+      "gmpText": "+₹ 83",
+      "trend": "down",
+      "priceBandUpper": 422,
+      "priceBandText": "₹422",
+      "estListing": 505,
+      "estGainPct": 19.67,
+      "dateText": "10 Dec - 14 Dec",
+      "status": "Open",
+      "lastUpdated": "11 Dec 2026",
+      "about": "Established in 2006, Lalbaba Engineering is an Engineering company that focuses on manufacturing high-performance seamless tubes, precision forgings, and integrated rail systems. The company operates through its 3 different business segments: Tubular Solutions, Forging Solutions and Railway Systems. Tubular Solutions: it designs and manufactures cold-finished seamless tubes in carbon, alloy, and stainless steel grades serving the automotive, railways, energy, and industrial industries. Forging Solutions: they manufacture precision-forged components for high-stress, high-performance applications. Railway Systems: it manufactures assemblies for bogies and brake systems and handles railway projects including coach conversions and wagon rebuilds. Lalbaba Engineering combines advanced metallurgy, precision manufacturing, and turnkey solutions to cater to critical industries like railways, automotive, energy, and industrial infrastructure.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 600.44,
+          "expense": null,
+          "pat": 26.61,
+          "assets": 435.66
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 773.45,
+          "expense": null,
+          "pat": 42.44,
+          "assets": 586.96
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 1097.95,
+          "expense": null,
+          "pat": 71.36,
+          "assets": 771.54
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 221.51,
+          "expense": null,
+          "pat": 14.69,
+          "assets": 732.42
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "down",
+      "fundamentals": {
+        "roe": 27.93,
+        "ronw": 28.07,
+        "ebitdaMargin": 13.75,
+        "patMargin": 6.5,
+        "debtEquity": 1.44,
+        "eps": 5.8,
+        "pe": null,
+        "nav": 23.67
+      },
+      "issuePE": null,
+      "peers": [
+        {
+          "name": "Goodluck India Limited",
+          "pe": 28.64
+        },
+        {
+          "name": "Tube Investments of India Limited",
+          "pe": 70.21
+        },
+        {
+          "name": "Venus Pipes & Tubes Limited",
+          "pe": 34.96
+        },
+        {
+          "name": "Frontier Springs Limited",
+          "pe": 29.66
+        },
+        {
+          "name": "Jupiter Wagons Limited",
+          "pe": 52.95
+        },
+        {
+          "name": "Texmaco Rail & Engineering Limited",
+          "pe": 25.17
+        },
+        {
+          "name": "Titagarh Rail Systems Limited",
+          "pe": 82.29
+        }
+      ],
+      "peerMedianPE": 34.96,
+      "promoterPostPct": 0,
+      "freshCr": 680,
+      "ofsCr": 287
+    },
+    {
+      "name": "InCred Holdings",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/incred-holdings-ipo-details/",
+      "slug": "incred-holdings-ipo-details",
+      "gmp": 1.25,
+      "gmpText": "+₹ 1.25",
+      "trend": "down",
+      "priceBandUpper": 130,
+      "priceBandText": "₹130",
+      "estListing": 131.25,
+      "estGainPct": 0.96,
+      "dateText": "9 Dec - 11 Dec",
+      "status": "Open",
+      "lastUpdated": "11 Dec 2026",
+      "about": "Incorporated on 3rd January, 2011, InCred Holdings is a diversified financial services provider. It is an NBFC that offers business loans, student loans, secured MSME loans, and lending to financial institutions. Furthermore, the company derives a major portion of its business through its material subsidiary, InCred Financial Services Limited (IFSL), a middle-layer NBFC company. InCred is registered as a merchant banker with SEBI and has been involved in services such as third-party syndication, debt arrangement, debt advisory, corporate consultancy, debt-funded fundraising, and referral services. Moreover, InCred Holdings focuses on implementing AI-powered technology for processing loan applications, checking borrowers' eligibility, collecting payments, and providing customer support.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 1296.13,
+          "expense": null,
+          "pat": 309.04,
+          "assets": 8767.62
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 1893.77,
+          "expense": null,
+          "pat": 373.15,
+          "assets": 12500.53
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 2572.72,
+          "expense": null,
+          "pat": 415.73,
+          "assets": 15720.14
+        },
+        {
+          "period": "30 SEPT 2026",
+          "revenue": 1612.99,
+          "expense": null,
+          "pat": 320.5,
+          "assets": 19272.55
+        }
+      ],
+      "revenueTrend": "up",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 10.2,
+        "ronw": 10.2,
+        "ebitdaMargin": null,
+        "patMargin": 11.41,
+        "debtEquity": 2.52,
+        "eps": 6.37,
+        "pe": null,
+        "nav": 66.3
+      },
+      "issuePE": null,
+      "peers": [
+        {
+          "name": "SBFC Limited",
+          "pe": 20.83
+        },
+        {
+          "name": "Five-Star Business Finance Limited",
+          "pe": 11.44
+        },
+        {
+          "name": "SBI Cards & Payment Service Limited",
+          "pe": 25.87
+        },
+        {
+          "name": "Poonawalla Fincorp Limited",
+          "pe": 75.29
+        },
+        {
+          "name": "Aditya Birla Capital Limited",
+          "pe": 29.63
+        },
+        {
+          "name": "HDB Financial Services Limited",
+          "pe": 18.07
+        },
+        {
+          "name": "Bajaj Finance Limited",
+          "pe": 37.08
+        }
+      ],
+      "peerMedianPE": 25.87,
+      "promoterPostPct": 19.38,
+      "freshCr": 750,
+      "ofsCr": 744.05
+    },
+    {
+      "name": "Aditya Creative Ornaments",
+      "segment": "sme",
+      "detailUrl": "https://ipowatch.in/aditya-creative-ornaments-ipo-details/",
+      "slug": "aditya-creative-ornaments-ipo-details",
+      "gmp": 2,
+      "gmpText": "+₹ 2",
+      "trend": "up",
+      "priceBandUpper": 106,
+      "priceBandText": "₹106",
+      "estListing": 108,
+      "estGainPct": 1.89,
+      "dateText": "9 Dec - 11 Dec",
+      "status": "Open",
+      "lastUpdated": "11 Dec 2026",
+      "about": "Aditya Creative Ornaments specializes in designing, developing and manufacturing a wide range of contemporary and lightweight gold jewellery on a B2B model. The company manufactures gold jewellery at different gold purity levels, including 14 Carat, 18 Carat, 20 Carat and 22 Carat, serving a wide range of B2B clients. Its product portfolio consists of a diverse range of gold jewellery such as rings, earrings, pendants, necklaces, bracelets, and other jewellery suitable for daily wear, festive occasions and bridal collections. Furthermore, Aditya Creative also manufactures jewellery studded with cubic zirconia (\"CZ\"), colored stones and other decorative embellishments according to the customers' requirements and current market trends.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 58,
+          "expense": null,
+          "pat": 2.53,
+          "assets": 12.15
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 70.57,
+          "expense": null,
+          "pat": 8,
+          "assets": 32.71
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 156.61,
+          "expense": null,
+          "pat": 12.66,
+          "assets": 67.87
+        },
+        {
+          "period": "30 SEPT 2026",
+          "revenue": 101.8,
+          "expense": null,
+          "pat": 8.61,
+          "assets": 83.26
+        }
+      ],
+      "revenueTrend": "up",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 41.89,
+        "ronw": 41.89,
+        "ebitdaMargin": 11.67,
+        "patMargin": 8.09,
+        "debtEquity": 1.07,
+        "eps": 9.91,
+        "pe": null,
+        "nav": 23.66
+      },
+      "issuePE": null,
+      "peers": [
+        {
+          "name": "Advit Jewels Limited",
+          "pe": 29.8
+        },
+        {
+          "name": "Khazanchi Jewellers Limited",
+          "pe": 19.58
+        },
+        {
+          "name": "Utssav CZ Gold Jewels Limited",
+          "pe": 24.29
+        },
+        {
+          "name": "Sky Gold & Diamond Limited",
+          "pe": 46.43
+        },
+        {
+          "name": "RBZ Jewellers Limited",
+          "pe": 11.65
+        },
+        {
+          "name": "Shanti Gold International Limited",
+          "pe": 10.29
+        }
+      ],
+      "peerMedianPE": 21.93,
+      "promoterPostPct": 69.26,
+      "freshCr": 55.08,
+      "ofsCr": 0
+    },
+    {
+      "name": "Veritas Finance",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/veritas-finance-ipo-details/",
+      "slug": "veritas-finance-ipo-details",
+      "gmp": 3,
+      "gmpText": "+₹ 3",
+      "trend": "up",
+      "priceBandUpper": 351,
+      "priceBandText": "₹351",
+      "estListing": 354,
+      "estGainPct": 0.85,
+      "dateText": "9 Dec - 11 Dec",
+      "status": "Open",
+      "lastUpdated": "11 Dec 2026",
+      "about": "Veritas Finance Ltd began operations in April 2015, focusing on meeting the financial needs of micro, small, and medium enterprises (MSMEs) in India. Veritas Finance is a non-deposit-taking non-banking financial company (“NBFC”) registered with RBI that offers small business loans, home loans, used commercial vehicle loans and working capital loans to MSMEs and self-employed individuals. The company focuses on providing loans to individuals who have little to no access to lending sources and operates across rural, semi-urban, and urban markets. Under its rural business loans, it offers small business loans and home construction loans, while its Affordable home Loans serve low-income self-employed and salaried borrowers and non-resident Indians. Furthermore, Veritas Finance has introduced loans targeted at women entrepreneurs.",
+      "financials": [
+        {
+          "period": "30 SEPT 2024",
+          "revenue": 1117.49,
+          "expense": null,
+          "pat": 245.05,
+          "assets": 6421.59
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 1557.4,
+          "expense": null,
+          "pat": 295.11,
+          "assets": 8515.63
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 1848.6,
+          "expense": null,
+          "pat": 330.4,
+          "assets": 10633.65
+        },
+        {
+          "period": "30 SEPT 2026",
+          "revenue": 1094.86,
+          "expense": null,
+          "pat": 209.18,
+          "assets": 12426.33
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "down",
+      "fundamentals": {
+        "roe": 11.25,
+        "ronw": 11.25,
+        "ebitdaMargin": null,
+        "patMargin": null,
+        "debtEquity": 2.36,
+        "eps": 26.66,
+        "pe": 13.17,
+        "nav": null
+      },
+      "issuePE": 13.17,
+      "peers": [
+        {
+          "name": "Sundaram Finance Limited",
+          "pe": 23.15
+        },
+        {
+          "name": "Aptus Value Housing Finance India Limited",
+          "pe": 9.78
+        },
+        {
+          "name": "Aavas Financiers Limited",
+          "pe": 13.44
+        },
+        {
+          "name": "SBFC Finance Limited",
+          "pe": 20.73
+        },
+        {
+          "name": "Five Star Business Finance",
+          "pe": 10.59
+        }
+      ],
+      "peerMedianPE": 13.44,
+      "promoterPostPct": 0,
+      "freshCr": 900,
+      "ofsCr": 283.57
+    },
+    {
+      "name": "Sobo Films",
+      "segment": "sme",
+      "detailUrl": "https://ipowatch.in/sobo-films-ipo-details/",
+      "slug": "sobo-films-ipo-details",
+      "gmp": 11,
+      "gmpText": "+₹ 11",
+      "trend": "down",
+      "priceBandUpper": 81,
+      "priceBandText": "₹81",
+      "estListing": 92,
+      "estGainPct": 13.58,
+      "dateText": "9 Dec - 11 Dec",
+      "status": "Open",
+      "lastUpdated": "11 Dec 2026",
+      "about": "Sobo Films Holding is a multimedia content production company that offers a comprehensive range of services including creative ideation, casting, production management, shooting, post-production, and client coordination. The company offers end-to-end content production services, from initial concept creation to final content delivery for broadcasters, TV channels, OTT, and digital media platforms. Sobo Films Holdings operates two business models. Under Commissioned Productions, the broadcasters and OTT partners fund the production fully or share the costs, reducing the financial risks and enabling constant cash flow and returns. Under IP Retained Production, the company takes full creative control and ownership of the intellectual property (IP), enabling it to achieve higher profits and successful projects.",
+      "financials": [
+        {
+          "period": "31 MAR 2025",
+          "revenue": 68.83,
+          "expense": null,
+          "pat": 4.27,
+          "assets": 30.26
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 22.35,
+          "expense": null,
+          "pat": 2,
+          "assets": 37.19
+        },
+        {
+          "period": "31 JUL 2026",
+          "revenue": 21.5,
+          "expense": null,
+          "pat": 1.9,
+          "assets": 43.02
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "down",
+      "fundamentals": {
+        "roe": 10.36,
+        "ronw": 10.84,
+        "ebitdaMargin": 14.4,
+        "patMargin": 8.87,
+        "debtEquity": 0.54,
+        "eps": 2.5,
+        "pe": 32.4,
+        "nav": 21.91
+      },
+      "issuePE": 32.4,
+      "peers": [
+        {
+          "name": "Picture Post Limited",
+          "pe": 10.17
+        },
+        {
+          "name": "Baweja Studios Limited",
+          "pe": 7.8
+        }
+      ],
+      "peerMedianPE": 8.98,
+      "promoterPostPct": 70.01,
+      "freshCr": 27.8,
+      "ofsCr": 0
+    },
+    {
+      "name": "Mehta Hitech",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/mehta-hitech-industries-ipo-details/",
+      "slug": "mehta-hitech-industries-ipo-details",
+      "gmp": 21,
+      "gmpText": "+₹ 21",
+      "trend": "down",
+      "priceBandUpper": 240,
+      "priceBandText": "₹240",
+      "estListing": 261,
+      "estGainPct": 8.75,
+      "dateText": "8 Dec - 10 Dec",
+      "status": "Closed",
+      "lastUpdated": "11 Dec 2026",
+      "about": "Established on June 6, 2000, Mehta Hitech Industries is a prominent manufacturer of computer numerical control (“CNC”) and laser-based machinery and digital printing equipment. The company makes machinery and equipment for leather, textiles, pharmaceuticals, rubber, glass, ceramics, stone, marble, woodworking, metalworking, aerospace and automotive industries. Mehta Hitech operates through 4 product segments: CO2 laser equipment, fibre laser equipment, CNC routers and digital printers. Its CO2 laser is used for engraving, cutting and marking machines Its Fibre laser machines are used for cutting, marking and welding. Its CNC router machines are used for wood, acrylic, stone, granite and non-ferrous metals, along with flatbed cutting plotters. Furthermore, the company also makes and supplies accessories, consumables and spare parts for its machines and provides maintenance and repair services.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 195.58,
+          "expense": null,
+          "pat": 6.61,
+          "assets": 111.88
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 257.52,
+          "expense": null,
+          "pat": 18.53,
+          "assets": 141.95
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 330.27,
+          "expense": null,
+          "pat": 11.98,
+          "assets": 199.9
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 87.53,
+          "expense": null,
+          "pat": 4.32,
+          "assets": 226
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "down",
+      "fundamentals": {
+        "roe": 21.71,
+        "ronw": 17.36,
+        "ebitdaMargin": 6.04,
+        "patMargin": 3.64,
+        "debtEquity": 0.62,
+        "eps": 6.78,
+        "pe": null,
+        "nav": 39.07
+      },
+      "issuePE": null,
+      "peers": [
+        {
+          "name": "Jyoti CNC Automation Limited",
+          "pe": 70.36
+        },
+        {
+          "name": "MacPower CNC Machines Limited",
+          "pe": 61.9
+        }
+      ],
+      "peerMedianPE": 66.13,
+      "promoterPostPct": 69.85,
+      "freshCr": 153.5,
+      "ofsCr": 0
+    },
+    {
+      "name": "Mother Agri Food",
+      "segment": "sme",
+      "detailUrl": "https://ipowatch.in/mother-agri-food-ipo-details/",
+      "slug": "mother-agri-food-ipo-details",
+      "gmp": 0,
+      "gmpText": "₹0",
+      "trend": "flat",
+      "priceBandUpper": 42,
+      "priceBandText": "₹42",
+      "estListing": 42,
+      "estGainPct": 0,
+      "dateText": "8 Dec - 10 Dec",
+      "status": "Closed",
+      "lastUpdated": "11 Dec 2026",
+      "about": "Founded on September 22, 2023, Mother Agri Food focuses on buying, processing, and supplying agricultural commodities under a B2B model. The company trades in a wide range of agricultural commodities such as wheat, groundnut, groundnut seeds, groundnut husk, cumin seeds, sesame seeds, soyabean, castor seeds, kalonji, chickpeas and coriander seeds. Its product range includes of cereals, oilseeds, spices, pulses and agricultural by-products, with procurement aligned to the respective Kharif and Rabi seasons. Mother Agri Food operates a comprehensive processing facility situated at Dhoraji, Rajkot. Its manufacturing facilities include machinery and equipment for cleaning, de-husking, sorting, grading and packaging. Furthermore, it has maintained a strong relationship with farmers, suppliers, wholesalers and exporters, enabling it to provide a quality product and timely delivery.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 87.81,
+          "expense": null,
+          "pat": 4.51,
+          "assets": 24.32
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 127.68,
+          "expense": null,
+          "pat": 5.87,
+          "assets": 30.37
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 154.23,
+          "expense": null,
+          "pat": 7.11,
+          "assets": 42.14
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 47.61,
+          "expense": null,
+          "pat": 2.23,
+          "assets": 61.25
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "down",
+      "fundamentals": {
+        "roe": 30.19,
+        "ronw": 30.19,
+        "ebitdaMargin": 7.21,
+        "patMargin": 4.61,
+        "debtEquity": 0.68,
+        "eps": 4.83,
+        "pe": 8.7,
+        "nav": 15.99
+      },
+      "issuePE": 8.7,
+      "promoterPostPct": 69.95,
+      "freshCr": 26.57,
       "ofsCr": 0
     },
     {
@@ -593,16 +883,16 @@
       "segment": "mainboard",
       "detailUrl": "https://ipowatch.in/milestone-gears-ipo-details/",
       "slug": "milestone-gears-ipo-details",
-      "gmp": 5,
-      "gmpText": "+₹ 5",
-      "trend": "up",
+      "gmp": 1,
+      "gmpText": "+₹ 1",
+      "trend": "down",
       "priceBandUpper": 222,
-      "priceBandText": "₹211 - ₹222",
-      "estListing": 227,
-      "estGainPct": 2.25,
+      "priceBandText": "₹222",
+      "estListing": 223,
+      "estGainPct": 0.45,
       "dateText": "8 Dec - 10 Dec",
-      "status": "Open",
-      "lastUpdated": "10 Dec 2026",
+      "status": "Closed",
+      "lastUpdated": "11 Dec 2026",
       "about": "Founded in 1984, Milestone Gears is one of India's leading manufacturers of high-precision, complex engineered transmission components. The company manufactures bull gears, rear axles, spindles, internal ring gears, and bevel gears, serving a wide range of sectors including tractors, construction equipment, electric vehicles (EVs), locomotives, windmills, agricultural, and other heavy industries. The company supplies its products to both Indian and global original equipment manufacturers (OEMs). So far, the company has exported its products to over 10 countries, including the United States, the United Kingdom, Turkey, Germany, Belgium, Italy, Brazil, China, Hungary, and Malaysia. Furthermore, Milestone Gears operates 9 manufacturing facilities situated in Punjab, Haryana, and Himachal Pradesh, covering over 398,000 sq. ft. of built-up area on more than 700,000 sq. ft. of land.",
       "financials": [
         {
@@ -675,78 +965,583 @@
       "ofsCr": 175
     },
     {
-      "name": "Mehta Hitech",
-      "segment": "mainboard",
-      "detailUrl": "https://ipowatch.in/mehta-hitech-industries-ipo-details/",
-      "slug": "mehta-hitech-industries-ipo-details",
-      "gmp": 24,
-      "gmpText": "+₹ 24",
-      "trend": "down",
-      "priceBandUpper": 240,
-      "priceBandText": "₹225 - ₹240",
-      "estListing": 264,
-      "estGainPct": 10,
-      "dateText": "8 Dec - 10 Dec",
-      "status": "Open",
-      "lastUpdated": "10 Dec 2026",
-      "about": "Established on June 6, 2000, Mehta Hitech Industries is a prominent manufacturer of computer numerical control (“CNC”) and laser-based machinery and digital printing equipment. The company makes machinery and equipment for leather, textiles, pharmaceuticals, rubber, glass, ceramics, stone, marble, woodworking, metalworking, aerospace and automotive industries. Mehta Hitech operates through 4 product segments: CO2 laser equipment, fibre laser equipment, CNC routers and digital printers. Its CO2 laser is used for engraving, cutting and marking machines Its Fibre laser machines are used for cutting, marking and welding. Its CNC router machines are used for wood, acrylic, stone, granite and non-ferrous metals, along with flatbed cutting plotters. Furthermore, the company also makes and supplies accessories, consumables and spare parts for its machines and provides maintenance and repair services.",
+      "name": "Shreyas Fabtech",
+      "segment": "sme",
+      "detailUrl": "https://ipowatch.in/shreyas-fabtech-ipo-details/",
+      "slug": "shreyas-fabtech-ipo-details",
+      "gmp": 3,
+      "gmpText": "+₹ 3",
+      "trend": "up",
+      "priceBandUpper": 70,
+      "priceBandText": "₹70",
+      "estListing": 73,
+      "estGainPct": 4.29,
+      "dateText": "7 Dec - 9 Dec",
+      "status": "Closed",
+      "lastUpdated": "11 Dec 2026",
+      "about": null,
       "financials": [
         {
           "period": "31 MAR 2024",
-          "revenue": 195.58,
+          "revenue": 35.63,
           "expense": null,
-          "pat": 6.61,
-          "assets": 111.88
+          "pat": 4.91,
+          "assets": 29.59
         },
         {
           "period": "31 MAR 2025",
-          "revenue": 257.52,
+          "revenue": 77.44,
           "expense": null,
-          "pat": 18.53,
-          "assets": 141.95
+          "pat": 9.2,
+          "assets": 40.6
         },
         {
           "period": "31 MAR 2026",
-          "revenue": 330.27,
+          "revenue": 67.04,
           "expense": null,
-          "pat": 11.98,
-          "assets": 199.9
+          "pat": 13.08,
+          "assets": 67.64
         },
         {
           "period": "30 JUN 2026",
-          "revenue": 87.53,
+          "revenue": 18.17,
           "expense": null,
-          "pat": 4.32,
-          "assets": 226
+          "pat": 2.45,
+          "assets": 68.5
         }
       ],
       "revenueTrend": "down",
       "patTrend": "down",
       "fundamentals": {
-        "roe": 21.71,
-        "ronw": 17.36,
-        "ebitdaMargin": 6.04,
-        "patMargin": 3.64,
-        "debtEquity": 0.62,
-        "eps": 6.78,
+        "roe": 40.6,
+        "ronw": 40.6,
+        "ebitdaMargin": 28.52,
+        "patMargin": 20.2,
+        "debtEquity": 0.4,
+        "eps": 8.81,
         "pe": null,
-        "nav": 39.07
+        "nav": 26.13
       },
       "issuePE": null,
       "peers": [
         {
-          "name": "Jyoti CNC Automation Limited",
-          "pe": 70.36
-        },
-        {
-          "name": "MacPower CNC Machines Limited",
-          "pe": 61.9
+          "name": "Sambhv Steel Tubes Limited",
+          "pe": 24.76
         }
       ],
-      "peerMedianPE": 66.13,
-      "promoterPostPct": 69.85,
-      "freshCr": 153.5,
+      "peerMedianPE": 24.76,
+      "promoterPostPct": 71.97,
+      "freshCr": 40.4,
       "ofsCr": 0
+    },
+    {
+      "name": "Gujarat Victory Forgings",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/gujarat-victory-forgings-ipo-details/",
+      "slug": "gujarat-victory-forgings-ipo-details",
+      "gmp": 0.5,
+      "gmpText": "+₹ 0.5",
+      "trend": "up",
+      "priceBandUpper": 152,
+      "priceBandText": "₹152",
+      "estListing": 152.5,
+      "estGainPct": 0.33,
+      "dateText": "7 Dec - 9 Dec",
+      "status": "Closed",
+      "lastUpdated": "11 Dec 2026",
+      "about": "Founded in September 1990, Gujarat Victory Forgings is one of the leading manufacturers of non-ferrous metal products. The company processes and recycles waste metal to create new metal products. Its product range includes high-purity copper cathodes (99.96%- 99.99% copper) and copper-related products, such as tubes, pipes, ingots, busbars, rods, and master alloys (copper arsenic, phosphorus, nickel, chromium, zirconium, and silicon alloys). Gujarat Victory Forgings operates 3 manufacturing facilities: one in Panchmahals, Gujarat, and two in Vadodara, Gujarat. Its products cater to a wide range of industries including power infrastructure, electric vehicles, construction, renewable energy, and storage.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 515.46,
+          "expense": null,
+          "pat": 9.31,
+          "assets": 181.27
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 614.11,
+          "expense": null,
+          "pat": 20.38,
+          "assets": 251.36
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 834.1,
+          "expense": null,
+          "pat": 49.92,
+          "assets": 322.31
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 287.82,
+          "expense": null,
+          "pat": 15.22,
+          "assets": 326.12
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 36.42,
+        "ronw": 37.19,
+        "ebitdaMargin": 6.77,
+        "patMargin": 6.11,
+        "debtEquity": 0.3,
+        "eps": 7.4,
+        "pe": 27.52,
+        "nav": 19.9
+      },
+      "issuePE": 27.52,
+      "peers": [
+        {
+          "name": "Jain Resource Recycling Ltd",
+          "pe": 27.52
+        }
+      ],
+      "peerMedianPE": 27.52,
+      "promoterPostPct": 74.93,
+      "freshCr": 98.8,
+      "ofsCr": 182.4
+    },
+    {
+      "name": "Cloud Interiors",
+      "segment": "sme",
+      "detailUrl": "https://ipowatch.in/cloud-interiors-ipo-details/",
+      "slug": "cloud-interiors-ipo-details",
+      "gmp": 0,
+      "gmpText": "₹0",
+      "trend": "flat",
+      "priceBandUpper": 66,
+      "priceBandText": "₹66",
+      "estListing": 66,
+      "estGainPct": 0,
+      "dateText": "7 Dec - 9 Dec",
+      "status": "Closed",
+      "lastUpdated": "11 Dec 2026",
+      "about": "Established in September 2014, Cloud Interiors is one of the growing interior fit-out solutions companies that design, execute, and deliver corporate and commercial interior spaces across India. The company offers complete interior contracting services for offices, laboratories, hospitals, retail outlets, lounges, and other specialized environments. As of February 28, 2026, the company has completed 50+ projects. Its product range consists of a diverse range of fit-out solutions including interior works, HVAC and mechanical installations, electrical systems, furniture, joinery, upholstery, and final finishing activities. Furthermore, it also operates an in-house manufacturing facility for bespoke furniture and upholstery, enabling better quality control, faster execution, and tailored client solutions.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 28.28,
+          "expense": null,
+          "pat": 10.88,
+          "assets": 21.21
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 33,
+          "expense": null,
+          "pat": 33.02,
+          "assets": 31.38
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 51.19,
+          "expense": null,
+          "pat": 8.49,
+          "assets": 63.62
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 13.37,
+          "expense": null,
+          "pat": 2.28,
+          "assets": 68.86
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "down",
+      "fundamentals": {
+        "roe": 39.28,
+        "ronw": 9.87,
+        "ebitdaMargin": 26.56,
+        "patMargin": 16.59,
+        "debtEquity": 0.92,
+        "eps": 6.69,
+        "pe": 9.87,
+        "nav": 399.21
+      },
+      "issuePE": 9.87,
+      "peers": [],
+      "promoterPostPct": 54.91,
+      "freshCr": 36.43,
+      "ofsCr": 6.6
+    },
+    {
+      "name": "Yogiraj Powertech",
+      "segment": "sme",
+      "detailUrl": "https://ipowatch.in/yogiraj-powertech-ipo-details/",
+      "slug": "yogiraj-powertech-ipo-details",
+      "gmp": 1,
+      "gmpText": "+₹ 1",
+      "trend": "up",
+      "priceBandUpper": 81,
+      "priceBandText": "₹81",
+      "estListing": 82,
+      "estGainPct": 1.23,
+      "dateText": "7 Dec - 9 Dec",
+      "status": "Closed",
+      "lastUpdated": "11 Dec 2026",
+      "about": null,
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 86.9,
+          "expense": null,
+          "pat": 2.67,
+          "assets": 86.59
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 92.37,
+          "expense": null,
+          "pat": 8.07,
+          "assets": 90.39
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 96.87,
+          "expense": null,
+          "pat": 11.41,
+          "assets": 132.33
+        },
+        {
+          "period": "30 SEPT 2026",
+          "revenue": 31.76,
+          "expense": null,
+          "pat": 3.11,
+          "assets": 113.91
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 27.13,
+        "ronw": 27.13,
+        "ebitdaMargin": 22.8,
+        "patMargin": 11.82,
+        "debtEquity": 1.21,
+        "eps": 7.33,
+        "pe": 11.05,
+        "nav": 27.02
+      },
+      "issuePE": 11.05,
+      "peers": [
+        {
+          "name": "Lakshya Powertech Limited",
+          "pe": 9.94
+        },
+        {
+          "name": "Parth Electricals and Engineering Limited",
+          "pe": 44.02
+        }
+      ],
+      "peerMedianPE": 26.98,
+      "promoterPostPct": 70.5,
+      "freshCr": 52.73,
+      "ofsCr": 0
+    },
+    {
+      "name": "Anjali Labtech",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/anjali-labtech-ipo-details/",
+      "slug": "anjali-labtech-ipo-details",
+      "gmp": 0,
+      "gmpText": "₹0",
+      "trend": "flat",
+      "priceBandUpper": 0,
+      "priceBandText": "₹0",
+      "estListing": null,
+      "estGainPct": null,
+      "dateText": "18 Dec - 22 Dec",
+      "status": "Upcoming",
+      "lastUpdated": "11 Dec 2026",
+      "about": "Anjali Labtech is one of the leading vertically integrated Indian players in the lab-grown diamond (“LGD”) industry, designing, manufacturing and supplying microwave plasma chemical vapour deposition machines to third parties. The company also installed MPCVD Machines in-house to support the captive growing of Rough LGDs, along with processing and selling polished LGDs, and manufacturing and selling of LGD-studded jewellery. Along with manufacturing MPCVD Machines, they grow Rough LGDs in-house and process them using gemstone polishing robots. These robots shape and polish LGDs into various sizes to meet customer requirements, serving B2B customers. Furthermore, in FY24, they began designing, manufacturing, and selling LGD Studded Jewellery to other jewellery businesses and later expanded into the retail segment by launching direct sales of LGD Studded Jewellery.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 227.86,
+          "expense": null,
+          "pat": 90.06,
+          "assets": 316.45
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 478.48,
+          "expense": null,
+          "pat": 146.79,
+          "assets": 580.04
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 624.39,
+          "expense": null,
+          "pat": 200.92,
+          "assets": 980.31
+        }
+      ],
+      "revenueTrend": "up",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 47.99,
+        "ronw": 48.01,
+        "ebitdaMargin": 42.93,
+        "patMargin": 32.18,
+        "debtEquity": 0.27,
+        "eps": 13.4,
+        "pe": null,
+        "nav": 34.6
+      },
+      "issuePE": null,
+      "peers": [
+        {
+          "name": "Goldiam International Limited",
+          "pe": 21.18
+        }
+      ],
+      "peerMedianPE": 21.18,
+      "promoterPostPct": 0,
+      "freshCr": 925,
+      "ofsCr": 300
+    },
+    {
+      "name": "Appl Containers",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/appl-containers-ipo-details/",
+      "slug": "appl-containers-ipo-details",
+      "gmp": 0,
+      "gmpText": "₹0",
+      "trend": "flat",
+      "priceBandUpper": 819,
+      "priceBandText": "₹819",
+      "estListing": 819,
+      "estGainPct": 0,
+      "dateText": "17 Dec - 21 Dec",
+      "status": "Upcoming",
+      "lastUpdated": "11 Dec 2026",
+      "about": "TBA",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 244.77,
+          "expense": null,
+          "pat": 26.19,
+          "assets": 96.59
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 328.94,
+          "expense": null,
+          "pat": 51.92,
+          "assets": 135.02
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 121.23,
+          "expense": null,
+          "pat": 15.74,
+          "assets": 134.85
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 28.94,
+          "expense": null,
+          "pat": 3.33,
+          "assets": 153.88
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "down",
+      "fundamentals": {
+        "roe": 26.67,
+        "ronw": 16.84,
+        "ebitdaMargin": 19.37,
+        "patMargin": 12.98,
+        "debtEquity": 0.26,
+        "eps": 11.74,
+        "pe": null,
+        "nav": 69.74
+      },
+      "issuePE": null,
+      "peers": [
+        {
+          "name": "Kalyani CastTech Ltd",
+          "pe": 40.94
+        },
+        {
+          "name": "Jupiter Wagons Ltd.",
+          "pe": 48.64
+        }
+      ],
+      "peerMedianPE": 44.79,
+      "promoterPostPct": 71.4,
+      "freshCr": 100.74,
+      "ofsCr": 205.98
+    },
+    {
+      "name": "Sillverton Industries",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/sillverton-industries-ipo-details/",
+      "slug": "sillverton-industries-ipo-details",
+      "gmp": 0,
+      "gmpText": "₹0",
+      "trend": "flat",
+      "priceBandUpper": 72,
+      "priceBandText": "₹72",
+      "estListing": 72,
+      "estGainPct": 0,
+      "dateText": "16 Dec - 18 Dec",
+      "status": "Upcoming",
+      "lastUpdated": "11 Dec 2026",
+      "about": "TBA",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 890.09,
+          "expense": null,
+          "pat": 88.62,
+          "assets": 642.42
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 1008.27,
+          "expense": null,
+          "pat": 103.81,
+          "assets": 786.08
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 1048.4,
+          "expense": null,
+          "pat": 101.57,
+          "assets": 1227
+        },
+        {
+          "period": "30 SEPT 2026",
+          "revenue": 646.36,
+          "expense": null,
+          "pat": 75.54,
+          "assets": 1270.9
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "down",
+      "fundamentals": {
+        "roe": 18.92,
+        "ronw": 18.92,
+        "ebitdaMargin": 16.13,
+        "patMargin": 9.8,
+        "debtEquity": 0.93,
+        "eps": 4.14,
+        "pe": null,
+        "nav": 21.87
+      },
+      "issuePE": null,
+      "peers": [
+        {
+          "name": "N R Agarwal Industries Limited",
+          "pe": 23.41
+        },
+        {
+          "name": "West Coast Paper Mills Limited",
+          "pe": 27.67
+        },
+        {
+          "name": "Seshasayee Paper And Boards Limited",
+          "pe": 15.89
+        },
+        {
+          "name": "Kuantam Papers Limited",
+          "pe": 13.14
+        },
+        {
+          "name": "JK Paper Limited",
+          "pe": 23.74
+        }
+      ],
+      "peerMedianPE": 23.41,
+      "promoterPostPct": 79.07,
+      "freshCr": 255.8,
+      "ofsCr": 169.2
+    },
+    {
+      "name": "Svatantra Microfin",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/svatantra-microfin-ipo-details/",
+      "slug": "svatantra-microfin-ipo-details",
+      "gmp": 0,
+      "gmpText": "₹0",
+      "trend": "flat",
+      "priceBandUpper": 110,
+      "priceBandText": "₹110",
+      "estListing": 110,
+      "estGainPct": 0,
+      "dateText": "16 Dec - 18 Dec",
+      "status": "Upcoming",
+      "lastUpdated": "11 Dec 2026",
+      "about": "Established in February 2012, Svatantra Microfin is a non-banking financial company–microfinance institution (NBFC-MFI) that offers financial services to economically weaker and financially underserved borrowers. The company offers microfinance loans especially for women borrowers in rural and semi-urban areas. It also provides individual loans to select non-JLG borrowers through a dedicated lending and underwriting channel. Svatantra Microfin has expanded its microfinance business across parts of India. It uses technology and a phygital operating model to manage activities: borrower acquisition, underwriting, disbursement and collections. The company’s main goal is to provide access to capital and other financial services, especially serving individuals and small entrepreneurs, helping strengthen their lives and support economic participation.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 2465.2,
+          "expense": null,
+          "pat": 345.14,
+          "assets": 15681.68
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 3494.01,
+          "expense": null,
+          "pat": 445.38,
+          "assets": 15933.83
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 4188.84,
+          "expense": null,
+          "pat": 649.4,
+          "assets": 23837.38
+        },
+        {
+          "period": "30 SEPT 2026",
+          "revenue": 2808.25,
+          "expense": null,
+          "pat": 695.31,
+          "assets": 25072
+        }
+      ],
+      "revenueTrend": "up",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": null,
+        "ronw": 15.63,
+        "ebitdaMargin": null,
+        "patMargin": null,
+        "debtEquity": null,
+        "eps": 9.17,
+        "pe": null,
+        "nav": 58.82
+      },
+      "issuePE": null,
+      "peers": [
+        {
+          "name": "Satin Creditcare Network Limited",
+          "pe": 7.4
+        },
+        {
+          "name": "Muthoot Microfin Limited",
+          "pe": 20.99
+        },
+        {
+          "name": "CreditAccess Grameen Limited",
+          "pe": 31.9
+        }
+      ],
+      "peerMedianPE": 20.99,
+      "promoterPostPct": 0,
+      "freshCr": 1366.21,
+      "ofsCr": 750
     }
   ]
 }
