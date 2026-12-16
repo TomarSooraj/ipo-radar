@@ -1,9 +1,415 @@
 {
-  "generatedAt": "2026-12-16T06:40:04.675Z",
+  "generatedAt": "2026-12-16T21:50:42.251Z",
   "source": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
   "disclaimer": "GMP (Grey Market Premium) is an unofficial, speculative indicator from the unregulated grey market and can change daily. Nothing here is investment advice.",
   "trackRecord": null,
   "ipos": [
+    {
+      "name": "Carlsberg India",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/carlsberg-india-ipo-details/",
+      "slug": "carlsberg-india-ipo-details",
+      "gmp": 101,
+      "gmpText": "+₹ 101",
+      "trend": "up",
+      "priceBandUpper": 425,
+      "priceBandText": "₹425",
+      "estListing": 526,
+      "estGainPct": 23.76,
+      "dateText": "17 Dec - 21 Dec",
+      "status": "Open",
+      "lastUpdated": "16 Dec 2026",
+      "about": "Established on May 3, 2006, Carlsberg India manufactures, markets, and distributes beer and other alcoholic beverages in India. It is a part of the Carlsberg Group, an international brewing group. Its product range includes internationally recognised beer brands across super-premium, premium and mainstream price segments, including Carlsberg, Tuborg and 1664 Blanc. In recent times, Premium beer has shown the fastest growth among all beer price tiers in India. The company operates its business through seven owned breweries and a network of third-party contract manufacturers. Its key brands include Carlsberg, Tuborg, and 1664 Blanc. Its presence has a reach extending through approximately 80,000 licensed outlets out of approximately 100,000 licensed outlets in India.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 8022.54,
+          "expense": null,
+          "pat": 321.03,
+          "assets": 2642.01
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 9018.15,
+          "expense": null,
+          "pat": 437.94,
+          "assets": 3232.49
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 8814.96,
+          "expense": null,
+          "pat": 534.51,
+          "assets": 3350.55
+        },
+        {
+          "period": "30 SEPT 2026",
+          "revenue": 5543.38,
+          "expense": null,
+          "pat": 306.39,
+          "assets": 3603.64
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "down",
+      "fundamentals": {
+        "roe": 23.76,
+        "ronw": 24.87,
+        "ebitdaMargin": 20.9,
+        "patMargin": 13.73,
+        "debtEquity": 0.01,
+        "eps": 9.28,
+        "pe": 45.8,
+        "nav": 37.31
+      },
+      "issuePE": 45.8,
+      "peers": [
+        {
+          "name": "Allied Blenders and Distillers Limited",
+          "pe": 101.66
+        },
+        {
+          "name": "Radico Khaitan Limited",
+          "pe": 103.72
+        },
+        {
+          "name": "United Spirits Limited",
+          "pe": 59.83
+        },
+        {
+          "name": "United Breweries Limited",
+          "pe": 83.31
+        }
+      ],
+      "peerMedianPE": 92.48,
+      "promoterPostPct": 85,
+      "freshCr": 0,
+      "ofsCr": 3672.8
+    },
+    {
+      "name": "Appl Containers",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/appl-containers-ipo-details/",
+      "slug": "appl-containers-ipo-details",
+      "gmp": 24,
+      "gmpText": "+₹ 24",
+      "trend": "up",
+      "priceBandUpper": 819,
+      "priceBandText": "₹819",
+      "estListing": 843,
+      "estGainPct": 2.93,
+      "dateText": "17 Dec - 21 Dec",
+      "status": "Open",
+      "lastUpdated": "16 Dec 2026",
+      "about": "Incorporated in October 2021, APPL Containers is a growing container manufacturer in India. Operating from Bhavnagar, Gujarat, a sprawling 59,115-square-meter facility which can produce up to 15,000 containers annually. The company sells its products under the brand ‘APPL Containers,’ producing a diverse range of containers for logistics and heavy-duty industrial purposes. Its product range includes 1) Standard Containers: 10ft, 20ft, and 40ft units (including high cube), open-top, diagonal/centre door, cement tank, and both-end open models. 2) Specialized & Custom containers: Coil containers, flat rack lashing bins, and Battery Energy Storage Systems (BESS) containers. Between 2021 and 2025, APPL containers manufactured 13,101 containers.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 244.77,
+          "expense": null,
+          "pat": 26.19,
+          "assets": 96.59
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 328.94,
+          "expense": null,
+          "pat": 51.92,
+          "assets": 135.02
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 121.23,
+          "expense": null,
+          "pat": 15.74,
+          "assets": 134.85
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 28.94,
+          "expense": null,
+          "pat": 3.33,
+          "assets": 153.88
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "down",
+      "fundamentals": {
+        "roe": 26.67,
+        "ronw": 16.84,
+        "ebitdaMargin": 19.37,
+        "patMargin": 12.98,
+        "debtEquity": 0.26,
+        "eps": 11.46,
+        "pe": 71.47,
+        "nav": 70.44
+      },
+      "issuePE": 71.47,
+      "peers": [
+        {
+          "name": "Kalyani CastTech Ltd",
+          "pe": 40.94
+        },
+        {
+          "name": "Jupiter Wagons Ltd.",
+          "pe": 48.64
+        }
+      ],
+      "peerMedianPE": 44.79,
+      "promoterPostPct": 71.4,
+      "freshCr": 100.74,
+      "ofsCr": 205.98
+    },
+    {
+      "name": "Hotel Polo Towers",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/hotel-polo-towers-ipo-details/",
+      "slug": "hotel-polo-towers-ipo-details",
+      "gmp": 0,
+      "gmpText": "₹0",
+      "trend": "flat",
+      "priceBandUpper": 268,
+      "priceBandText": "₹268",
+      "estListing": 268,
+      "estGainPct": 0,
+      "dateText": "17 Dec - 21 Dec",
+      "status": "Open",
+      "lastUpdated": "16 Dec 2026",
+      "about": "Founded in 1986, Hotel Polo Towers develops, owns, operates, and manages a chain of upscale and midscale hotels and resorts across Northeast, East, and North India under the brands ‘Polo’ and ‘Max’. Its hospitality portfolio includes 9 operational hotels and resorts with a total of 411 keys, 16 on-premise cafés and restaurants, and two standalone cafés. It also operates 34 event and banquet spaces for meetings, incentives, conferences, and exhibitions (MICE). The company is also looking to expand its portfolio under 2 brands: Polo and the new “Chapter Hotels by Polo”, a boutique hotel brand designed to offer guests personalised, comfortable, and unique stay experiences. Hotel Polo Towers is also planning to open new hotels and resorts in locations across Nagaland, Meghalaya, and West Bengal. Moreover, they operate hotels through a combination of short-term/long-term lease arrangements for the land and/or buildings, with long-term leases being the preferred approach. Further, the Company is expected to account for 13.1% of the total chain-affiliated hotel pipeline (in terms of keys) in Northeast India during the period between September 1, 2026 and March 31, 2031, and 11.5% of the…",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 96.77,
+          "expense": null,
+          "pat": 12,
+          "assets": 250.47
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 123.62,
+          "expense": null,
+          "pat": 22.09,
+          "assets": 269.38
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 137.14,
+          "expense": null,
+          "pat": 21.67,
+          "assets": 307.23
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 40.39,
+          "expense": null,
+          "pat": 9.58,
+          "assets": 329.49
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "down",
+      "fundamentals": {
+        "roe": 16.61,
+        "ronw": 16.61,
+        "ebitdaMargin": 42.11,
+        "patMargin": 15.8,
+        "debtEquity": 0.55,
+        "eps": 3.74,
+        "pe": 71.66,
+        "nav": 22.55
+      },
+      "issuePE": 71.66,
+      "peers": [
+        {
+          "name": "Apeejay Surrendra Park Hotels Limited",
+          "pe": 33.15
+        },
+        {
+          "name": "Leela Palaces Hotels & Resorts Limited (formerly known as “Schloss Bangalore Limited”)",
+          "pe": 56.16
+        },
+        {
+          "name": "Lemon Tree Hotels Limited",
+          "pe": 44.44
+        },
+        {
+          "name": "EIH Limited",
+          "pe": 33.25
+        },
+        {
+          "name": "ITC Hotels Limited",
+          "pe": 47
+        },
+        {
+          "name": "The Indian Hotels Company Limited",
+          "pe": 62.3
+        }
+      ],
+      "peerMedianPE": 45.72,
+      "promoterPostPct": 76.79,
+      "freshCr": 250,
+      "ofsCr": 168
+    },
+    {
+      "name": "Ujin Pharma",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/ujin-pharma-ipo-details/",
+      "slug": "ujin-pharma-ipo-details",
+      "gmp": 5,
+      "gmpText": "+₹ 5",
+      "trend": "up",
+      "priceBandUpper": 153,
+      "priceBandText": "₹153",
+      "estListing": 158,
+      "estGainPct": 3.27,
+      "dateText": "17 Dec - 21 Dec",
+      "status": "Open",
+      "lastUpdated": "16 Dec 2026",
+      "about": "Established in May 2024, Ujin Pharma is one of the leading distributors, suppliers and traders of a diversified portfolio of solvents, specialty chemicals, acids, monomers, pharmaceutical raw materials, and nutraceuticals. With the help of its subsidiary, Shiv Shakti Oxalate Private Limited (SSOPL), the company has expanded its business into chemical processing activities, recycling and recovering solvents, and manufacturing printing chemicals. The firm has over 20 years of experience in the chemical industry and has built a strong relationship with domestic and international suppliers. Its products are mainly used in the pharmaceutical, agrochemical, specialty chemical, petrochemical, industrial, and automotive sectors. Moreover, the firm operates its business via warehouses and storage facilities located across Bhiwandi, Maharashtra, and Kandla, Gujarat.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 1497.33,
+          "expense": null,
+          "pat": 16.01,
+          "assets": 483.5
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 1636.06,
+          "expense": null,
+          "pat": 14.29,
+          "assets": 616.29
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 2211.26,
+          "expense": null,
+          "pat": 45.16,
+          "assets": 853.41
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 1188.11,
+          "expense": null,
+          "pat": 27.11,
+          "assets": 1025.96
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 30.28,
+        "ronw": 29.16,
+        "ebitdaMargin": 3.32,
+        "patMargin": 2.04,
+        "debtEquity": 1.63,
+        "eps": 8.21,
+        "pe": 18.64,
+        "nav": 27.42
+      },
+      "issuePE": 18.64,
+      "peers": [
+        {
+          "name": "Alkyl Amines Chemical Limited",
+          "pe": 45.93
+        },
+        {
+          "name": "Balaji Amines",
+          "pe": 35.32
+        },
+        {
+          "name": "Deepak Nitrite",
+          "pe": 39.37
+        },
+        {
+          "name": "Shiv Shakti",
+          "pe": 2.41
+        }
+      ],
+      "peerMedianPE": 37.34,
+      "promoterPostPct": 70.13,
+      "freshCr": 181.6,
+      "ofsCr": 111.42
+    },
+    {
+      "name": "Harit Industries",
+      "segment": "sme",
+      "detailUrl": "https://ipowatch.in/harit-industries-ipo-details/",
+      "slug": "harit-industries-ipo-details",
+      "gmp": 0,
+      "gmpText": "₹0",
+      "trend": "flat",
+      "priceBandUpper": 120,
+      "priceBandText": "₹120",
+      "estListing": 120,
+      "estGainPct": 0,
+      "dateText": "17 Dec - 21 Dec",
+      "status": "Open",
+      "lastUpdated": "16 Dec 2026",
+      "about": "Established on November 1, 2019, Harit Industries is a leading processor and manufacturer of home textile products, including ready-made curtains, curtain fabrics, and upholstery fabrics. The company operates an integrated textile manufacturing model that includes design, weaving, processing, and finishing activities. The company operates through 3 main business activities: Fabrics for curtains and upholstery: its product range includes making curtains and covers for sofas, chairs, and cushions serving both economy and premium market segments. Fabric processing services: Processing raw fabrics through dyeing, weaving, and embroidery services, catering to customers in the apparel and curtain industries. Ready-made curtains: undertakes the complete manufacturing process, including design, weaving, dyeing, stitching and finishing. Harit Industries operates through its own, rented, and long-term leased manufacturing facilities. Its facilities include weaving, digital printing, dyeing, embroidery, stitching and finishing activities, allowing it to offer customized textile solutions to its customers.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 119.09,
+          "expense": null,
+          "pat": 7.35,
+          "assets": 98.11
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 130.08,
+          "expense": null,
+          "pat": 12.17,
+          "assets": 102.63
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 140.8,
+          "expense": null,
+          "pat": 14.1,
+          "assets": 157.58
+        },
+        {
+          "period": "31 AUG 2026",
+          "revenue": 65.79,
+          "expense": null,
+          "pat": 6.71,
+          "assets": 164.09
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "down",
+      "fundamentals": {
+        "roe": 27.42,
+        "ronw": 27.42,
+        "ebitdaMargin": 17.54,
+        "patMargin": 10.06,
+        "debtEquity": 1.25,
+        "eps": 9.51,
+        "pe": 12.62,
+        "nav": 42.93
+      },
+      "issuePE": 12.62,
+      "peers": [
+        {
+          "name": "Shree Karni Fabcom Ltd",
+          "pe": 24.75
+        },
+        {
+          "name": "Himatsingka Seide Ltd.",
+          "pe": 13.46
+        },
+        {
+          "name": "Orbit Exports Ltd.",
+          "pe": 21.11
+        }
+      ],
+      "peerMedianPE": 21.11,
+      "promoterPostPct": 67.88,
+      "freshCr": 70,
+      "ofsCr": 0
+    },
     {
       "name": "Svatantra Microfin",
       "segment": "mainboard",
@@ -11,7 +417,7 @@
       "slug": "svatantra-microfin-ipo-details",
       "gmp": 2,
       "gmpText": "+₹ 2",
-      "trend": "down",
+      "trend": "up",
       "priceBandUpper": 110,
       "priceBandText": "₹110",
       "estListing": 112,
@@ -167,80 +573,6 @@
       "promoterPostPct": 79.07,
       "freshCr": 255.8,
       "ofsCr": 169.2
-    },
-    {
-      "name": "Paptech Corp",
-      "segment": "sme",
-      "detailUrl": "https://ipowatch.in/paptech-corp-ipo-details/",
-      "slug": "paptech-corp-ipo-details",
-      "gmp": 0,
-      "gmpText": "₹0",
-      "trend": "flat",
-      "priceBandUpper": 100,
-      "priceBandText": "₹100",
-      "estListing": 100,
-      "estGainPct": 0,
-      "dateText": "15 Dec - 17 Dec",
-      "status": "Open",
-      "lastUpdated": "16 Dec 2026",
-      "about": "Established on March 14, 2024, Paptech Corp processes paper reels into precision-cut sheets and supplies paper reels and paper sheets wholesale. The company offers customised paper and paperboard solutions as per the customer’s specific requirements related to size, grade and GSM. Its processing business includes converting paper reels into precision-cut sheets such as made-to-size products, while its wholesale trading business focuses on the supply of paper reels and paper sheets. Paptech Corp mainly serves small and medium-sized businesses through domestic paper mills and overseas suppliers. Furthermore, the company operates 2 processing units at Bhiwandi, Maharashtra, and Ahmedabad, Gujarat. In addition to this, the company also operates a proprietary digital platform accessible through a mobile platform to help customers to register their preferred material, place orders for custom requirements, track orders from processing to dispatch and place repeat orders.",
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 72.33,
-          "expense": null,
-          "pat": 0.82,
-          "assets": 21.32
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 147.62,
-          "expense": null,
-          "pat": 3.49,
-          "assets": 61.95
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 209.53,
-          "expense": null,
-          "pat": 7.12,
-          "assets": 100.07
-        },
-        {
-          "period": "30 JUN 2026",
-          "revenue": 70.25,
-          "expense": null,
-          "pat": 1.8,
-          "assets": 120.73
-        }
-      ],
-      "revenueTrend": "down",
-      "patTrend": "up",
-      "fundamentals": {
-        "roe": 45.81,
-        "ronw": 45.81,
-        "ebitdaMargin": 5.76,
-        "patMargin": 3.41,
-        "debtEquity": 2.62,
-        "eps": 7.05,
-        "pe": 14.18,
-        "nav": 15.39
-      },
-      "issuePE": 14.18,
-      "peers": [
-        {
-          "name": "Shreenath Paper Products Ltd.",
-          "pe": 11.83
-        },
-        {
-          "name": "Aten Papers & Foam Ltd.",
-          "pe": 2.86
-        }
-      ],
-      "peerMedianPE": 7.34,
-      "promoterPostPct": 71.65,
-      "freshCr": 39.96,
-      "ofsCr": 0
     },
     {
       "name": "Dasra Healthcare",
@@ -461,17 +793,173 @@
       "ofsCr": 3.23
     },
     {
+      "name": "Paptech Corp",
+      "segment": "sme",
+      "detailUrl": "https://ipowatch.in/paptech-corp-ipo-details/",
+      "slug": "paptech-corp-ipo-details",
+      "gmp": 0,
+      "gmpText": "₹0",
+      "trend": "flat",
+      "priceBandUpper": 100,
+      "priceBandText": "₹100",
+      "estListing": 100,
+      "estGainPct": 0,
+      "dateText": "15 Dec - 17 Dec",
+      "status": "Open",
+      "lastUpdated": "16 Dec 2026",
+      "about": "Established on March 14, 2024, Paptech Corp processes paper reels into precision-cut sheets and supplies paper reels and paper sheets wholesale. The company offers customised paper and paperboard solutions as per the customer’s specific requirements related to size, grade and GSM. Its processing business includes converting paper reels into precision-cut sheets such as made-to-size products, while its wholesale trading business focuses on the supply of paper reels and paper sheets. Paptech Corp mainly serves small and medium-sized businesses through domestic paper mills and overseas suppliers. Furthermore, the company operates 2 processing units at Bhiwandi, Maharashtra, and Ahmedabad, Gujarat. In addition to this, the company also operates a proprietary digital platform accessible through a mobile platform to help customers to register their preferred material, place orders for custom requirements, track orders from processing to dispatch and place repeat orders.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 72.33,
+          "expense": null,
+          "pat": 0.82,
+          "assets": 21.32
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 147.62,
+          "expense": null,
+          "pat": 3.49,
+          "assets": 61.95
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 209.53,
+          "expense": null,
+          "pat": 7.12,
+          "assets": 100.07
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 70.25,
+          "expense": null,
+          "pat": 1.8,
+          "assets": 120.73
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 45.81,
+        "ronw": 45.81,
+        "ebitdaMargin": 5.76,
+        "patMargin": 3.41,
+        "debtEquity": 2.62,
+        "eps": 7.05,
+        "pe": 14.18,
+        "nav": 15.39
+      },
+      "issuePE": 14.18,
+      "peers": [
+        {
+          "name": "Shreenath Paper Products Ltd.",
+          "pe": 11.83
+        },
+        {
+          "name": "Aten Papers & Foam Ltd.",
+          "pe": 2.86
+        }
+      ],
+      "peerMedianPE": 7.34,
+      "promoterPostPct": 71.65,
+      "freshCr": 39.96,
+      "ofsCr": 0
+    },
+    {
+      "name": "Govindah Nutrition",
+      "segment": "sme",
+      "detailUrl": "https://ipowatch.in/govindah-nutrition-ipo-details/",
+      "slug": "govindah-nutrition-ipo-details",
+      "gmp": 1,
+      "gmpText": "+₹ 1",
+      "trend": "up",
+      "priceBandUpper": 178,
+      "priceBandText": "₹178",
+      "estListing": 179,
+      "estGainPct": 0.56,
+      "dateText": "11 Dec - 15 Dec",
+      "status": "Closed",
+      "lastUpdated": "16 Dec 2026",
+      "about": "Founded on November 7, 2017, Govindah Nutrition collects, processes and distributes packaged milk and milk-based products under the brand “Govin”. Its packaged dairy products include 6 unique variants of milk & dairy products including curd (dahi), chaach, paneer and ghee. Its milk portfolio includes full cream milk, cow milk, enriched standard milk, daily fresh toned milk and double-toned milk. Govindah Nutrition operates an automated, SCADA-controlled milk processing facility spread across 8 acres at Village Chayani, Kalapipal Tehsil, Shajapur district, Madhya Pradesh. The facility can process up to 1 lakh litres of milk per day, and they are planning to expand it to 2 lakh litres per day. It can produce up to 8,000 kg of ghee, 2,000 kg of dahi, 1,500 kg of paneer, and 3,000 litres of chaach per day.",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 139.57,
+          "expense": null,
+          "pat": 3.27,
+          "assets": 64.63
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 177.2,
+          "expense": null,
+          "pat": 8.01,
+          "assets": 88.29
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 225.37,
+          "expense": null,
+          "pat": 12.21,
+          "assets": 109.51
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 64.54,
+          "expense": null,
+          "pat": 4.26,
+          "assets": 114.28
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 37.58,
+        "ronw": 37.58,
+        "ebitdaMargin": 9.29,
+        "patMargin": 5.44,
+        "debtEquity": 1.37,
+        "eps": 10.86,
+        "pe": 16.39,
+        "nav": 34.2
+      },
+      "issuePE": 16.39,
+      "peers": [
+        {
+          "name": "Parag Milk Foods Limited",
+          "pe": 28.52
+        },
+        {
+          "name": "Heritage Foods Limited",
+          "pe": 22.69
+        },
+        {
+          "name": "Hatsun Agro Product Limited",
+          "pe": 67.14
+        },
+        {
+          "name": "Dodla Dairy Limited",
+          "pe": 21.91
+        }
+      ],
+      "peerMedianPE": 25.61,
+      "promoterPostPct": 64.85,
+      "freshCr": 72.08,
+      "ofsCr": 0
+    },
+    {
       "name": "Atomberg Technologies",
       "segment": "mainboard",
       "detailUrl": "https://ipowatch.in/atomberg-technologies-ipo-details/",
       "slug": "atomberg-technologies-ipo-details",
-      "gmp": 57,
-      "gmpText": "+₹ 57",
+      "gmp": 56,
+      "gmpText": "+₹ 56",
       "trend": "up",
       "priceBandUpper": 127,
       "priceBandText": "₹127",
-      "estListing": 184,
-      "estGainPct": 44.88,
+      "estListing": 183,
+      "estGainPct": 44.09,
       "dateText": "11 Dec - 15 Dec",
       "status": "Closed",
       "lastUpdated": "16 Dec 2026",
@@ -599,266 +1087,265 @@
       "ofsCr": 0
     },
     {
-      "name": "Govindah Nutrition",
-      "segment": "sme",
-      "detailUrl": "https://ipowatch.in/govindah-nutrition-ipo-details/",
-      "slug": "govindah-nutrition-ipo-details",
-      "gmp": 1,
-      "gmpText": "+₹ 1",
-      "trend": "down",
-      "priceBandUpper": 178,
-      "priceBandText": "₹178",
-      "estListing": 179,
-      "estGainPct": 0.56,
-      "dateText": "11 Dec - 15 Dec",
-      "status": "Closed",
-      "lastUpdated": "16 Dec 2026",
-      "about": "Founded on November 7, 2017, Govindah Nutrition collects, processes and distributes packaged milk and milk-based products under the brand “Govin”. Its packaged dairy products include 6 unique variants of milk & dairy products including curd (dahi), chaach, paneer and ghee. Its milk portfolio includes full cream milk, cow milk, enriched standard milk, daily fresh toned milk and double-toned milk. Govindah Nutrition operates an automated, SCADA-controlled milk processing facility spread across 8 acres at Village Chayani, Kalapipal Tehsil, Shajapur district, Madhya Pradesh. The facility can process up to 1 lakh litres of milk per day, and they are planning to expand it to 2 lakh litres per day. It can produce up to 8,000 kg of ghee, 2,000 kg of dahi, 1,500 kg of paneer, and 3,000 litres of chaach per day.",
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 139.57,
-          "expense": null,
-          "pat": 3.27,
-          "assets": 64.63
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 177.2,
-          "expense": null,
-          "pat": 8.01,
-          "assets": 88.29
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 225.37,
-          "expense": null,
-          "pat": 12.21,
-          "assets": 109.51
-        },
-        {
-          "period": "30 JUN 2026",
-          "revenue": 64.54,
-          "expense": null,
-          "pat": 4.26,
-          "assets": 114.28
-        }
-      ],
-      "revenueTrend": "down",
-      "patTrend": "up",
-      "fundamentals": {
-        "roe": 37.58,
-        "ronw": 37.58,
-        "ebitdaMargin": 9.29,
-        "patMargin": 5.44,
-        "debtEquity": 1.37,
-        "eps": 10.86,
-        "pe": 16.39,
-        "nav": 34.2
-      },
-      "issuePE": 16.39,
-      "peers": [
-        {
-          "name": "Parag Milk Foods Limited",
-          "pe": 28.52
-        },
-        {
-          "name": "Heritage Foods Limited",
-          "pe": 22.69
-        },
-        {
-          "name": "Hatsun Agro Product Limited",
-          "pe": 67.14
-        },
-        {
-          "name": "Dodla Dairy Limited",
-          "pe": 21.91
-        }
-      ],
-      "peerMedianPE": 25.61,
-      "promoterPostPct": 64.85,
-      "freshCr": 72.08,
-      "ofsCr": 0
-    },
-    {
-      "name": "Lalbaba Engineering",
+      "name": "Sagar Defence Engineering",
       "segment": "mainboard",
-      "detailUrl": "https://ipowatch.in/lalbaba-engineering-ipo-details/",
-      "slug": "lalbaba-engineering-ipo-details",
-      "gmp": 102,
-      "gmpText": "+₹ 102",
+      "detailUrl": "https://ipowatch.in/sagar-defence-engineering-ipo-details/",
+      "slug": "sagar-defence-engineering-ipo-details",
+      "gmp": 20,
+      "gmpText": "+₹ 20",
       "trend": "up",
-      "priceBandUpper": 422,
-      "priceBandText": "₹422",
-      "estListing": 524,
-      "estGainPct": 24.17,
-      "dateText": "10 Dec - 14 Dec",
-      "status": "Closed",
+      "priceBandUpper": 98,
+      "priceBandText": "₹98",
+      "estListing": 118,
+      "estGainPct": 20.41,
+      "dateText": "22 Dec - 24 Dec",
+      "status": "Upcoming",
       "lastUpdated": "16 Dec 2026",
-      "about": "Established in 2006, Lalbaba Engineering is an Engineering company that focuses on manufacturing high-performance seamless tubes, precision forgings, and integrated rail systems. The company operates through its 3 different business segments: Tubular Solutions, Forging Solutions and Railway Systems. Tubular Solutions: it designs and manufactures cold-finished seamless tubes in carbon, alloy, and stainless steel grades serving the automotive, railways, energy, and industrial industries. Forging Solutions: they manufacture precision-forged components for high-stress, high-performance applications. Railway Systems: it manufactures assemblies for bogies and brake systems and handles railway projects including coach conversions and wagon rebuilds. Lalbaba Engineering combines advanced metallurgy, precision manufacturing, and turnkey solutions to cater to critical industries like railways, automotive, energy, and industrial infrastructure.",
+      "about": "TBA",
       "financials": [
         {
           "period": "31 MAR 2024",
-          "revenue": 600.44,
+          "revenue": 40.09,
           "expense": null,
-          "pat": 26.61,
-          "assets": 435.66
+          "pat": -6.26,
+          "assets": 76.23
         },
         {
           "period": "31 MAR 2025",
-          "revenue": 773.45,
+          "revenue": 119.01,
           "expense": null,
-          "pat": 42.44,
-          "assets": 586.96
+          "pat": 30.86,
+          "assets": 351.6
         },
         {
           "period": "31 MAR 2026",
-          "revenue": 1097.95,
+          "revenue": 264.95,
           "expense": null,
-          "pat": 71.36,
-          "assets": 771.54
-        },
-        {
-          "period": "30 JUN 2026",
-          "revenue": 221.51,
-          "expense": null,
-          "pat": 14.69,
-          "assets": 732.42
-        }
-      ],
-      "revenueTrend": "down",
-      "patTrend": "down",
-      "fundamentals": {
-        "roe": 27.93,
-        "ronw": 28.07,
-        "ebitdaMargin": 13.75,
-        "patMargin": 6.5,
-        "debtEquity": 1.44,
-        "eps": 5.8,
-        "pe": 60.55,
-        "nav": 23.67
-      },
-      "issuePE": 60.55,
-      "peers": [
-        {
-          "name": "Goodluck India Limited",
-          "pe": 28.64
-        },
-        {
-          "name": "Tube Investments of India Limited",
-          "pe": 70.21
-        },
-        {
-          "name": "Venus Pipes & Tubes Limited",
-          "pe": 34.96
-        },
-        {
-          "name": "Frontier Springs Limited",
-          "pe": 29.66
-        },
-        {
-          "name": "Jupiter Wagons Limited",
-          "pe": 52.95
-        },
-        {
-          "name": "Texmaco Rail & Engineering Limited",
-          "pe": 25.17
-        },
-        {
-          "name": "Titagarh Rail Systems Limited",
-          "pe": 82.29
-        }
-      ],
-      "peerMedianPE": 34.96,
-      "promoterPostPct": 80.66,
-      "freshCr": 680,
-      "ofsCr": 287
-    },
-    {
-      "name": "Social Worth Technologies",
-      "segment": "mainboard",
-      "detailUrl": "https://ipowatch.in/social-worth-technologies-ipo-details/",
-      "slug": "social-worth-technologies-ipo-details",
-      "gmp": 1.5,
-      "gmpText": "+₹ 1.5",
-      "trend": "down",
-      "priceBandUpper": 179,
-      "priceBandText": "₹179",
-      "estListing": 180.5,
-      "estGainPct": 0.84,
-      "dateText": "10 Dec - 14 Dec",
-      "status": "Closed",
-      "lastUpdated": "16 Dec 2026",
-      "about": "Founded in October 2015, Social Worth Technologies (Fibe) is a leading digital lending platform offering consumer financing solutions to India's aspirational middle-income population. The company provides personal loans (PL) and purpose-driven financing (PDF) solutions through its fully digital lending platform across education, healthcare, insurance, travel, rooftop solar, e-commerce, and other consumption categories. Fibe uses artificial intelligence (AI), machine learning (ML), and data science for customer onboarding, underwriting, risk management, fraud detection, operations, and collections to deliver fast, paperless credit solutions. The company has built a nationwide network of more than 10,387 merchant locations. The company offers loans through its mobile app and manages the entire loan process digitally, from application to repayment.",
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 780.09,
-          "expense": null,
-          "pat": 101.25,
-          "assets": 2625.77
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 1224.86,
-          "expense": null,
-          "pat": 113.73,
-          "assets": 3769.36
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 1601.47,
-          "expense": null,
-          "pat": 257.47,
-          "assets": 6080.74
+          "pat": 87.9,
+          "assets": 619.56
         },
         {
           "period": "30 SEPT 2026",
-          "revenue": 1116.34,
+          "revenue": 231.26,
           "expense": null,
-          "pat": 224.59,
-          "assets": 7189.54
+          "pat": 101.61,
+          "assets": 1000.89
         }
       ],
       "revenueTrend": "up",
       "patTrend": "up",
       "fundamentals": {
-        "roe": 13.23,
-        "ronw": 14.95,
-        "ebitdaMargin": null,
-        "patMargin": 12.8,
-        "debtEquity": 1.63,
-        "eps": 8.6,
-        "pe": 23.49,
-        "nav": 68
+        "roe": 24.44,
+        "ronw": 19.47,
+        "ebitdaMargin": 47.5,
+        "patMargin": 34.53,
+        "debtEquity": 0.18,
+        "eps": 0.42,
+        "pe": null,
+        "nav": 3.14
       },
-      "issuePE": 23.49,
+      "issuePE": null,
       "peers": [
         {
-          "name": "Moneyview Limited",
-          "pe": 34.29
+          "name": "Bharat Electronics Ltd.",
+          "pe": 48.16
         },
         {
-          "name": "OnEMI Technology Solutions Limited",
-          "pe": 15.34
+          "name": "Mazagon Dock Shipbuilders Ltd.",
+          "pe": 28.86
         },
         {
-          "name": "Poonawalla Fincorp Ltd",
-          "pe": 73.16
+          "name": "Apollo Micro Systems Ltd.",
+          "pe": 145.35
         },
         {
-          "name": "Sbi Cards And Payment Services Ltd",
-          "pe": 24.7
+          "name": "Mtar Technologies Ltd.",
+          "pe": 186.69
         },
         {
-          "name": "Bajaj Finance Ltd",
-          "pe": 35.56
+          "name": "Data Patterns (india) Ltd.",
+          "pe": 86.87
         }
       ],
-      "peerMedianPE": 34.29,
+      "peerMedianPE": 86.87,
       "promoterPostPct": 0,
-      "freshCr": 750.42,
-      "ofsCr": 668.39
+      "freshCr": 1200,
+      "ofsCr": 2212
+    },
+    {
+      "name": "Supreet Chemicals",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/supreet-chemicals-ipo-details/",
+      "slug": "supreet-chemicals-ipo-details",
+      "gmp": 0,
+      "gmpText": "₹0",
+      "trend": "flat",
+      "priceBandUpper": 0,
+      "priceBandText": "₹0",
+      "estListing": null,
+      "estGainPct": null,
+      "dateText": "22 Dec - 24 Dec",
+      "status": "Upcoming",
+      "lastUpdated": "16 Dec 2026",
+      "about": "TBA",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 243.27,
+          "expense": null,
+          "pat": 25.59,
+          "assets": 338.76
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 369.15,
+          "expense": null,
+          "pat": 51.92,
+          "assets": 519.15
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 416.3,
+          "expense": null,
+          "pat": 58.22,
+          "assets": 573.34
+        },
+        {
+          "period": "30 JUN 2026",
+          "revenue": 106.76,
+          "expense": null,
+          "pat": 25.25,
+          "assets": 556.68
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "down",
+      "fundamentals": {
+        "roe": 21.91,
+        "ronw": 21.91,
+        "ebitdaMargin": 22.61,
+        "patMargin": 13.99,
+        "debtEquity": null,
+        "eps": 9.17,
+        "pe": null,
+        "nav": 46.31
+      },
+      "issuePE": null,
+      "peers": [
+        {
+          "name": "Rossari Biotech Ltd",
+          "pe": 15.22
+        },
+        {
+          "name": "Neogen Chemicals Ltd",
+          "pe": 269.2
+        },
+        {
+          "name": "Alkyl Amines Chemicals Ltd",
+          "pe": 44.98
+        },
+        {
+          "name": "Balaji Amines Ltd",
+          "pe": 37.05
+        },
+        {
+          "name": "Atul Ltd",
+          "pe": 21.96
+        },
+        {
+          "name": "Aarti Industries Ltd",
+          "pe": 37.74
+        },
+        {
+          "name": "Deepak Nitrite Ltd",
+          "pe": 38.01
+        }
+      ],
+      "peerMedianPE": 37.74,
+      "freshCr": 400,
+      "ofsCr": 0
+    },
+    {
+      "name": "Krishna Buildspace",
+      "segment": "mainboard",
+      "detailUrl": "https://ipowatch.in/krishna-buildspace-ipo-details/",
+      "slug": "krishna-buildspace-ipo-details",
+      "gmp": 0,
+      "gmpText": "₹0",
+      "trend": "flat",
+      "priceBandUpper": 0,
+      "priceBandText": "₹0",
+      "estListing": null,
+      "estGainPct": null,
+      "dateText": "22 Dec - 24 Dec",
+      "status": "Upcoming",
+      "lastUpdated": "16 Dec 2026",
+      "about": "TBA",
+      "financials": [
+        {
+          "period": "31 MAR 2024",
+          "revenue": 172.76,
+          "expense": null,
+          "pat": 11.3,
+          "assets": 125.59
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 184.53,
+          "expense": null,
+          "pat": 15.1,
+          "assets": 149.04
+        },
+        {
+          "period": "31 MAR 2026",
+          "revenue": 256.9,
+          "expense": null,
+          "pat": 25.08,
+          "assets": 227.49
+        },
+        {
+          "period": "30 SEPT 2026",
+          "revenue": 159.07,
+          "expense": null,
+          "pat": 14,
+          "assets": 247.55
+        }
+      ],
+      "revenueTrend": "down",
+      "patTrend": "up",
+      "fundamentals": {
+        "roe": 39.28,
+        "ronw": 30.73,
+        "ebitdaMargin": 16.55,
+        "patMargin": 9.76,
+        "debtEquity": 0.95,
+        "eps": 8.29,
+        "pe": null,
+        "nav": 27.65
+      },
+      "issuePE": null,
+      "peers": [
+        {
+          "name": "Globe Civil Projects Limited",
+          "pe": 9.15
+        },
+        {
+          "name": "B. L. Kashyap & Sons Ltd",
+          "pe": 743.57
+        },
+        {
+          "name": "Ahluwalia Contracts India Ltd",
+          "pe": 13.7
+        },
+        {
+          "name": "Garuda Construction & Engineering Limited",
+          "pe": 11.51
+        }
+      ],
+      "peerMedianPE": 12.61,
+      "promoterPostPct": 0,
+      "freshCr": 0,
+      "ofsCr": 0
     },
     {
       "name": "Transline Technologies",
@@ -995,519 +1482,82 @@
       "ofsCr": 0
     },
     {
-      "name": "Anjali Labtech",
-      "segment": "mainboard",
-      "detailUrl": "https://ipowatch.in/anjali-labtech-ipo-details/",
-      "slug": "anjali-labtech-ipo-details",
-      "gmp": 295,
-      "gmpText": "+₹ 295",
-      "trend": "up",
-      "priceBandUpper": 539,
-      "priceBandText": "₹539",
-      "estListing": 834,
-      "estGainPct": 54.73,
-      "dateText": "18 Dec - 22 Dec",
-      "status": "Upcoming",
-      "lastUpdated": "16 Dec 2026",
-      "about": "Anjali Labtech is one of the leading vertically integrated Indian players in the lab-grown diamond (“LGD”) industry, designing, manufacturing and supplying microwave plasma chemical vapour deposition machines to third parties. The company also installed MPCVD Machines in-house to support the captive growing of Rough LGDs, along with processing and selling polished LGDs, and manufacturing and selling of LGD-studded jewellery. Along with manufacturing MPCVD Machines, they grow Rough LGDs in-house and process them using gemstone polishing robots. These robots shape and polish LGDs into various sizes to meet customer requirements, serving B2B customers. Furthermore, in FY24, they began designing, manufacturing, and selling LGD Studded Jewellery to other jewellery businesses and later expanded into the retail segment by launching direct sales of LGD Studded Jewellery.",
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 227.86,
-          "expense": null,
-          "pat": 90.06,
-          "assets": 316.45
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 478.48,
-          "expense": null,
-          "pat": 146.79,
-          "assets": 580.04
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 624.39,
-          "expense": null,
-          "pat": 200.92,
-          "assets": 980.31
-        },
-        {
-          "period": "30 JUN 2026",
-          "revenue": 245.62,
-          "expense": null,
-          "pat": 77.58,
-          "assets": 1055.95
-        }
-      ],
-      "revenueTrend": "up",
-      "patTrend": "down",
-      "fundamentals": {
-        "roe": 47.99,
-        "ronw": 48.01,
-        "ebitdaMargin": 42.93,
-        "patMargin": 32.18,
-        "debtEquity": 0.27,
-        "eps": 13.39,
-        "pe": 40.25,
-        "nav": 34.6
-      },
-      "issuePE": 40.25,
-      "peers": [
-        {
-          "name": "Goldiam International Limited",
-          "pe": 24.49
-        }
-      ],
-      "peerMedianPE": 24.49,
-      "promoterPostPct": 87.37,
-      "freshCr": 925,
-      "ofsCr": 175
-    },
-    {
-      "name": "NDR InvIT Trust",
-      "segment": "mainboard",
-      "detailUrl": "https://ipowatch.in/ndr-invit-trust-ipo-details/",
-      "slug": "ndr-invit-trust-ipo-details",
+      "name": "Neptune Holidays",
+      "segment": "sme",
+      "detailUrl": "https://ipowatch.in/neptune-holidays-ipo-details/",
+      "slug": "neptune-holidays-ipo-details",
       "gmp": 0,
       "gmpText": "₹0",
       "trend": "flat",
-      "priceBandUpper": 145,
-      "priceBandText": "₹145",
-      "estListing": 145,
+      "priceBandUpper": 72,
+      "priceBandText": "₹72",
+      "estListing": 72,
       "estGainPct": 0,
-      "dateText": "18 Dec - 22 Dec",
+      "dateText": "21 Dec - 23 Dec",
       "status": "Upcoming",
       "lastUpdated": "16 Dec 2026",
-      "about": "NDR InvIT is India’s first perpetual warehousing and industrial parks InvIT, an infrastructure investment trust engaged in owning, developing and operating warehouses and industrial parks across India. As of September 2026, the trust manages a total leasable area of 23.99 Msf, with 22.98 Msf currently developed. As of September 2026, its diversified portfolio includes over 103 warehouses and 43 industrial parks across 18 cities throughout Tier-1, Tier-2 and Tier-3 markets. It has its strategic presence across markets such as Coimbatore, Surat, Hosur, Lucknow, Guwahati, Kochi, Sri City, Jaipur, and Nagpur. Its customer portfolio includes 132 domestic and multinational tenants across sectors including 3PL, retail, automotive, industrial, home appliances, e-commerce, FMCG, quick commerce and pharmaceuticals.",
+      "about": "TBA",
       "financials": [
         {
-          "period": "31 MAR 2025",
-          "revenue": 338.35,
+          "period": "31 MAR 2024",
+          "revenue": 110.36,
           "expense": null,
-          "pat": 136.73,
-          "assets": 5594.53
+          "pat": 8.11,
+          "assets": 63.76
+        },
+        {
+          "period": "31 MAR 2025",
+          "revenue": 129.7,
+          "expense": null,
+          "pat": 6.14,
+          "assets": 68.62
         },
         {
           "period": "31 MAR 2026",
-          "revenue": 436.09,
+          "revenue": 121.21,
           "expense": null,
-          "pat": 113.44,
-          "assets": 6443.31
+          "pat": 0.97,
+          "assets": 68.09
         },
         {
           "period": "30 JUN 2026",
-          "revenue": 132.1,
+          "revenue": 57.88,
           "expense": null,
-          "pat": 36.01,
-          "assets": 6804.76
+          "pat": 4.87,
+          "assets": 96.73
         }
       ],
       "revenueTrend": "down",
       "patTrend": "down",
       "fundamentals": {
-        "roe": null,
-        "ronw": null,
-        "ebitdaMargin": null,
-        "patMargin": null,
-        "debtEquity": null,
-        "eps": 2.48,
+        "roe": 3.46,
+        "ronw": 3.35,
+        "ebitdaMargin": 4.03,
+        "patMargin": 0.82,
+        "debtEquity": 0.71,
+        "eps": 0.76,
         "pe": null,
-        "nav": null
+        "nav": 22.3
       },
       "issuePE": null,
-      "peers": [],
-      "promoterPostPct": 0,
-      "freshCr": 450,
-      "ofsCr": 300
-    },
-    {
-      "name": "Apar Advertisers",
-      "segment": "sme",
-      "detailUrl": "https://ipowatch.in/apar-advertisers-ipo-details/",
-      "slug": "apar-advertisers-ipo-details",
-      "gmp": 0,
-      "gmpText": "₹0",
-      "trend": "flat",
-      "priceBandUpper": 75,
-      "priceBandText": "₹75",
-      "estListing": 75,
-      "estGainPct": 0,
-      "dateText": "18 Dec - 22 Dec",
-      "status": "Upcoming",
-      "lastUpdated": "16 Dec 2026",
-      "about": "Founded on May 11, 2020, Apar Advertisers offers advertising and publicity services across India through Out-of-Home (OOH) advertising. The company provides advertising solutions across multiple formats including outdoor hoardings, transit media such as railway and bus branding, kiosks, mall branding and digital marketing platforms. Its services include media planning, advertising space allocation, campaign execution and client management. It has more than 150 holdings in Mumbai and over 500 holdings across various locations in India. Apar Advertisers serves various sectors including financial services, education, FMCG, real estate and automotive industries. Furthermore, the company uses solutions such as data analytics, audience targeting methodologies and digital OOH to plan and execute advertising campaigns.",
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 42.66,
-          "expense": null,
-          "pat": 2.77,
-          "assets": 20.8
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 52.66,
-          "expense": null,
-          "pat": 3.67,
-          "assets": 23.77
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 61.56,
-          "expense": null,
-          "pat": 7.04,
-          "assets": 32.27
-        },
-        {
-          "period": "30 JUN 2026",
-          "revenue": 17.29,
-          "expense": null,
-          "pat": 2.32,
-          "assets": 38.15
-        }
-      ],
-      "revenueTrend": "down",
-      "patTrend": "down",
-      "fundamentals": {
-        "roe": 55.16,
-        "ronw": 43.03,
-        "ebitdaMargin": 16.3,
-        "patMargin": 11.5,
-        "debtEquity": 0.02,
-        "eps": 10.05,
-        "pe": 7.46,
-        "nav": 23.35
-      },
-      "issuePE": 7.46,
-      "peers": [],
-      "promoterPostPct": 73.72,
-      "freshCr": 18.74,
-      "ofsCr": 0
-    },
-    {
-      "name": "Harit Industries",
-      "segment": "sme",
-      "detailUrl": "https://ipowatch.in/harit-industries-ipo-details/",
-      "slug": "harit-industries-ipo-details",
-      "gmp": 0,
-      "gmpText": "₹0",
-      "trend": "flat",
-      "priceBandUpper": 120,
-      "priceBandText": "₹120",
-      "estListing": 120,
-      "estGainPct": 0,
-      "dateText": "17 Dec - 21 Dec",
-      "status": "Upcoming",
-      "lastUpdated": "16 Dec 2026",
-      "about": "Established on November 1, 2019, Harit Industries is a leading processor and manufacturer of home textile products, including ready-made curtains, curtain fabrics, and upholstery fabrics. The company operates an integrated textile manufacturing model that includes design, weaving, processing, and finishing activities. The company operates through 3 main business activities: Fabrics for curtains and upholstery: its product range includes making curtains and covers for sofas, chairs, and cushions serving both economy and premium market segments. Fabric processing services: Processing raw fabrics through dyeing, weaving, and embroidery services, catering to customers in the apparel and curtain industries. Ready-made curtains: undertakes the complete manufacturing process, including design, weaving, dyeing, stitching and finishing. Harit Industries operates through its own, rented, and long-term leased manufacturing facilities. Its facilities include weaving, digital printing, dyeing, embroidery, stitching and finishing activities, allowing it to offer customized textile solutions to its customers.",
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 119.09,
-          "expense": null,
-          "pat": 7.35,
-          "assets": 98.11
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 130.08,
-          "expense": null,
-          "pat": 12.17,
-          "assets": 102.63
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 140.8,
-          "expense": null,
-          "pat": 14.1,
-          "assets": 157.58
-        },
-        {
-          "period": "31 AUG 2026",
-          "revenue": 65.79,
-          "expense": null,
-          "pat": 6.71,
-          "assets": 164.09
-        }
-      ],
-      "revenueTrend": "down",
-      "patTrend": "down",
-      "fundamentals": {
-        "roe": 27.42,
-        "ronw": 27.42,
-        "ebitdaMargin": 17.54,
-        "patMargin": 10.06,
-        "debtEquity": 1.25,
-        "eps": 9.51,
-        "pe": 12.62,
-        "nav": 42.93
-      },
-      "issuePE": 12.62,
       "peers": [
         {
-          "name": "Shree Karni Fabcom Ltd",
-          "pe": 24.75
+          "name": "Thomas Cook (India) Limited",
+          "pe": 29.05
         },
         {
-          "name": "Himatsingka Seide Ltd.",
-          "pe": 13.46
+          "name": "Le Travenues Technology Limited",
+          "pe": 98.2
         },
         {
-          "name": "Orbit Exports Ltd.",
-          "pe": 21.11
+          "name": "Easy Trip Planners Limited",
+          "pe": 29.05
         }
       ],
-      "peerMedianPE": 21.11,
-      "promoterPostPct": 67.88,
-      "freshCr": 70,
-      "ofsCr": 0
-    },
-    {
-      "name": "Appl Containers",
-      "segment": "mainboard",
-      "detailUrl": "https://ipowatch.in/appl-containers-ipo-details/",
-      "slug": "appl-containers-ipo-details",
-      "gmp": 24,
-      "gmpText": "+₹ 24",
-      "trend": "up",
-      "priceBandUpper": 819,
-      "priceBandText": "₹819",
-      "estListing": 843,
-      "estGainPct": 2.93,
-      "dateText": "17 Dec - 21 Dec",
-      "status": "Upcoming",
-      "lastUpdated": "16 Dec 2026",
-      "about": "Incorporated in October 2021, APPL Containers is a growing container manufacturer in India. Operating from Bhavnagar, Gujarat, a sprawling 59,115-square-meter facility which can produce up to 15,000 containers annually. The company sells its products under the brand ‘APPL Containers,’ producing a diverse range of containers for logistics and heavy-duty industrial purposes. Its product range includes 1) Standard Containers: 10ft, 20ft, and 40ft units (including high cube), open-top, diagonal/centre door, cement tank, and both-end open models. 2) Specialized & Custom containers: Coil containers, flat rack lashing bins, and Battery Energy Storage Systems (BESS) containers. Between 2021 and 2025, APPL containers manufactured 13,101 containers.",
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 244.77,
-          "expense": null,
-          "pat": 26.19,
-          "assets": 96.59
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 328.94,
-          "expense": null,
-          "pat": 51.92,
-          "assets": 135.02
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 121.23,
-          "expense": null,
-          "pat": 15.74,
-          "assets": 134.85
-        },
-        {
-          "period": "30 JUN 2026",
-          "revenue": 28.94,
-          "expense": null,
-          "pat": 3.33,
-          "assets": 153.88
-        }
-      ],
-      "revenueTrend": "down",
-      "patTrend": "down",
-      "fundamentals": {
-        "roe": 26.67,
-        "ronw": 16.84,
-        "ebitdaMargin": 19.37,
-        "patMargin": 12.98,
-        "debtEquity": 0.26,
-        "eps": 11.46,
-        "pe": 71.47,
-        "nav": 70.44
-      },
-      "issuePE": 71.47,
-      "peers": [
-        {
-          "name": "Kalyani CastTech Ltd",
-          "pe": 40.94
-        },
-        {
-          "name": "Jupiter Wagons Ltd.",
-          "pe": 48.64
-        }
-      ],
-      "peerMedianPE": 44.79,
-      "promoterPostPct": 71.4,
-      "freshCr": 100.74,
-      "ofsCr": 205.98
-    },
-    {
-      "name": "Hotel Polo Towers",
-      "segment": "mainboard",
-      "detailUrl": "https://ipowatch.in/hotel-polo-towers-ipo-details/",
-      "slug": "hotel-polo-towers-ipo-details",
-      "gmp": 0,
-      "gmpText": "₹0",
-      "trend": "flat",
-      "priceBandUpper": 268,
-      "priceBandText": "₹268",
-      "estListing": 268,
-      "estGainPct": 0,
-      "dateText": "17 Dec - 21 Dec",
-      "status": "Upcoming",
-      "lastUpdated": "16 Dec 2026",
-      "about": "Founded in 1986, Hotel Polo Towers develops, owns, operates and manages a chain of upscale and midscale hotels and resorts across Northeast, East, and North India under the brands ‘Polo’ and ‘Max’. Its hospitality portfolio includes 9 operational hotels and resorts with a total of 411 keys, 16 on-premise cafés and restaurants, and two standalone cafés. It also operates 34 event and banquet spaces for meetings, incentives, conferences, and exhibitions (MICE). The company is also looking to expand its portfolio under 2 brands: Polo and the new “Chapter Hotels by Polo”, a boutique hotel brand designed to offer guests personalised, comfortable, and unique stay experiences. Hotel Polo Towers is also planning to open new hotels and resorts in locations across Nagaland, Meghalaya, and West Bengal.",
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 96.77,
-          "expense": null,
-          "pat": 12,
-          "assets": 250.47
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 123.62,
-          "expense": null,
-          "pat": 22.09,
-          "assets": 269.38
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 137.14,
-          "expense": null,
-          "pat": 21.67,
-          "assets": 307.23
-        },
-        {
-          "period": "30 JUN 2026",
-          "revenue": 40.39,
-          "expense": null,
-          "pat": 9.58,
-          "assets": 329.49
-        }
-      ],
-      "revenueTrend": "down",
-      "patTrend": "down",
-      "fundamentals": {
-        "roe": 16.61,
-        "ronw": 16.61,
-        "ebitdaMargin": 42.11,
-        "patMargin": 15.8,
-        "debtEquity": 0.55,
-        "eps": 3.74,
-        "pe": 71.66,
-        "nav": 22.55
-      },
-      "issuePE": 71.66,
-      "peers": [
-        {
-          "name": "Apeejay Surrendra Park Hotels Limited",
-          "pe": 33.15
-        },
-        {
-          "name": "Leela Palaces Hotels & Resorts Limited (formerly known as “Schloss Bangalore Limited”)",
-          "pe": 56.16
-        },
-        {
-          "name": "Lemon Tree Hotels Limited",
-          "pe": 44.44
-        },
-        {
-          "name": "EIH Limited",
-          "pe": 33.25
-        },
-        {
-          "name": "ITC Hotels Limited",
-          "pe": 47
-        },
-        {
-          "name": "The Indian Hotels Company Limited",
-          "pe": 62.3
-        }
-      ],
-      "peerMedianPE": 45.72,
-      "promoterPostPct": 76.79,
-      "freshCr": 250,
-      "ofsCr": 168
-    },
-    {
-      "name": "Ujin Pharma",
-      "segment": "mainboard",
-      "detailUrl": "https://ipowatch.in/ujin-pharma-ipo-details/",
-      "slug": "ujin-pharma-ipo-details",
-      "gmp": 5,
-      "gmpText": "+₹ 5",
-      "trend": "up",
-      "priceBandUpper": 153,
-      "priceBandText": "₹153",
-      "estListing": 158,
-      "estGainPct": 3.27,
-      "dateText": "17 Dec - 21 Dec",
-      "status": "Upcoming",
-      "lastUpdated": "16 Dec 2026",
-      "about": "Established in May 2024, Ujin Pharma is one of the leading distributors, suppliers and traders of a diversified portfolio of solvents, specialty chemicals, acids, monomers, pharmaceutical raw materials, and nutraceuticals. With the help of its subsidiary, Shiv Shakti Oxalate Private Limited (SSOPL), the company has expanded its business into chemical processing activities, recycling and recovering solvents and manufacturing printing chemicals. The firm has over 20 years of experience in the chemical industry and has built a strong relationship with domestic and international suppliers. Its products are mainly used in the pharmaceutical, agrochemical, specialty chemical, petrochemical, industrial, and automotive sectors. Moreover, the firm operated its business via warehouses and storage facilities located across Bhiwandi, Maharashtra, and Kandla, Gujarat.",
-      "financials": [
-        {
-          "period": "31 MAR 2024",
-          "revenue": 1497.33,
-          "expense": null,
-          "pat": 16.01,
-          "assets": 483.5
-        },
-        {
-          "period": "31 MAR 2025",
-          "revenue": 1636.06,
-          "expense": null,
-          "pat": 14.29,
-          "assets": 616.29
-        },
-        {
-          "period": "31 MAR 2026",
-          "revenue": 2211.26,
-          "expense": null,
-          "pat": 45.16,
-          "assets": 853.41
-        },
-        {
-          "period": "30 JUN 2026",
-          "revenue": 1188.11,
-          "expense": null,
-          "pat": 27.11,
-          "assets": 1025.96
-        }
-      ],
-      "revenueTrend": "down",
-      "patTrend": "up",
-      "fundamentals": {
-        "roe": 30.28,
-        "ronw": 29.16,
-        "ebitdaMargin": 3.32,
-        "patMargin": 2.04,
-        "debtEquity": 1.63,
-        "eps": 8.21,
-        "pe": 18.64,
-        "nav": 27.42
-      },
-      "issuePE": 18.64,
-      "peers": [
-        {
-          "name": "Alkyl Amines Chemical Limited",
-          "pe": 45.93
-        },
-        {
-          "name": "Balaji Amines",
-          "pe": 35.32
-        },
-        {
-          "name": "Deepak Nitrite",
-          "pe": 39.37
-        },
-        {
-          "name": "Shiv Shakti",
-          "pe": 2.41
-        }
-      ],
-      "peerMedianPE": 37.34,
-      "promoterPostPct": 70.13,
-      "freshCr": 181.6,
-      "ofsCr": 111.42
+      "peerMedianPE": 29.05,
+      "promoterPostPct": 71.55,
+      "freshCr": 26.68,
+      "ofsCr": 6.5
     }
   ]
 }
